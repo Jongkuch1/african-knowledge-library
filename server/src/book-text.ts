@@ -71,9 +71,12 @@ function isNoise(lines: string[]): boolean {
   return lines.length >= 5 && lengths[Math.floor(lines.length / 2)]! < 7;
 }
 
+/** The first pages of a scan can be a notice from whoever scanned it. It isn't part of the book. */
+const isScanNotice = (lines: string[]) => /google|digiti[sz]ed by the internet archive/i.test(lines.join(' '));
+
 export function tidy(raw: string[]): string[][] {
   const pages = raw.map((page) => page.split('\n').map((line) => line.replace(/\s+/g, ' ').trim()).filter((line) => line && !STAMP.test(line)))
-    .map((lines) => (isNoise(lines) ? [] : lines));
+    .map((lines, i) => (isNoise(lines) || (i < 12 && isScanNotice(lines)) ? [] : lines));
   return joinPages(joinCutWords(withoutHeaders(pages)));
 }
 

@@ -151,7 +151,7 @@ export async function catalogueBook(key: string): Promise<CatalogueBookPage | nu
   const [found] = await query<CatalogueBook & { isos: string[]; scan: string | null }>(`SELECT ${COLUMNS}, scan, countries AS isos FROM catalogue WHERE key = $1`, [key]);
   if (!found) return null;
   const { isos, ...book } = found;
-  const [countries, byWriter, similar] = await Promise.all([
+  const [countries, byWriter, similar, ours] = await Promise.all([
     query<CatalogueBookPage['countries'][number]>(
       'SELECT iso, slug, name, (SELECT count(*) FROM catalogue WHERE countries @> ARRAY[c.iso::text]) AS total FROM countries c WHERE iso = ANY($1) ORDER BY name', [isos],
     ),
@@ -160,8 +160,12 @@ export async function catalogueBook(key: string): Promise<CatalogueBookPage | nu
       `SELECT ${COLUMNS} FROM catalogue WHERE countries @> ARRAY[$1] AND author <> $2 AND about ORDER BY (access = 'read') DESC, african DESC, (cover IS NULL), editions DESC, id LIMIT 6`,
       [isos[0], book.author],
     ),
+    query<{ slug: string }>(
+      `SELECT slug FROM books b WHERE lower(title) = lower($1) AND position(lower(regexp_replace(author, '^.* ', '')) IN lower($2)) > 0
+       AND EXISTS (SELECT 1 FROM book_chapters c WHERE c.book_id = b.id) LIMIT 1`, [book.title, book.author],
+    ),
   ]);
-  return { ...book, countries, byWriter, similar };
+  return { ...book, countries, byWriter, similar, ours: ours[0]?.slug ?? null };
 }
 
 /** Where the pages of a free book are. Asked once, then remembered. */

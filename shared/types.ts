@@ -36,7 +36,9 @@ export const CATALOGUE_ACCESS = ['read', 'borrow', 'find'] as const;
 export type CatalogueAccess = (typeof CATALOGUE_ACCESS)[number];
 export interface CatalogueBook { key: string; title: string; author: string; year: number | null; cover: number | null; access: CatalogueAccess; languages: string[] }
 /** scan: where the pages are on the Internet Archive. Null when nobody has looked yet. */
-export interface CatalogueBookPage extends CatalogueBook { scan: string | null; countries: (CountryRef & { total: number })[]; byWriter: CatalogueBook[]; similar: CatalogueBook[] }
+export interface CatalogueBookPage extends CatalogueBook {
+  /** The same book with its full text on our own shelf. */
+  ours: string | null; scan: string | null; countries: (CountryRef & { total: number })[]; byWriter: CatalogueBook[]; similar: CatalogueBook[] }
 /** What the server found on Open Library by itself. */
 export interface CatalogueNews { added: number; checkedAt: string | null }
 export interface CataloguePage { total: number; page: number; pages: number; books: CatalogueBook[] }

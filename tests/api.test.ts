@@ -128,6 +128,7 @@ test('every catalogue book has a page, and a free one can be opened on it', asyn
   const [lent] = ((await visitor.get('/api/catalogue?country=KE&access=borrow').expect(200)).body as CataloguePage).books;
   await visitor.get(`/api/catalogue/${lent!.key}/pages`).expect(404);
   await visitor.get(`/api/catalogue/${lent!.key}/pages?from=x`).expect(404);
+  assert.equal(((await visitor.get('/api/catalogue/OL2849786W').expect(200)).body as CatalogueBookPage).ours, 'native-life-in-south-africa', 'our own full text is offered first');
   await visitor.get('/api/catalogue/OL0W').expect(404);
   await visitor.get('/api/catalogue/nonsense').expect(400);
 });
@@ -284,7 +285,7 @@ test('deleting an account with a password needs that password', async () => {
 });
 
 test('a scanned book turns into the text of its pages', async () => {
-  const words = ['A TRIP TO MOMBASA\nBy a traveller\n', '', ...[1, 2, 3, 4, 5, 6].map((n) => `A  TRIP  TO  MOMBASA  ${n}\nPage  ${n}  begins  with  the  harbour  and  the  gesticu- lating  crowd,  then  walks  on  towards  the  mar-\n`), 'A TRIP TO M0MBASA 7\nket square.\nDigitized by Google\n'];
+  const words = ['A TRIP TO MOMBASA\nBy a traveller\n', 'This is a digital copy of a book that was scanned by Google as part of a project\n', ...[1, 2, 3, 4, 5, 6].map((n) => `A  TRIP  TO  MOMBASA  ${n}\nPage  ${n}  begins  with  the  harbour  and  the  gesticu- lating  crowd,  then  walks  on  towards  the  mar-\n`), 'A TRIP TO M0MBASA 7\nket square.\nDigitized by Google\n'];
   let at = 0;
   const index = words.map((w) => [at, (at += w.length), 0, 0]);
   const numbers = [1, 2, 3, 4, 5, 6].map((n) => ({ leafNum: n + 2, pageNumber: String(n) }));
