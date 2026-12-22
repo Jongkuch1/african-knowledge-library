@@ -23,6 +23,7 @@ import History from './pages/History.tsx';
 import Home from './pages/Home.tsx';
 import NotFound from './pages/NotFound.tsx';
 import Privacy from './pages/Privacy.tsx';
+import ScanReader from './pages/ScanReader.tsx';
 import Reader from './pages/Reader.tsx';
 import Search from './pages/Search.tsx';
 import { UserProvider } from './user.tsx';
@@ -51,6 +52,8 @@ const router = createBrowserRouter([
           { path: 'books/picks', element: <Picks /> },
           { path: 'books/catalogue/:key', element: <CataloguePage /> },
           { path: 'books/:slug', element: <Book /> },
+          { path: 'books/catalogue/:key/read', element: <ScanReader /> },
+          { path: 'books/:slug/pages', element: <ScanReader /> },
           { path: 'books/:slug/read/:position', element: <Reader /> },
           { path: 'search', element: <Search /> },
           { path: 'about', element: <About /> },

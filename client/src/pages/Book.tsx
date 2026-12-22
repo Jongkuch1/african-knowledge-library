@@ -1,13 +1,12 @@
-import { useState } from 'react';
 import { Link, useParams } from 'react-router';
 import type { Book as BookData } from '../../../shared/types.ts';
 import { useApi } from '../api.ts';
-import { CountryLinks, Load, ReportForm, SaveButton, ScanReader } from '../components/common.tsx';
+import { CountryLinks, Load, ReportForm, SaveButton } from '../components/common.tsx';
 import { ACCESS_LABEL } from '../format.ts';
 
 const site = (url: string) => new URL(url).hostname.replace(/^www\./, '');
-/** Books kept on the Internet Archive open in its reader on our page. */
-const scanOf = (url: string) => /^https:\/\/archive\.org\/details\/([\w.-]+)$/.exec(url)?.[1];
+/** Books kept on the Internet Archive open page by page on our site. */
+const hasScan = (url: string) => /^https:\/\/archive\.org\/details\/[\w.-]+$/.test(url);
 
 function linkText(book: BookData): string {
   if (book.access === 'library-only') return 'Borrow it on Open Library';
@@ -16,7 +15,6 @@ function linkText(book: BookData): string {
 
 export default function Book() {
   const { slug } = useParams();
-  const [reading, setReading] = useState('');
   const book = useApi<BookData>(`/books/${slug}`);
   return (
     <Load from={book}>
@@ -28,11 +26,10 @@ export default function Book() {
           <p className="lead">{b.author}, {b.year}</p>
           <p className="actions">
             {b.chapters > 0 && <Link className="button" to={`/books/${b.slug}/read/1`}>Read it here</Link>}
-            {scanOf(b.url) && <button type="button" className="button" onClick={() => setReading(b.slug)}>Read it here</button>}
+            {hasScan(b.url) && <Link className="button" to={`/books/${b.slug}/pages`}>Read it here</Link>}
             <SaveButton type="book" slug={b.slug} />
           </p>
-          {b.chapters === 0 && !scanOf(b.url) && <p className="small"><a href={b.url} rel="noopener">{linkText(b)}</a> (leaves Maktaba)</p>}
-          {reading === b.slug && scanOf(b.url) && <ScanReader scan={scanOf(b.url)!} title={b.title} />}
+          {b.chapters === 0 && !hasScan(b.url) && <p className="small"><a href={b.url} rel="noopener">{linkText(b)}</a> (leaves Maktaba)</p>}
           <p>{b.description}</p>
           {b.context && <div className="notice"><h2>Before you read</h2><p>{b.context}</p></div>}
           <dl className="facts">

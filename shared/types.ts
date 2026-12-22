@@ -56,4 +56,9 @@ export interface Config { googleClientId: string | null }
 export type Status = 'pending' | 'published' | 'rejected' | 'hidden';
 export interface Contribution extends Entry { status: Status; reviewNote: string | null; createdAt: string; contributorEmail?: string }
 export interface Report { id: number; message: string; contact: string | null; createdAt: string; entry: { slug: string; title: string; status: Status } | null; entryId: number | null; page: string }
+/** Some pages of a scanned book. Pages are counted from 1. `image` names the picture of the page at the Internet Archive. */
+export interface BookPages {
+  title: string; author: string; scan: string; total: number; from: number; firstWords: number;
+  pages: { image: string; text: string[] }[];
+}
 export interface Home { countries: CountryCard[]; books: CatalogueBook[]; kingdoms: EntryCard[]; today: EntryCard[]; counts: { countries: number; entries: number; books: number; events: number; readable: number } }

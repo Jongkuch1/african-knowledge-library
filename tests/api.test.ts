@@ -1,10 +1,12 @@
 import assert from 'node:assert/strict';
 import { after, before, test } from 'node:test';
+import { gzipSync } from 'node:zlib';
 import { createLocalJWKSet, exportJWK, generateKeyPair, SignJWT } from 'jose';
 import request from 'supertest';
 import type { CatalogueBookPage, CatalogueNews, CataloguePage, Contribution, Country, EntryCard, Home, Report, SearchHit, TimelineItem } from '../shared/types.ts';
 import { createApp } from '../server/src/app.ts';
 import { ensureAdmin } from '../server/src/auth.ts';
+import { bookPages, pagesFromXml } from '../server/src/book-text.ts';
 import { catalogueScan, fetchBooks, seedCatalogue } from '../server/src/catalogue.ts';
 import { closePool, migrate, query } from '../server/src/db.ts';
 import { useKeys } from '../server/src/google.ts';
@@ -122,9 +124,10 @@ test('every catalogue book has a page, and a free one can be opened on it', asyn
   assert.equal(await catalogueScan(free!.key, look), 'kenya00leys');
   assert.equal(await catalogueScan(free!.key, look), 'kenya00leys');
   assert.equal(looked, 1, 'the answer is remembered');
-  assert.equal(((await visitor.get(`/api/catalogue/${free!.key}/scan`).expect(200)).body as { scan: string }).scan, 'kenya00leys');
+  // The word pages come from the Internet Archive, so they have their own test.
   const [lent] = ((await visitor.get('/api/catalogue?country=KE&access=borrow').expect(200)).body as CataloguePage).books;
-  await visitor.get(`/api/catalogue/${lent!.key}/scan`).expect(404);
+  await visitor.get(`/api/catalogue/${lent!.key}/pages`).expect(404);
+  await visitor.get(`/api/catalogue/${lent!.key}/pages?from=x`).expect(404);
   await visitor.get('/api/catalogue/OL0W').expect(404);
   await visitor.get('/api/catalogue/nonsense').expect(400);
 });
@@ -278,4 +281,30 @@ test('Google sign-in accepts only tokens Google signed for this site', async () 
 test('deleting an account with a password needs that password', async () => {
   await other.delete('/api/me').send({}).expect(401);
   await other.delete('/api/me').send({ password: 'a-long-password' }).expect(200);
+});
+
+test('a scanned book turns into the text of its pages', async () => {
+  const words = ['A TRIP TO MOMBASA\nBy a traveller\n', '', ...[1, 2, 3, 4, 5, 6].map((n) => `A  TRIP  TO  MOMBASA  ${n}\nPage  ${n}  begins  with  the  harbour  and  the  gesticu- lating  crowd,  then  walks  on  towards  the  mar-\n`), 'A TRIP TO M0MBASA 7\nket square.\nDigitized by Google\n'];
+  let at = 0;
+  const index = words.map((w) => [at, (at += w.length), 0, 0]);
+  const numbers = [1, 2, 3, 4, 5, 6].map((n) => ({ leafNum: n + 2, pageNumber: String(n) }));
+  const files: Record<string, Buffer> = {
+    '/metadata/trip': Buffer.from(JSON.stringify({ server: 'ia1.us.archive.org', dir: '/1/items/trip', files: ['_hocr_searchtext.txt.gz', '_hocr_pageindex.json.gz', '_page_numbers.json'].map((end) => ({ name: `trip${end}` })) })),
+    '/1/items/trip/trip_hocr_searchtext.txt.gz': gzipSync(words.join('')),
+    '/1/items/trip/trip_hocr_pageindex.json.gz': gzipSync(JSON.stringify(index)),
+    '/1/items/trip/trip_page_numbers.json': Buffer.from(JSON.stringify({ pages: numbers })),
+  };
+  let asked = 0;
+  const get = async (url: string) => { asked++; return files[new URL(url).pathname]!; };
+  const book = await bookPages('trip', undefined, get);
+  assert.equal(book.total, 9);
+  assert.equal(book.from, 3, 'it opens where the words begin');
+  assert.deepEqual(book.pages[0], { image: 'leaf3', text: ['Page 1 begins with the harbour and the gesticulating crowd, then walks on towards the mar-'] });
+  assert.deepEqual((await bookPages('trip', 1, get)).pages[0]!.text, ['A TRIP TO MOMBASA', 'By a traveller'], 'the title stays the first time');
+  assert.match((await bookPages('trip', 8, get)).pages[0]!.text[0]!, /towards the market$/, 'a word cut by the end of a page is whole again');
+  assert.deepEqual((await bookPages('trip', 9, get)).pages[0]!.text, ['square.']);
+  assert.equal(asked, 4, 'the book stays in memory');
+
+  const xml = '<OBJECT><PARAGRAPH><LINE><WORD coords="1">Tea </WORD><WORD>&amp;</WORD></LINE><LINE><WORD>bread</WORD></LINE></PARAGRAPH></OBJECT><OBJECT><HIDDENTEXT/></OBJECT>';
+  assert.deepEqual(pagesFromXml(xml), ['Tea & bread', '']);
 });

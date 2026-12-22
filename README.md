@@ -38,7 +38,8 @@ It runs on Render's free plan, so the first visit after a quiet spell can take a
 
 ## Features
 
-- **A catalogue of 176,701 published books** about Africa and its 54 countries, with covers. Search it by title, writer or subject, or filter by country, language and whether you can read the book free online. Every book has its own page on the site, and 3,152 of them can be read for free right there, in the Internet Archive's reader. Those have a Read button on the cover.
+- **A catalogue of 176,701 published books** about Africa and its 54 countries, with covers. Search it by title, writer or subject, or filter by country, language and whether you can read the book free online. Every book has its own page on the site, and 3,151 of them can be read for free right there. Those have a Read button on the cover.
+- **Scanned books as easy text.** The reader shows the words of each scanned page as normal web text, with a picture of the printed page beside it. The words come from the Internet Archive's scan and aren't rewritten. The reader remembers the page where you stopped.
 - **It fetches books by itself.** While the server is awake it asks Open Library one small question every 30 seconds, going through the 54 countries, Africa as a whole and a list of African writers. New books go into the catalogue and show under "Just added".
 - **A map of Africa on the home page.** Press a country to open it, or search for a book right away. Free books, a person, a kingdom and a practice for the day, and a chart of how long each kingdom lasted are on the same page.
 - **One timeline** from the first modern humans to this decade, with a filter for each region.
@@ -75,6 +76,12 @@ The home page is at the top of this page. These are the other main pages.
 | The timeline | How long each kingdom lasted |
 | --- | --- |
 | ![Timeline](docs/screenshots/history.png) | ![Kingdoms as bars on a time line](docs/screenshots/kingdoms.png) |
+
+A scanned book as easy text, with the printed page beside it:
+
+![Reading Morocco That Was, with a picture of the page](docs/screenshots/scan-reader.png)
+
+A book whose full text we keep:
 
 ![Reading Native Life in South Africa on the site](docs/screenshots/reader.png)
 
@@ -155,7 +162,7 @@ Everything is JSON under `/api`.
 | `GET /timeline?from=&to=&region=` | All dates in order |
 | `GET /books?topic=&access=&country=&origin=`, `GET /books/:slug`, `GET /books/:slug/chapters/:n` | Books and full texts |
 | `GET /catalogue?q=&country=&access=&language=&writer=&page=` | The book catalogue, 24 books a page |
-| `GET /catalogue/:key`, `GET /catalogue/:key/scan` | One book of the catalogue, and where the pages of a free one are |
+| `GET /catalogue/:key`, `GET /catalogue/:key/pages?from=` | One book of the catalogue, and the words of a free one, ten pages at a time |
 | `GET /catalogue/news` | How many books the server added by itself, and when it last looked |
 | `GET /search?q=` | Search |
 | `POST /register`, `POST /login`, `POST /logout`, `GET /me`, `DELETE /me` | Accounts |
@@ -183,6 +190,7 @@ Country pages cite the CIA World Factbook, BBC country profiles, Countries and T
 
 ## Known limits
 
+- A computer read the words of the scanned books, so some are wrong, mostly in old or badly printed ones. The picture of the page is the original.
 - A catalogue book gets a Read button only when the Internet Archive has a free scan with a matching title, and the book is over 95 years old or its publisher gave it an open licence.
 - The catalogue repeats what library records say, so a few books sit under the wrong country and some have no cover.
 - Every country has a page with its history, people, economy and dates. It's still an introduction and not a full history.

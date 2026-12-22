@@ -27,7 +27,7 @@ export default function CatalogueGrid({ books, heading: Heading = 'h2' }: { book
           </Link>
           <p>{b.author}</p>
           <p className="small">{[b.year, HOW[b.access]].filter(Boolean).join('. ')}</p>
-          {b.access === 'read' && <Link className="button read" to={`/books/catalogue/${b.key}?read=1`} aria-label={`Read ${b.title}`}>Read</Link>}
+          {b.access === 'read' && <Link className="button read" to={`/books/catalogue/${b.key}/read`} aria-label={`Read ${b.title}`}>Read</Link>}
         </li>
       ))}
     </ul>

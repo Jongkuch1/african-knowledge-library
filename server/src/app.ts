@@ -21,8 +21,8 @@ export function createApp() {
     contentSecurityPolicy: {
       directives: {
         'script-src': ["'self'", `${google}client`],
-        'frame-src': [google, 'https://archive.org'], // free books open in the Internet Archive's reader
-        // Book covers come from Open Library, which keeps the pictures on the Internet Archive.
+        'frame-src': [google],
+        // Book covers come from Open Library and pictures of book pages from the Internet Archive, which keeps both.
         'img-src': ["'self'", 'data:', 'https://covers.openlibrary.org', 'https://archive.org', 'https://*.archive.org'],
         'connect-src': ["'self'", google],
         'upgrade-insecure-requests': process.env.NODE_ENV === 'production' ? [] : null,

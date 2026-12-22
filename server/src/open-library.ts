@@ -80,14 +80,15 @@ async function getJson<T>(url: string): Promise<T> {
 const longWords = (text: string): string[] => fold(text).toLowerCase().match(/\p{L}{4,}/gu) ?? [];
 
 interface ScanDoc { key: string; ia?: string[]; editions?: { docs: { ebook_access?: string; ia?: string[] }[] } }
-interface Item { identifier: string; title?: string | string[]; mediatype?: string; 'access-restricted-item'?: string; year?: string | number; licenseurl?: string; 'possible-copyright-status'?: string }
+interface Item { identifier: string; title?: string | string[]; mediatype?: string; 'access-restricted-item'?: string; year?: string | number; licenseurl?: string; 'possible-copyright-status'?: string; format?: string[] }
 
 /** Books printed before this year are out of copyright in the United States, where the Internet Archive is. */
 const OUT_OF_COPYRIGHT = new Date().getFullYear() - 95;
 
 /** Free to open on our pages: old enough, or its publisher gave it an open licence. Some newer books are online there by mistake. */
 function mayShow(item: Item, year: number | null): boolean {
-  if (item.mediatype !== 'texts' || item['access-restricted-item'] === 'true') return false;
+  // Without scan data there are no pictures of the pages, only files to download.
+  if (item.mediatype !== 'texts' || !item.format?.some((f) => f.includes('Scandata')) || item['access-restricted-item'] === 'true') return false;
   if ((year !== null && year < OUT_OF_COPYRIGHT) || Number(item.year ?? 9999) < OUT_OF_COPYRIGHT) return true;
   return /creativecommons\.org\/(licenses|publicdomain)/.test(item.licenseurl ?? '') || item['possible-copyright-status'] === 'NOT_IN_COPYRIGHT';
 }
@@ -128,7 +129,7 @@ export async function findScans(books: { key: string; title: string; year: numbe
   for (let start = 0; start < ids.length; start += 40) {
     const some = ids.slice(start, start + 40);
     const params = new URLSearchParams({ q: `identifier:(${some.map((id) => `"${id}"`).join(' OR ')})`, rows: '100', output: 'json' });
-    for (const f of ['identifier', 'title', 'mediatype', 'access-restricted-item', 'year', 'licenseurl', 'possible-copyright-status']) params.append('fl[]', f);
+    for (const f of ['identifier', 'title', 'mediatype', 'access-restricted-item', 'year', 'licenseurl', 'possible-copyright-status', 'format']) params.append('fl[]', f);
     const found = await getJson<{ response: { docs: Item[] } }>(`https://archive.org/advancedsearch.php?${params}`);
     for (const item of found.response.docs) items.set(item.identifier, item);
   }

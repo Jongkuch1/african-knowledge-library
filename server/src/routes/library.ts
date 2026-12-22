@@ -1,7 +1,8 @@
-import { Router } from 'express';
+import { Router, type Request, type Response } from 'express';
 import { z } from 'zod';
-import { ACCESS, CATALOGUE_ACCESS, KINDS, REGIONS, type Book, type Chapter, type Country, type Entry, type EntryCard, type Home, type SearchHit, type TimelineItem } from '../../../shared/types.ts';
+import { ACCESS, CATALOGUE_ACCESS, KINDS, REGIONS, type Book, type BookPages, type Chapter, type Country, type Entry, type EntryCard, type Home, type SearchHit, type TimelineItem } from '../../../shared/types.ts';
 import { catalogueBook, catalogueNews, catalogueScan, listCatalogue } from '../catalogue.ts';
+import { bookPages } from '../book-text.ts';
 import { query } from '../db.ts';
 import { HttpError, notFound, param, parse } from '../http.ts';
 import { BOOK_COLUMNS, ENTRY_COLUMNS, listBooks, listCountries, listEntries } from '../queries.ts';
@@ -145,10 +146,25 @@ router.get('/catalogue/:key', async (req, res) => {
   res.json(book);
 });
 
-router.get('/catalogue/:key/scan', async (req, res) => {
-  const scan = await catalogueScan(parse(catalogueKey, req.params.key));
+/** Without a page number the book opens where its words begin. */
+async function sendPages(req: Request, res: Response, scan: string, book: { title: string; author: string }) {
+  const { from } = parse(z.object({ from: z.coerce.number<string>().int().min(1).max(20_000).optional() }), req.query);
+  res.json({ title: book.title, author: book.author, ...(await bookPages(scan, from)) } satisfies BookPages);
+}
+
+router.get('/catalogue/:key/pages', async (req, res) => {
+  const key = parse(catalogueKey, req.params.key);
+  const scan = await catalogueScan(key);
   if (!scan) throw new HttpError(404, "We looked, but there's no free copy of this book that we can open here.");
-  res.json({ scan });
+  const [book] = await query<{ title: string; author: string }>('SELECT title, author FROM catalogue WHERE key = $1', [key]);
+  await sendPages(req, res, scan, book!);
+});
+
+router.get('/books/:slug/pages', async (req, res) => {
+  const [book] = await query<{ title: string; author: string; url: string }>('SELECT title, author, url FROM books WHERE slug = $1', [param(req, 'slug')]);
+  const scan = /^https:\/\/archive\.org\/details\/([\w.-]+)$/.exec(book?.url ?? '')?.[1];
+  if (!book || !scan) throw notFound('book');
+  await sendPages(req, res, scan, book);
 });
 
 router.get('/books/:slug', async (req, res) => {
