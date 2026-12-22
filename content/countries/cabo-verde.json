@@ -1,0 +1,45 @@
+{
+  "iso": "CV",
+  "slug": "cabo-verde",
+  "name": "Cabo Verde",
+  "officialName": "Republic of Cabo Verde",
+  "region": "Western Africa",
+  "capital": "Praia",
+  "areaKm2": 4033,
+  "population": 491233,
+  "populationNote": "2021 census",
+  "languages": "Portuguese, Cape Verdean Creole (national)",
+  "currency": "Cape Verdean escudo",
+  "independenceDate": "1975-07-05",
+  "independenceFrom": "Portugal",
+  "summary": "Nobody lived on these ten volcanic islands until Portuguese settlers arrived in the 15th century. The islands became a stop in the transatlantic slave trade in the 16th and 17th centuries. Drought and the end of that trade pushed many people to emigrate. The country has been a stable democracy since the early 1990s.",
+  "events": [
+    {
+      "year": 1462,
+      "title": "Settlement begins",
+      "text": "The Portuguese found Ribeira Grande, today Cidade Velha, on Santiago."
+    },
+    {
+      "year": 1956,
+      "title": "PAIGC founded",
+      "text": "Amílcar Cabral and others start the movement that leads the independence struggle for Cape Verde and Guinea-Bissau."
+    },
+    {
+      "year": 1975,
+      "title": "Independence",
+      "text": "Cape Verde becomes independent on 5 July 1975."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cape Verde",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cape_Verde"
+    },
+    {
+      "title": "History of Cape Verde",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Cape_Verde"
+    }
+  ]
+}

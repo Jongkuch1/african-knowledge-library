@@ -1,0 +1,55 @@
+{
+  "iso": "SS",
+  "slug": "south-sudan",
+  "name": "South Sudan",
+  "officialName": "Republic of South Sudan",
+  "region": "Eastern Africa",
+  "capital": "Juba",
+  "areaKm2": 644329,
+  "population": 12703714,
+  "populationNote": "2024 estimate",
+  "languages": "English, with about 60 national languages including Dinka, Nuer, Bari and Zande",
+  "currency": "South Sudanese pound",
+  "independenceDate": "2011-07-09",
+  "independenceFrom": "Sudan",
+  "summary": "South Sudan is the newest widely recognised country in the world. The White Nile and the Sudd, a very large swamp, divide the land from south to north. Nilotic peoples such as the Dinka, Nuer and Shilluk spread across much of it over many centuries. Two long wars with governments in Khartoum came before independence.",
+  "events": [
+    {
+      "year": 1490,
+      "title": "Shilluk kingdom",
+      "text": "Nyikang is said to have ruled the Shilluk from about this time."
+    },
+    {
+      "year": 1972,
+      "title": "Addis Ababa Agreement",
+      "text": "The first civil war ends and the south gets self-rule until 1983."
+    },
+    {
+      "year": 2005,
+      "title": "Comprehensive Peace Agreement",
+      "text": "The second civil war, which began in 1983, ends. John Garang dies in July of the same year."
+    },
+    {
+      "year": 2011,
+      "title": "Independence",
+      "text": "In January 98.8% of voters choose independence. The new state is declared on 9 July 2011."
+    },
+    {
+      "year": 2013,
+      "title": "Civil war",
+      "text": "Fighting breaks out in December 2013. A peace agreement follows in 2018."
+    }
+  ],
+  "sources": [
+    {
+      "title": "South Sudan",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/South_Sudan"
+    },
+    {
+      "title": "History of South Sudan",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_South_Sudan"
+    }
+  ]
+}

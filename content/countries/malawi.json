@@ -1,0 +1,50 @@
+{
+  "iso": "MW",
+  "slug": "malawi",
+  "name": "Malawi",
+  "officialName": "Republic of Malawi",
+  "region": "Southern Africa",
+  "capital": "Lilongwe",
+  "areaKm2": 118484,
+  "population": 23012886,
+  "populationNote": "2026 estimate",
+  "languages": "English, Chichewa and Chitumbuka widely used",
+  "currency": "Malawian kwacha",
+  "independenceDate": "1964-07-06",
+  "independenceFrom": "United Kingdom",
+  "summary": "The Akafula lived here before Bantu-speaking groups arrived and formed kingdoms such as Maravi and Nkhamanga, which did well from the 16th century. Maravi is where the name Malawi comes from. Britain took control in the 1890s, and the country was then called Nyasaland.",
+  "events": [
+    {
+      "year": 1891,
+      "title": "British protectorate",
+      "text": "Britain declares a protectorate over the area."
+    },
+    {
+      "year": 1915,
+      "title": "Chilembwe uprising",
+      "text": "The pastor John Chilembwe leads a revolt against colonial rule."
+    },
+    {
+      "year": 1964,
+      "title": "Independence",
+      "text": "Nyasaland becomes Malawi on 6 July 1964. It is a republic from 1966."
+    },
+    {
+      "year": 1994,
+      "title": "Multi-party elections",
+      "text": "Hastings Banda loses power after thirty years."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Malawi",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Malawi"
+    },
+    {
+      "title": "History of Malawi",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Malawi"
+    }
+  ]
+}

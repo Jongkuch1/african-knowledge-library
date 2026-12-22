@@ -1,0 +1,128 @@
+import { Router } from 'express';
+import { z } from 'zod';
+import { ACCESS, KINDS, REGIONS, type Book, type Chapter, type Country, type Entry, type Home, type SearchHit, type TimelineItem } from '../../../shared/types.ts';
+import { query } from '../db.ts';
+import { HttpError, notFound, param, parse } from '../http.ts';
+import { BOOK_COLUMNS, ENTRY_COLUMNS, listBooks, listCountries, listEntries } from '../queries.ts';
+import { toTsQuery } from '../text.ts';
+
+const router = Router();
+const iso = z.string().regex(/^[A-Z]{2}$/, 'Unknown country.');
+const year = z.coerce.number<string>().int().min(-400000).max(2100);
+
+router.get('/home', async (_req, res) => {
+  const [countries, counts] = await Promise.all([
+    listCountries(),
+    query<Home['counts']>(`SELECT (SELECT count(*) FROM countries) AS countries, (SELECT count(*) FROM books) AS books,
+      (SELECT count(*) FROM entries WHERE status = 'published') AS entries, (SELECT count(*) FROM country_events) AS events`),
+  ]);
+  res.json({ countries, counts: counts[0]! } satisfies Home);
+});
+
+router.get('/countries', async (_req, res) => {
+  res.json(await listCountries());
+});
+
+router.get('/countries/:slug', async (req, res) => {
+  const [row] = await query<Omit<Country, 'events' | 'entries' | 'books' | 'sources' | 'items'>>(
+    `SELECT iso, slug, name, official_name AS "officialName", region, capital, area_km2 AS "areaKm2", population, population_note AS "populationNote",
+       languages, currency, independence_date AS "independenceDate", independence_from AS "independenceFrom", summary
+     FROM countries WHERE slug = $1`,
+    [param(req, 'slug')],
+  );
+  if (!row) throw notFound('country');
+  const [events, entries, books, sources] = await Promise.all([
+    query<Country['events'][number]>('SELECT year, title, body AS text FROM country_events WHERE iso = $1 ORDER BY year, id', [row.iso]),
+    listEntries({ iso: row.iso }),
+    listBooks({ iso: row.iso }),
+    query<Country['sources'][number]>('SELECT title, publisher, url FROM sources WHERE iso = $1 ORDER BY id', [row.iso]),
+  ]);
+  res.json({ ...row, events, entries, books, sources, items: events.length + entries.length + books.length } satisfies Country);
+});
+
+router.get('/entries', async (req, res) => {
+  const filter = parse(z.object({ kind: z.enum(KINDS).optional(), country: iso.optional(), region: z.enum(REGIONS).optional() }), req.query);
+  res.json(await listEntries({ kind: filter.kind, iso: filter.country, region: filter.region }));
+});
+
+router.get('/entries/:slug', async (req, res) => {
+  const [entry] = await query<Omit<Entry, 'sources'>>(
+    `SELECT e.id, ${ENTRY_COLUMNS}, e.body, e.custodians, u.name AS contributor
+     FROM entries e LEFT JOIN users u ON u.id = e.submitted_by WHERE e.slug = $1 AND e.status = 'published'`,
+    [param(req, 'slug')],
+  );
+  if (!entry) throw notFound('entry');
+  const sources = await query<Entry['sources'][number]>('SELECT title, publisher, url FROM sources WHERE entry_id = $1 ORDER BY id', [entry.id]);
+  res.json({ ...entry, sources } satisfies Entry);
+});
+
+router.get('/timeline', async (req, res) => {
+  const f = parse(z.object({ from: year.optional(), to: year.optional(), region: z.enum(REGIONS).optional() }), req.query);
+  const items = await query<TimelineItem>(
+    `SELECT * FROM (
+       SELECT ev.year, NULL::integer AS "endYear", ev.title, ev.body AS text, '/countries/' || c.slug AS href, c.name AS place, c.region
+       FROM country_events ev JOIN countries c ON c.iso = ev.iso
+       WHERE $3::text IS NULL OR c.region = $3
+       UNION ALL
+       SELECT e.start_year, e.end_year, e.title, e.summary, '/entries/' || e.slug,
+         CASE e.kind WHEN 'state' THEN 'Kingdom or empire' ELSE 'Across Africa' END, NULL
+       FROM entries e
+       WHERE e.status = 'published' AND e.kind IN ('history', 'state') AND e.start_year IS NOT NULL
+         AND ($3::text IS NULL OR EXISTS (SELECT 1 FROM entry_countries l JOIN countries c ON c.iso = l.iso WHERE l.entry_id = e.id AND c.region = $3))
+     ) t
+     WHERE ($1::integer IS NULL OR year >= $1) AND ($2::integer IS NULL OR year <= $2)
+     ORDER BY year, title`,
+    [f.from ?? null, f.to ?? null, f.region ?? null],
+  );
+  res.json(items);
+});
+
+router.get('/books', async (req, res) => {
+  const f = parse(z.object({
+    country: iso.optional(), topic: z.string().max(40).optional(), access: z.enum(ACCESS).optional(), origin: z.enum(['African', 'Diaspora']).optional(),
+  }), req.query);
+  res.json(await listBooks({ iso: f.country, topic: f.topic, access: f.access, origin: f.origin }));
+});
+
+router.get('/books/:slug', async (req, res) => {
+  const [book] = await query<Omit<Book, 'contents'>>(`SELECT b.id, ${BOOK_COLUMNS}, b.url, b.context FROM books b WHERE b.slug = $1`, [param(req, 'slug')]);
+  if (!book) throw notFound('book');
+  const contents = await query<Book['contents'][number]>('SELECT position, title FROM book_chapters WHERE book_id = $1 ORDER BY position', [book.id]);
+  res.json({ ...book, contents } satisfies Book);
+});
+
+router.get('/books/:slug/chapters/:position', async (req, res) => {
+  const position = Number(param(req, 'position'));
+  if (!Number.isInteger(position) || position < 1 || position > 10000) throw notFound('chapter');
+  const [chapter] = await query<Chapter>(
+    `SELECT ch.position, ch.title, ch.body, (SELECT count(*) FROM book_chapters x WHERE x.book_id = b.id) AS total,
+       json_build_object('slug', b.slug, 'title', b.title, 'author', b.author) AS book
+     FROM book_chapters ch JOIN books b ON b.id = ch.book_id WHERE b.slug = $1 AND ch.position = $2`,
+    [param(req, 'slug'), position],
+  );
+  if (!chapter) throw notFound('chapter');
+  res.json(chapter);
+});
+
+router.get('/search', async (req, res) => {
+  const { q } = parse(z.object({ q: z.string().max(200, 'Use a shorter search.').default('') }), req.query);
+  const ts = toTsQuery(q);
+  if (!ts) throw new HttpError(400, 'Type a word to search for.');
+  const hits = await query<SearchHit>(
+    `WITH q AS (SELECT to_tsquery('english', $1) AS q)
+     SELECT type, title, text, href FROM (
+       SELECT 'country' AS type, name AS title, summary AS text, '/countries/' || slug AS href, ts_rank(search, q) * 2 AS rank FROM countries, q WHERE search @@ q
+       UNION ALL
+       SELECT kind, title, summary, '/entries/' || slug, ts_rank(search, q) * 1.5 FROM entries, q WHERE status = 'published' AND search @@ q
+       UNION ALL
+       SELECT 'book', title || ', ' || author, description, '/books/' || slug, ts_rank(search, q) * 1.2 FROM books, q WHERE search @@ q
+       UNION ALL
+       SELECT 'event', ev.year_label || ': ' || ev.title || ' (' || c.name || ')', ev.body, '/countries/' || c.slug, ts_rank(ev.search, q)
+       FROM (SELECT *, CASE WHEN year < 0 THEN -year || ' BC' ELSE year::text END AS year_label FROM country_events) ev JOIN countries c ON c.iso = ev.iso, q WHERE ev.search @@ q
+     ) hits ORDER BY rank DESC, title LIMIT 60`,
+    [ts],
+  );
+  res.json(hits);
+});
+
+export default router;

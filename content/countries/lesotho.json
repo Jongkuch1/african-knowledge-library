@@ -1,0 +1,45 @@
+{
+  "iso": "LS",
+  "slug": "lesotho",
+  "name": "Lesotho",
+  "officialName": "Kingdom of Lesotho",
+  "region": "Southern Africa",
+  "capital": "Maseru",
+  "areaKm2": 30355,
+  "population": 2116427,
+  "populationNote": "2024 estimate",
+  "languages": "Sesotho, English",
+  "currency": "Loti",
+  "independenceDate": "1966-10-04",
+  "independenceFrom": "United Kingdom",
+  "summary": "Moshoeshoe I brought the Basotho together in the 1820s and defended them from the mountain of Thaba Bosiu. Land was lost to white settlers, so he asked for British protection in 1868. Lesotho is completely surrounded by South Africa and is still a kingdom, with an elected government.",
+  "events": [
+    {
+      "year": 1824,
+      "title": "Moshoeshoe at Thaba Bosiu",
+      "text": "The Basotho kingdom forms around his mountain fortress."
+    },
+    {
+      "year": 1868,
+      "title": "British protection",
+      "text": "Basutoland becomes a British protectorate. It is a crown colony from 1884."
+    },
+    {
+      "year": 1966,
+      "title": "Independence",
+      "text": "Lesotho becomes independent on 4 October 1966."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lesotho",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lesotho"
+    },
+    {
+      "title": "History of Lesotho",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Lesotho"
+    }
+  ]
+}

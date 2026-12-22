@@ -1,0 +1,45 @@
+{
+  "iso": "MU",
+  "slug": "mauritius",
+  "name": "Mauritius",
+  "officialName": "Republic of Mauritius",
+  "region": "Eastern Africa",
+  "capital": "Port Louis",
+  "areaKm2": 2040,
+  "population": 1235260,
+  "populationNote": "2022 census",
+  "languages": "English and French in practice, Mauritian Creole at home",
+  "currency": "Mauritian rupee",
+  "independenceDate": "1968-03-12",
+  "independenceFrom": "United Kingdom",
+  "summary": "Mauritius had no people when sailors first saw it. The Dutch, then the French, then the British held the island. Enslaved Africans and Malagasy worked its plantations, and after abolition Indian labourers were brought in on contracts. Most Mauritians speak Creole at home.",
+  "events": [
+    {
+      "year": 1638,
+      "title": "Dutch settlement",
+      "text": "The Dutch start their first settlement. They leave for good in 1710."
+    },
+    {
+      "year": 1835,
+      "title": "End of slavery",
+      "text": "Slavery is abolished, and indentured labour from India grows."
+    },
+    {
+      "year": 1968,
+      "title": "Independence",
+      "text": "Mauritius becomes independent on 12 March 1968. It is a republic from 12 March 1992."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mauritius",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mauritius"
+    },
+    {
+      "title": "History of Mauritius",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Mauritius"
+    }
+  ]
+}

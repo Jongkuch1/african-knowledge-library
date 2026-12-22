@@ -1,0 +1,1309 @@
+[
+  {
+    "kind": "state",
+    "slug": "kingdom-of-kush",
+    "title": "Kingdom of Kush",
+    "countries": [
+      "SD",
+      "EG"
+    ],
+    "startYear": -780,
+    "endYear": 350,
+    "summary": "A Nile kingdom that once ruled Egypt and kept its independence from Rome.",
+    "body": "Kush was centred on Napata and later Meroë, in what is now northern Sudan. Its roots go back to the older city of Kerma. In the 8th century BC the Kushite king Piye invaded Lower Egypt, and his family ruled there as the Twenty-fifth Dynasty until the Assyrians pushed them back.\n\nThe capital moved to Meroë in 591 BC. Kush had its own gods and its own writing, Meroitic, which nobody has fully understood yet. Women could rule there with the title kandake. Aksum took Meroë around AD 330 and the kingdom ended soon after.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "Kingdom of Kush",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Kush"
+      }
+    ]
+  },
+  {
+    "kind": "state",
+    "slug": "kingdom-of-aksum",
+    "title": "Kingdom of Aksum",
+    "countries": [
+      "ER",
+      "ET"
+    ],
+    "startYear": 1,
+    "endYear": 960,
+    "summary": "A trading power on the Red Sea that made its own coins and adopted Christianity early.",
+    "body": "Aksum grew from the 1st century AD in what is now Eritrea and northern Ethiopia. Its port traders dealt with Rome, Arabia and India. The prophet Mani counted it as one of the four great powers of the 3rd century, next to Rome, Persia and China.\n\nKing Ezana converted to Christianity in the 4th century. Early Muslims found safety in Aksum when they left Mecca between 613 and 615. The kingdom collapsed around 960.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "Kingdom of Aksum",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Aksum"
+      }
+    ]
+  },
+  {
+    "kind": "state",
+    "slug": "ghana-empire",
+    "title": "Ghana Empire",
+    "countries": [
+      "MR",
+      "ML",
+      "SN"
+    ],
+    "startYear": 300,
+    "endYear": 1240,
+    "summary": "The Soninke empire of Wagadu, known to Arab writers as the land of gold.",
+    "body": "Ghana was the title of the ruler. The people of the empire, the Soninke, called it Wagadu. It lay in today's south-eastern Mauritania and western Mali, far from the modern country that took its name in 1957.\n\nHistorians don't agree on when it started. Al-Khwarizmi mentioned its rulers in about 830, and the scholar al-Bakri described it in the 11th century. Ghana later came under the Sosso and then the Mali Empire.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "Ghana Empire",
+        "url": "https://en.wikipedia.org/wiki/Ghana_Empire"
+      }
+    ]
+  },
+  {
+    "kind": "state",
+    "slug": "mali-empire",
+    "title": "Mali Empire",
+    "countries": [
+      "ML",
+      "SN",
+      "GN",
+      "GM",
+      "GW",
+      "MR",
+      "NE",
+      "BF",
+      "CI"
+    ],
+    "startYear": 1235,
+    "endYear": 1610,
+    "summary": "Founded by Sundiata Keita, and at its height the largest empire in West Africa.",
+    "body": "Sundiata Keita defeated the Sosso king Soumaoro Kanté in about 1235. Oral tradition says the assembly at Kouroukan Fouga then agreed the laws of the new empire. Griots still tell the story of Sundiata.\n\nMali taxed the trade in gold and salt. Its best-known ruler, Mansa Musa, reigned from about 1312 to 1337. The empire broke into smaller states around 1610.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "Mali Empire",
+        "url": "https://en.wikipedia.org/wiki/Mali_Empire"
+      }
+    ]
+  },
+  {
+    "kind": "state",
+    "slug": "songhai-empire",
+    "title": "Songhai Empire",
+    "countries": [
+      "ML",
+      "NE",
+      "NG"
+    ],
+    "startYear": 1430,
+    "endYear": 1591,
+    "summary": "An empire on the Niger bend, governed from Gao.",
+    "body": "Songhai broke free of Mali in the 15th century. Sunni Ali, who ruled from 1464 to 1492, took Timbuktu and Djenné. Askia Muhammad started a new dynasty in 1493 and organised the state into provinces.\n\nIts land covered about 1.4 million square kilometres at its largest. A Moroccan army with firearms defeated Songhai at Tondibi in 1591.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "Songhai Empire",
+        "url": "https://en.wikipedia.org/wiki/Songhai_Empire"
+      }
+    ]
+  },
+  {
+    "kind": "state",
+    "slug": "kanem-bornu-empire",
+    "title": "Kanem-Bornu Empire",
+    "countries": [
+      "TD",
+      "NG",
+      "NE",
+      "CM",
+      "LY"
+    ],
+    "startYear": 700,
+    "endYear": 1902,
+    "summary": "A state around Lake Chad that lasted more than a thousand years.",
+    "body": "Kanem began north-east of Lake Chad, probably around 700. Its rulers, called mai, converted to Islam in the 11th century. Salt was one of its main exports, and the empire also traded in ivory and enslaved people.\n\nIn the 14th century the rulers lost Kanem and moved to Bornu, west of the lake. The empire continued there until France and Britain divided the area in 1902.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "Kanem–Bornu Empire",
+        "url": "https://en.wikipedia.org/wiki/Kanem–Bornu_Empire"
+      }
+    ]
+  },
+  {
+    "kind": "state",
+    "slug": "great-zimbabwe",
+    "title": "Great Zimbabwe",
+    "countries": [
+      "ZW"
+    ],
+    "startYear": 1000,
+    "endYear": 1600,
+    "summary": "A city of granite walls built without mortar by the ancestors of the Shona.",
+    "body": "The city was settled from about AD 1000. Builders fitted granite blocks together without mortar, and the walls of the Great Enclosure reach 11 metres. People lived from cattle and farming, and gold went to the Swahili coast.\n\nEarlier estimates gave it 20,000 people. A more recent study says it had no more than 10,000. Colonial writers refused to believe that Africans had built it, but archaeology shows clearly that they did.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "Great Zimbabwe",
+        "url": "https://en.wikipedia.org/wiki/Great_Zimbabwe"
+      },
+      {
+        "publisher": "UNESCO World Heritage Centre",
+        "title": "Great Zimbabwe National Monument",
+        "url": "https://whc.unesco.org/en/list/364/"
+      }
+    ]
+  },
+  {
+    "kind": "state",
+    "slug": "kilwa-sultanate",
+    "title": "Kilwa Sultanate",
+    "countries": [
+      "TZ",
+      "KE",
+      "MZ",
+      "KM",
+      "MG"
+    ],
+    "startYear": 957,
+    "endYear": 1513,
+    "summary": "A Swahili island city that controlled much of the East African coast.",
+    "body": "Kilwa stands on a small island off southern Tanzania. A chronicle says a prince from Shiraz bought it with coloured cloth. Swahili people built its stone mosques and houses, and the town grew rich when it controlled the gold trade from Sofala.\n\nIts sultans made their own copper coins. The Portuguese attacked in 1505, and the sultanate was finished by 1513.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "Kilwa Sultanate",
+        "url": "https://en.wikipedia.org/wiki/Kilwa_Sultanate"
+      }
+    ]
+  },
+  {
+    "kind": "state",
+    "slug": "kingdom-of-kongo",
+    "title": "Kingdom of Kongo",
+    "countries": [
+      "AO",
+      "CD",
+      "CG",
+      "GA"
+    ],
+    "startYear": 1390,
+    "endYear": 1914,
+    "summary": "A kingdom at the mouth of the Congo River with a capital at Mbanza Kongo.",
+    "body": "Kongo formed around 1390. The ruler, the Manikongo, was chosen from the royal families and governed through provinces. Nzimbu shells and raffia cloth were used as money.\n\nIts king was baptised in 1491, and Kongo later sent ambassadors to Europe. King Afonso I wrote letters to Portugal complaining about the slave trade. Defeat at Mbwila in 1665 led to a long civil war. Portugal ended the kingdom in 1914.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "Kingdom of Kongo",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Kongo"
+      }
+    ]
+  },
+  {
+    "kind": "state",
+    "slug": "kingdom-of-benin",
+    "title": "Kingdom of Benin",
+    "countries": [
+      "NG"
+    ],
+    "startYear": 1180,
+    "endYear": 1897,
+    "summary": "The Edo kingdom whose artists cast brass plaques for the palace.",
+    "body": "This kingdom was in today's southern Nigeria, and its capital is now Benin City. The oba ruled from a very large palace. Guilds of artists worked for him in brass, ivory and iron.\n\nBritish soldiers burned the city in 1897 and took thousands of works of art, which ended up in museums in Europe and America. Some have been returned in recent years. An oba still holds the throne, without governing power.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "Kingdom of Benin",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Benin"
+      }
+    ]
+  },
+  {
+    "kind": "state",
+    "slug": "oyo-empire",
+    "title": "Oyo Empire",
+    "countries": [
+      "NG",
+      "BJ"
+    ],
+    "startYear": 1300,
+    "endYear": 1836,
+    "summary": "A Yoruba empire with cavalry and a council that could remove the king.",
+    "body": "Oyo was the largest Yoruba state. It was strong from the late 16th to the early 18th century, and Dahomey was one of the states that paid it tribute. Horses bought from the north gave its army an advantage.\n\nThe alaafin was the ruler, but the council called Oyo Mesi could force him out. The old capital, Oyo-Ile, was abandoned around 1836.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "Oyo Empire",
+        "url": "https://en.wikipedia.org/wiki/Oyo_Empire"
+      }
+    ]
+  },
+  {
+    "kind": "state",
+    "slug": "asante-empire",
+    "title": "Asante Empire",
+    "countries": [
+      "GH",
+      "CI",
+      "TG"
+    ],
+    "startYear": 1701,
+    "endYear": 1902,
+    "summary": "An Akan empire united by the Golden Stool.",
+    "body": "Osei Tutu and his adviser Okomfo Anokye brought several Akan states together in the late 17th century. The Golden Stool became the symbol of the whole nation. Asante defeated Denkyira in 1701 and got direct access to trade on the coast.\n\nIts wealth came from gold, farming and also the sale of enslaved people. It fought Britain several times and was annexed at the start of the 20th century. The Asantehene is still respected in Ghana today.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "Asante Empire",
+        "url": "https://en.wikipedia.org/wiki/Asante_Empire"
+      }
+    ]
+  },
+  {
+    "kind": "state",
+    "slug": "kingdom-of-buganda",
+    "title": "Kingdom of Buganda",
+    "countries": [
+      "UG"
+    ],
+    "startYear": 1300,
+    "endYear": null,
+    "summary": "A kingdom on the shore of Lake Victoria that still has a king.",
+    "body": "Tradition says Kato Kintu founded Buganda, and its beginning is placed between the 12th and 14th centuries. The kabaka rules, and the people belong to clans, each with its own totem.\n\nBuganda was one of the strongest states in East Africa in the 18th and 19th centuries, and the British built their protectorate around it. The Ugandan government abolished the kingdoms in 1967. The monarchy came back in 1993.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "Buganda",
+        "url": "https://en.wikipedia.org/wiki/Buganda"
+      }
+    ]
+  },
+  {
+    "kind": "state",
+    "slug": "zulu-kingdom",
+    "title": "Zulu Kingdom",
+    "countries": [
+      "ZA"
+    ],
+    "startYear": 1816,
+    "endYear": 1897,
+    "summary": "The kingdom built by Shaka in south-eastern Africa.",
+    "body": "Shaka became king in 1816. He organised young men into regiments and brought many clans under one rule. The time was violent, and historians still discuss how much of that came from Zulu expansion and how much from trade, drought and colonial pressure.\n\nIn January 1879 the Zulu army defeated the British at Isandlwana. Britain won the war in July. The land was joined to Natal in 1897. KwaZulu-Natal still has a Zulu king.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "Zulu Kingdom",
+        "url": "https://en.wikipedia.org/wiki/Zulu_Kingdom"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "amanirenas",
+    "title": "Amanirenas",
+    "countries": [
+      "SD"
+    ],
+    "startYear": -60,
+    "endYear": -10,
+    "summary": "Queen of Kush who fought Rome and negotiated peace.",
+    "body": "Amanirenas ruled from Meroë in the 1st century BC. Her army attacked Roman Egypt around 25 BC and took Syene and Elephantine. Rome hit back, but the war ended in talks with Augustus and Kush stayed independent.\n\nThe Greek writer Strabo says she was blind in one eye.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "Amanirenas",
+        "url": "https://en.wikipedia.org/wiki/Amanirenas"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "mansa-musa",
+    "title": "Mansa Musa",
+    "countries": [
+      "ML"
+    ],
+    "startYear": 1280,
+    "endYear": 1337,
+    "summary": "Ruler of Mali at its largest, known for his pilgrimage to Mecca.",
+    "body": "Musa ruled Mali from about 1312. The empire controlled gold from Bambuk and Bure and taxed salt from the north. In 1324 he travelled to Mecca through Cairo, and he gave away so much gold that people wrote about it for a long time.\n\nHe's shown holding a gold coin on the Catalan Atlas of 1375. Guesses about how much he owned in today's money are not reliable.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "Mansa Musa",
+        "url": "https://en.wikipedia.org/wiki/Mansa_Musa"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "ibn-khaldun",
+    "title": "Ibn Khaldun",
+    "countries": [
+      "TN",
+      "EG"
+    ],
+    "startYear": 1332,
+    "endYear": 1406,
+    "summary": "Historian from Tunis who asked why states rise and fall.",
+    "body": "Ibn Khaldun was born in Tunis in 1332 and died in Cairo in 1406. In the Muqaddimah he tried to explain history through economics, group loyalty and the way people live, and didn't stop at listing kings.\n\nHis word for group loyalty is asabiyyah. Many people see him as one of the founders of sociology.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "Ibn Khaldun",
+        "url": "https://en.wikipedia.org/wiki/Ibn_Khaldun"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "nzinga-of-ndongo-and-matamba",
+    "title": "Nzinga of Ndongo and Matamba",
+    "countries": [
+      "AO"
+    ],
+    "startYear": 1583,
+    "endYear": 1663,
+    "summary": "Queen who resisted the Portuguese for about thirty years.",
+    "body": "Nzinga represented Ndongo as an ambassador to the Portuguese before she took power in 1624. She was driven out, then conquered Matamba in the 1630s and used it as her base.\n\nIn 1641 she made an alliance with the Dutch against Portugal. A peace treaty was signed in 1656. She died in 1663, about eighty years old.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "Nzinga of Ndongo and Matamba",
+        "url": "https://en.wikipedia.org/wiki/Nzinga_of_Ndongo_and_Matamba"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "moshoeshoe-i",
+    "title": "Moshoeshoe I",
+    "countries": [
+      "LS"
+    ],
+    "startYear": 1786,
+    "endYear": 1870,
+    "summary": "Founder of the Basotho nation.",
+    "body": "Moshoeshoe was born around 1786 at Menkhoaneng. He gathered refugees and scattered clans in a time of war and drought, and he made the mountain of Thaba Bosiu his home because it was easy to defend.\n\nHe was known for settling conflicts by talking. When Boer settlers took more and more land he asked for British protection, which came in 1868.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "Moshoeshoe I",
+        "url": "https://en.wikipedia.org/wiki/Moshoeshoe_I"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "samori-ture",
+    "title": "Samori Ture",
+    "countries": [
+      "GN",
+      "ML",
+      "CI",
+      "SL",
+      "BF"
+    ],
+    "startYear": 1830,
+    "endYear": 1900,
+    "summary": "Founder of an empire that held off France for sixteen years.",
+    "body": "Samori was the son of a Dyula weaver and started as a trader. He learned to use firearms while serving the people who had captured his mother. By 1878 he had his own state.\n\nHe fought the French from 1882 until they captured him in 1898, and he died in exile in Gabon in 1900. Ahmed Sékou Touré, the first president of Guinea, was his great-grandson.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "Samori Ture",
+        "url": "https://en.wikipedia.org/wiki/Samori_Ture"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "yaa-asantewaa",
+    "title": "Yaa Asantewaa",
+    "countries": [
+      "GH",
+      "SC"
+    ],
+    "startYear": 1840,
+    "endYear": 1921,
+    "summary": "Queen Mother of Ejisu who led the War of the Golden Stool.",
+    "body": "In 1896 the British sent Asantehene Prempeh I and other leaders into exile. Four years later the governor demanded the Golden Stool. Yaa Asantewaa, a farmer and the Queen Mother of Ejisu, took command of the resistance.\n\nThe British won and exiled her to Seychelles, where she died in 1921. They never got the stool.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "Yaa Asantewaa",
+        "url": "https://en.wikipedia.org/wiki/Yaa_Asantewaa"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "menelik-ii",
+    "title": "Menelik II",
+    "countries": [
+      "ET"
+    ],
+    "startYear": 1844,
+    "endYear": 1913,
+    "summary": "Emperor who defeated Italy at Adwa.",
+    "body": "Menelik was king of Shewa from 1866 and emperor from 1889. Italy used a treaty with two different versions to claim Ethiopia as a protectorate. Menelik rejected it, and his army won the Battle of Adwa in 1896 together with troops brought by Empress Taytu Betul.\n\nHe founded Addis Ababa. His campaigns in the south also brought many peoples into the empire by force.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "Menelik II",
+        "url": "https://en.wikipedia.org/wiki/Menelik_II"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "kwame-nkrumah",
+    "title": "Kwame Nkrumah",
+    "countries": [
+      "GH"
+    ],
+    "startYear": 1909,
+    "endYear": 1972,
+    "summary": "First leader of independent Ghana and a voice for African unity.",
+    "body": "Nkrumah studied in the United States and came back to lead the movement for self-government. He became prime minister in 1952, led Ghana to independence in 1957 and was president from 1960.\n\nHe helped found the Organisation of African Unity. His government also jailed opponents and made Ghana a one-party state. The army removed him in 1966, and he died in Bucharest in 1972.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "Kwame Nkrumah",
+        "url": "https://en.wikipedia.org/wiki/Kwame_Nkrumah"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "amilcar-cabral",
+    "title": "Amílcar Cabral",
+    "countries": [
+      "GW",
+      "CV"
+    ],
+    "startYear": 1924,
+    "endYear": 1973,
+    "summary": "Agronomist who led the struggle against Portuguese rule.",
+    "body": "Cabral was born in Bafatá to Cape Verdean parents and trained as an agricultural engineer. His work on farm surveys taught him how rural people lived, and he used that knowledge to organise the PAIGC.\n\nHe wrote about culture as part of freedom. He was shot dead in Conakry in January 1973, about eight months before Guinea-Bissau declared independence.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "Amílcar Cabral",
+        "url": "https://en.wikipedia.org/wiki/Amílcar_Cabral"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "patrice-lumumba",
+    "title": "Patrice Lumumba",
+    "countries": [
+      "CD"
+    ],
+    "startYear": 1925,
+    "endYear": 1961,
+    "summary": "First prime minister of independent Congo.",
+    "body": "Lumumba led the Congolese National Movement from 1958 and became prime minister in June 1960. Within weeks the army mutinied and Katanga broke away.\n\nThe president dismissed him in September. He was handed to his enemies in Katanga and shot in January 1961, with Belgian officers present. He was 35.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "Patrice Lumumba",
+        "url": "https://en.wikipedia.org/wiki/Patrice_Lumumba"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "cheikh-anta-diop",
+    "title": "Cheikh Anta Diop",
+    "countries": [
+      "SN"
+    ],
+    "startYear": 1923,
+    "endYear": 1986,
+    "summary": "Historian and scientist who put African history at the centre of his work.",
+    "body": "Diop studied in Paris and later ran a radiocarbon laboratory in Dakar. He argued that ancient Egypt was an African civilisation and should be studied with the rest of the continent.\n\nSome scholars have criticised his sources and his ideas about race, while others defend him. The university in Dakar has his name.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "Cheikh Anta Diop",
+        "url": "https://en.wikipedia.org/wiki/Cheikh_Anta_Diop"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "nelson-mandela",
+    "title": "Nelson Mandela",
+    "countries": [
+      "ZA"
+    ],
+    "startYear": 1918,
+    "endYear": 2013,
+    "summary": "First president elected by all South Africans.",
+    "body": "Mandela was a lawyer and a leader of the African National Congress. He spent 27 years in prison under apartheid and was freed in 1990.\n\nHe shared the Nobel Peace Prize with F. W. de Klerk in 1993. After the 1994 election he was president for one term, until 1999.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "Nelson Mandela",
+        "url": "https://en.wikipedia.org/wiki/Nelson_Mandela"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "chinua-achebe",
+    "title": "Chinua Achebe",
+    "countries": [
+      "NG"
+    ],
+    "startYear": 1930,
+    "endYear": 2013,
+    "summary": "Novelist who wrote Things Fall Apart.",
+    "body": "Achebe grew up in Ogidi between Igbo traditions and the church. As a student he became angry at how European books described Africans. Things Fall Apart came out in 1958 and tells the story of an Igbo community when missionaries and colonial officers arrive.\n\nHe was also the first editor of the African Writers Series, which helped Ngũgĩ wa Thiong'o, Flora Nwapa and others reach readers.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "Chinua Achebe",
+        "url": "https://en.wikipedia.org/wiki/Chinua_Achebe"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "wangari-maathai",
+    "title": "Wangarĩ Maathai",
+    "countries": [
+      "KE"
+    ],
+    "startYear": 1940,
+    "endYear": 2011,
+    "summary": "Founder of the Green Belt Movement and Nobel Peace Prize winner.",
+    "body": "Maathai got her doctorate from the University of Nairobi and was the first woman in East and Central Africa to do so. In 1977 she started the Green Belt Movement, which paid rural women small amounts to plant trees.\n\nShe was beaten and arrested for her protests against land grabbing. In 2004 she became the first African woman to win the Nobel Peace Prize.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "Wangari Maathai",
+        "url": "https://en.wikipedia.org/wiki/Wangari_Maathai"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "john-garang",
+    "title": "John Garang",
+    "countries": [
+      "SS",
+      "SD"
+    ],
+    "startYear": 1945,
+    "endYear": 2005,
+    "summary": "Leader of the movement that fought for the people of southern Sudan.",
+    "body": "John Garang de Mabior was born in Wangulei in Twic East and lost his parents while he was a child. He studied economics in the United States. From 1983 he led the Sudan People's Liberation Movement and Army.\n\nHe signed the peace agreement of January 2005 and became First Vice President of Sudan in July. Three weeks later he died in a helicopter crash. South Sudan became independent in 2011.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "John Garang",
+        "url": "https://en.wikipedia.org/wiki/John_Garang"
+      }
+    ]
+  },
+  {
+    "kind": "knowledge",
+    "slug": "zai-planting-pits",
+    "title": "Zai planting pits",
+    "countries": [
+      "BF",
+      "ML",
+      "NE"
+    ],
+    "startYear": null,
+    "endYear": null,
+    "summary": "Small pits that catch rain and compost so crops can grow on hard, bare land.",
+    "body": "Before the rains, farmers dig pits about 30 cm wide and 15 to 20 cm deep, roughly 90 cm apart. They put compost or manure in each one. When rain comes, water runs into the pits and stays near the roots.\n\nThe practice started in northern and central Burkina Faso and it helps bring dead land back into use. Farmers often add lines of stones across the slope.\n\nIt takes a lot of work by hand, and it does best on gentle slopes in dry areas.",
+    "community": "Farmers of the Yatenga region and the Sahel",
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "FAO",
+        "title": "Soil and water conservation: technical section",
+        "url": "https://www.fao.org/4/x5301e/x5301e0a.htm"
+      },
+      {
+        "publisher": "FAO",
+        "title": "Community and indigenous strategies for climate change adaptation",
+        "url": "https://www.fao.org/platforms/water-scarcity/Knowledge/knowledge-products/detail/strategy-report--compendium-of-community-and-indigenous-strategies-for-climate-change-adaptation-focus-on-addressing-water-scarcity-in-agriculture/en"
+      }
+    ]
+  },
+  {
+    "kind": "knowledge",
+    "slug": "konso-stone-terraces",
+    "title": "Konso stone terraces",
+    "countries": [
+      "ET"
+    ],
+    "startYear": 1600,
+    "endYear": null,
+    "summary": "Dry stone walls that hold soil and water on steep hills.",
+    "body": "The Konso live in dry highlands where rain is irregular. For more than 400 years they've built terraces with stone walls, some up to 5 metres high. The walls slow the water, keep the soil and let the extra flow out safely.\n\nFields are mixed. Sorghum and finger millet grow with beans, coffee and the cabbage tree, whose leaves are eaten. Each clan has its part in keeping the walls repaired.",
+    "community": "Konso",
+    "custodians": "Konso clans and elders",
+    "sources": [
+      {
+        "publisher": "UNESCO World Heritage Centre",
+        "title": "Konso Cultural Landscape",
+        "url": "https://whc.unesco.org/en/list/1333/"
+      },
+      {
+        "publisher": "FAO",
+        "title": "Lessons from the past",
+        "url": "https://www.fao.org/4/z5700e/z5700e04.htm"
+      }
+    ]
+  },
+  {
+    "kind": "knowledge",
+    "slug": "gedeo-forest-farming",
+    "title": "Gedeo forest farming",
+    "countries": [
+      "ET"
+    ],
+    "startYear": null,
+    "endYear": null,
+    "summary": "Coffee and enset grown in layers under old trees.",
+    "body": "Gedeo farmers keep tall indigenous trees and grow enset below them, then coffee and smaller crops below that. Every plant has its own layer. The system feeds one of the most crowded rural areas in Africa and keeps the soil covered.\n\nA council of elders, the Songo, and a set of customary rules called Ballee guide how people use the land. Some forests are sacred and nobody cuts trees there.",
+    "community": "Gedeo",
+    "custodians": "Songo council of elders",
+    "sources": [
+      {
+        "publisher": "UNESCO World Heritage Centre",
+        "title": "The Gedeo Cultural Landscape",
+        "url": "https://whc.unesco.org/en/list/1641/"
+      }
+    ]
+  },
+  {
+    "kind": "knowledge",
+    "slug": "foggara-water-sharing",
+    "title": "Foggara water sharing",
+    "countries": [
+      "DZ"
+    ],
+    "startYear": null,
+    "endYear": null,
+    "summary": "Desert channels and the experts who measure each share of water.",
+    "body": "In Touat and Tidikelt, villages get water through channels called foggaras. Water measurers work out each family's share and repair the comb-shaped stones that divide the flow.\n\nThe work needs calculation and also manual skill. Few young people are learning it, so UNESCO put it on its urgent safeguarding list in 2018.",
+    "community": "Ksour communities of Touat and Tidikelt",
+    "custodians": "Water measurers",
+    "sources": [
+      {
+        "publisher": "UNESCO Intangible Cultural Heritage",
+        "title": "Water measurers of the foggaras of Touat and Tidikelt",
+        "url": "https://ich.unesco.org/en/USL/knowledge-and-skills-of-the-water-measurers-of-the-foggaras-or-water-bailiffs-of-touat-and-tidikelt-01274"
+      }
+    ]
+  },
+  {
+    "kind": "knowledge",
+    "slug": "kaya-forests-of-the-mijikenda",
+    "title": "Kaya forests of the Mijikenda",
+    "countries": [
+      "KE"
+    ],
+    "startYear": null,
+    "endYear": null,
+    "summary": "Forests on the Kenyan coast protected by community rules.",
+    "body": "The Mijikenda are nine related peoples. Their kayas were fortified settlements inside forest, and custom controls what may be taken from them. This has kept many plants and animals alive there.\n\nCouncils of elders, the Kambi, look after the kayas. Ceremonies and sacred places belong to the community, so we don't describe them here.",
+    "community": "Mijikenda",
+    "custodians": "Kambi councils of elders",
+    "sources": [
+      {
+        "publisher": "UNESCO Intangible Cultural Heritage",
+        "title": "Traditions and practices associated with the Kayas",
+        "url": "https://ich.unesco.org/en/USL/traditions-and-practices-associated-with-the-kayas-in-the-sacred-forests-of-the-mijikenda-00313"
+      }
+    ]
+  },
+  {
+    "kind": "knowledge",
+    "slug": "gada-system",
+    "title": "Gada system",
+    "countries": [
+      "ET"
+    ],
+    "startYear": null,
+    "endYear": null,
+    "summary": "An Oromo way of governing where leadership changes every eight years.",
+    "body": "Gada divides men into five classes. One class governs for eight years, with a chairperson, officials and an assembly, and then hands over to the next. It deals with conflict, compensation and the protection of women's rights, on which women are consulted.\n\nOral historians teach laws, history and how time is counted. Meetings are held under a sycamore tree.",
+    "community": "Oromo",
+    "custodians": "Gada classes and oral historians",
+    "sources": [
+      {
+        "publisher": "UNESCO Intangible Cultural Heritage",
+        "title": "Gada system of the Oromo",
+        "url": "https://ich.unesco.org/en/RL/gada-system-an-indigenous-democratic-socio-political-system-of-the-oromo-01164"
+      }
+    ]
+  },
+  {
+    "kind": "knowledge",
+    "slug": "sona-sand-drawings",
+    "title": "Sona sand drawings",
+    "countries": [
+      "AO"
+    ],
+    "startYear": null,
+    "endYear": null,
+    "summary": "Drawings made with one line around a grid of dots.",
+    "body": "Lunda Cokwe people mark points in sand with two fingers and then trace lines around them. The drawings carry stories and help people remember. Teachers now use them for lessons in geometry.\n\nSome parts are taught only during initiation. This entry covers only what is shown in public.",
+    "community": "Lunda Cokwe",
+    "custodians": "Akwa kuta sona",
+    "sources": [
+      {
+        "publisher": "UNESCO Intangible Cultural Heritage",
+        "title": "Sona, drawings and geometric figures on sand",
+        "url": "https://ich.unesco.org/en/RL/sona-drawings-and-geometric-figures-on-sand-01994"
+      }
+    ]
+  },
+  {
+    "kind": "knowledge",
+    "slug": "barkcloth-making",
+    "title": "Barkcloth making",
+    "countries": [
+      "UG"
+    ],
+    "startYear": null,
+    "endYear": null,
+    "summary": "Cloth beaten from the bark of the mutuba tree.",
+    "body": "Craftsmen take the inner bark of the mutuba tree (Ficus natalensis) in the wet season. They beat it with wooden mallets in an open shed until it's soft and even. The usual colour is a reddish brown, while cloth for kings and chiefs is dyed white or black.\n\nCotton nearly ended the craft in the 19th century. It's still worn at coronations, funerals and gatherings.",
+    "community": "Baganda",
+    "custodians": "Ngonge clan, led by the kaboggoza",
+    "sources": [
+      {
+        "publisher": "UNESCO Intangible Cultural Heritage",
+        "title": "Barkcloth making in Uganda",
+        "url": "https://ich.unesco.org/en/RL/barkcloth-making-in-uganda-00139"
+      }
+    ]
+  },
+  {
+    "kind": "knowledge",
+    "slug": "kente-weaving",
+    "title": "Kente weaving",
+    "countries": [
+      "GH"
+    ],
+    "startYear": null,
+    "endYear": null,
+    "summary": "Strips of patterned cloth with names taken from proverbs.",
+    "body": "Weavers make narrow strips on horizontal looms and sew them together. Silk, cotton and rayon are used. A person's age and position can influence the colours, and each design has a name, often from a proverb or an event.\n\nA chief weaver keeps the standard and settles disputes. The craft is learned in families, from masters and also in schools.",
+    "community": "Weaving communities of Ghana",
+    "custodians": "Chief weavers",
+    "sources": [
+      {
+        "publisher": "UNESCO Intangible Cultural Heritage",
+        "title": "Craftsmanship of traditional woven textile Kente",
+        "url": "https://ich.unesco.org/en/RL/craftsmanship-of-traditional-woven-textile-kente-02130"
+      }
+    ]
+  },
+  {
+    "kind": "knowledge",
+    "slug": "bogolanfini-mud-cloth",
+    "title": "Bògòlanfini mud cloth",
+    "countries": [
+      "ML"
+    ],
+    "startYear": null,
+    "endYear": null,
+    "summary": "Cotton dyed with plants and painted with mud.",
+    "body": "The name means made with earth. Cotton is spun and woven, then soaked in a solution made from plants. When mud is painted on it, a natural reaction leaves dark patterns.\n\nThe designs show nature, animals and daily life. UNESCO added the practice to its list in 2026.",
+    "community": "Several communities in Mali",
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "UNESCO Intangible Cultural Heritage",
+        "title": "Bôgôlan, traditional dyeing in Mali",
+        "url": "https://ich.unesco.org/en/RL/cultural-practices-and-expressions-related-to-bogolan-traditional-dyeing-in-mali-02403"
+      }
+    ]
+  },
+  {
+    "kind": "knowledge",
+    "slug": "argan-oil",
+    "title": "Argan oil",
+    "countries": [
+      "MA"
+    ],
+    "startYear": null,
+    "endYear": null,
+    "summary": "Oil pressed from the nuts of a tree found in south-west Morocco.",
+    "body": "Women in the Arganeraie reserve dry the fruit, take off the pulp and grind the kernels in a hand mill made by local craftspeople. Warm water is added little by little while the paste is mixed.\n\nThe oil is used in food, medicine and cosmetics. Mothers teach the work to their daughters from a young age.",
+    "community": "Rural communities of the Arganeraie Biosphere Reserve",
+    "custodians": "Argan women",
+    "sources": [
+      {
+        "publisher": "UNESCO Intangible Cultural Heritage",
+        "title": "Argan, practices and know-how",
+        "url": "https://ich.unesco.org/en/RL/argan-practices-and-know-how-concerning-the-argan-tree-00955"
+      }
+    ]
+  },
+  {
+    "kind": "knowledge",
+    "slug": "attieke",
+    "title": "Attiéké",
+    "countries": [
+      "CI"
+    ],
+    "startYear": null,
+    "endYear": null,
+    "summary": "Steamed cassava from the lagoon peoples.",
+    "body": "Cassava is grated and mixed with some that has already fermented. It's then pressed, made into grains and steamed. Men usually grow and transport the cassava, and women prepare and sell the attiéké.\n\nThe work gives many women their own income.",
+    "community": "Lagoon peoples of Côte d’Ivoire",
+    "custodians": "Women producers",
+    "sources": [
+      {
+        "publisher": "UNESCO Intangible Cultural Heritage",
+        "title": "Skills related to Attiéké production",
+        "url": "https://ich.unesco.org/en/RL/skills-related-to-attieke-production-in-cote-d-ivoire-02086"
+      }
+    ]
+  },
+  {
+    "kind": "knowledge",
+    "slug": "couscous",
+    "title": "Couscous",
+    "countries": [
+      "DZ",
+      "MR",
+      "MA",
+      "TN"
+    ],
+    "startYear": null,
+    "endYear": null,
+    "summary": "Semolina rolled by hand and steamed, shared by four countries.",
+    "body": "The grain is ground into semolina, rolled by hand, steamed and then cooked. Vegetables and meat change with the region and season. People learn by watching.\n\nAlgeria, Mauritania, Morocco and Tunisia put it forward to UNESCO together, and it was listed in 2020.",
+    "community": "Communities across the Maghreb",
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "UNESCO Intangible Cultural Heritage",
+        "title": "Production and consumption of couscous",
+        "url": "https://ich.unesco.org/en/RL/knowledge-know-how-and-practices-pertaining-to-the-production-and-consumption-of-couscous-01602"
+      }
+    ]
+  },
+  {
+    "kind": "knowledge",
+    "slug": "date-palm-growing",
+    "title": "Date palm growing",
+    "countries": [
+      "EG",
+      "MR",
+      "MA",
+      "SD",
+      "TN"
+    ],
+    "startYear": null,
+    "endYear": null,
+    "summary": "Oasis farming built around one tree.",
+    "body": "Date palms send their roots deep to find water, so they can live in oases where little else grows. People know how to plant and care for them, and they use the leaves and fibre for baskets, rope and building.\n\nDates have been a main food in dry regions for centuries. The practice is shared with many countries in the Arab region.",
+    "community": "Oasis communities",
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "UNESCO Intangible Cultural Heritage",
+        "title": "Date palm, knowledge, skills, traditions and practices",
+        "url": "https://ich.unesco.org/en/RL/date-palm-knowledge-skills-traditions-and-practices-01902"
+      }
+    ]
+  },
+  {
+    "kind": "knowledge",
+    "slug": "kgatleng-pottery",
+    "title": "Kgatleng pottery",
+    "countries": [
+      "BW"
+    ],
+    "startYear": null,
+    "endYear": null,
+    "summary": "Hand-built pots made by women in south-eastern Botswana.",
+    "body": "Bakgatla ba Kgafela potters mix clay, weathered sandstone, iron oxide and cow dung. They build each pot by hand from the base to the rim, smooth it with a wooden paddle and fire it in a pit. The pots hold water, beer and sorghum meal.\n\nThe skill goes from mother to daughter, but there are few master potters left. It's been on UNESCO's urgent list since 2012.",
+    "community": "Bakgatla ba Kgafela",
+    "custodians": "Women master potters",
+    "sources": [
+      {
+        "publisher": "UNESCO Intangible Cultural Heritage",
+        "title": "Earthenware pottery-making skills in Kgatleng District",
+        "url": "https://ich.unesco.org/en/USL/earthenware-pottery-making-skills-in-botswana-s-kgatleng-district-00753"
+      }
+    ]
+  },
+  {
+    "kind": "knowledge",
+    "slug": "marula-fruit-festival",
+    "title": "Marula fruit festival",
+    "countries": [
+      "NA"
+    ],
+    "startYear": null,
+    "endYear": null,
+    "summary": "Aawambo communities make and share a drink from marula.",
+    "body": "When marula fruit ripens, women collect it with the help of young people. They press out the juice and leave it in clay pots for two to seven days. Men carve cups and make tools from cattle horn.\n\nWhile people work they talk about family problems, sing and teach basketry and pottery. The festival is held between March and April.",
+    "community": "Eight Aawambo communities of northern Namibia",
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "UNESCO Intangible Cultural Heritage",
+        "title": "Oshituthi shomagongo, marula fruit festival",
+        "url": "https://ich.unesco.org/en/RL/oshituthi-shomagongo-marula-fruit-festival-01089"
+      }
+    ]
+  },
+  {
+    "kind": "knowledge",
+    "slug": "mbira-and-sansi",
+    "title": "Mbira and sansi",
+    "countries": [
+      "ZW",
+      "MW"
+    ],
+    "startYear": null,
+    "endYear": null,
+    "summary": "A wooden board with metal keys played with the thumbs.",
+    "body": "Makers fix metal keys on a wooden board, and sometimes put it inside a calabash so it sounds louder. Old spoon handles, bicycle spokes and spring wire can all be used for keys. The music goes in circles, with small changes each time.\n\nSongs give advice, criticise bad behaviour and tell of past events.",
+    "community": "Communities in Zimbabwe and Malawi",
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "UNESCO Intangible Cultural Heritage",
+        "title": "Art of crafting and playing Mbira/Sansi",
+        "url": "https://ich.unesco.org/en/RL/art-of-crafting-and-playing-mbira-sansi-the-finger-plucking-traditional-musical-instrument-in-malawi-and-zimbabwe-01541"
+      }
+    ]
+  },
+  {
+    "kind": "knowledge",
+    "slug": "harissa",
+    "title": "Harissa",
+    "countries": [
+      "TN"
+    ],
+    "startYear": null,
+    "endYear": null,
+    "summary": "Chilli paste made at home by families and neighbours.",
+    "body": "Chilli peppers are dried in the sun, opened and cleaned. Then they're ground with salt, garlic and coriander and kept in glass or clay jars. Women usually make it together.\n\nFarmers follow a calendar for sowing the peppers and avoid days that are thought to be unlucky.",
+    "community": "Tunisian families and farming communities",
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "UNESCO Intangible Cultural Heritage",
+        "title": "Harissa, knowledge, skills and culinary and social practices",
+        "url": "https://ich.unesco.org/en/RL/harissa-knowledge-skills-and-culinary-and-social-practices-01710"
+      }
+    ]
+  },
+  {
+    "kind": "history",
+    "slug": "first-modern-humans",
+    "title": "First modern humans",
+    "countries": [
+      "ET",
+      "MA",
+      "ZA"
+    ],
+    "startYear": -300000,
+    "endYear": null,
+    "summary": "The oldest known fossils of our species come from Africa.",
+    "body": "Fossils from Jebel Irhoud in Morocco are about 300,000 years old. Others from Omo Kibish and Herto in Ethiopia are younger. All people alive today have ancestors who lived in Africa.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "Early modern human",
+        "url": "https://en.wikipedia.org/wiki/Early_modern_human"
+      }
+    ]
+  },
+  {
+    "kind": "history",
+    "slug": "bantu-expansion",
+    "title": "Bantu expansion",
+    "countries": [
+      "CM",
+      "CD",
+      "KE",
+      "ZA"
+    ],
+    "startYear": -3000,
+    "endYear": 500,
+    "summary": "Farmers and their languages spread across half the continent.",
+    "body": "Bantu languages started near today's border between Cameroon and Nigeria. Over several thousand years speakers moved east and south, in many small steps. They mixed with the people already there. Hundreds of languages, including Swahili, Zulu, Kinyarwanda and Lingala, belong to this family.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "Bantu expansion",
+        "url": "https://en.wikipedia.org/wiki/Bantu_expansion"
+      }
+    ]
+  },
+  {
+    "kind": "history",
+    "slug": "trans-saharan-trade",
+    "title": "Trans-Saharan trade",
+    "countries": [
+      "MR",
+      "ML",
+      "NE",
+      "DZ",
+      "LY",
+      "MA"
+    ],
+    "startYear": 700,
+    "endYear": 1600,
+    "summary": "Camel caravans carried gold, salt, books and people across the desert.",
+    "body": "Camels made regular desert crossings possible. People crossed the Sahara long before, but the trade was at its height between the 8th century and the early 17th. Gold and enslaved people went north, and salt, cloth and horses came south. Islam and Arabic writing travelled on the same roads. Towns such as Timbuktu, Agadez and Sijilmasa grew because of this trade.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "Trans-Saharan trade",
+        "url": "https://en.wikipedia.org/wiki/Trans-Saharan_trade"
+      }
+    ]
+  },
+  {
+    "kind": "history",
+    "slug": "atlantic-slave-trade",
+    "title": "Atlantic slave trade",
+    "countries": [
+      "AO",
+      "BJ",
+      "GH",
+      "NG",
+      "SN",
+      "SL"
+    ],
+    "startYear": 1500,
+    "endYear": 1867,
+    "summary": "About 12.5 million Africans were forced onto ships to the Americas.",
+    "body": "European traders bought captives at the coast from the 16th to the 19th century. More than 12 million people were put on ships and about 10.7 million arrived alive. The trade broke communities and fed wars inland. Enslaved people resisted at every stage, on land and at sea.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "Atlantic slave trade",
+        "url": "https://en.wikipedia.org/wiki/Atlantic_slave_trade"
+      }
+    ]
+  },
+  {
+    "kind": "history",
+    "slug": "berlin-conference",
+    "title": "Berlin Conference",
+    "countries": [],
+    "startYear": 1884,
+    "endYear": 1885,
+    "summary": "European powers set rules for taking African land. No African was invited.",
+    "body": "Fourteen states, including the United States and the Ottoman Empire, met in Berlin from November 1884 to February 1885. They agreed how to claim territory in Africa. By 1914 only Ethiopia and Liberia were independent. Many borders of that time are still used.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "Berlin Conference",
+        "url": "https://en.wikipedia.org/wiki/Berlin_Conference"
+      }
+    ]
+  },
+  {
+    "kind": "history",
+    "slug": "fifth-pan-african-congress",
+    "title": "Fifth Pan-African Congress",
+    "countries": [],
+    "startYear": 1945,
+    "endYear": 1945,
+    "summary": "Activists meet in Manchester and call for an end to colonial rule.",
+    "body": "Delegates included Kwame Nkrumah, Jomo Kenyatta and W. E. B. Du Bois. Earlier congresses had asked for reform. This one demanded independence, and several people in the room later led their countries.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "Pan-African Congress",
+        "url": "https://en.wikipedia.org/wiki/Pan-African_Congress"
+      }
+    ]
+  },
+  {
+    "kind": "history",
+    "slug": "year-of-africa",
+    "title": "Year of Africa",
+    "countries": [
+      "CM",
+      "TG",
+      "MG",
+      "CD",
+      "SO",
+      "BJ",
+      "NE",
+      "BF",
+      "CI",
+      "TD",
+      "CF",
+      "CG",
+      "GA",
+      "SN",
+      "ML",
+      "NG",
+      "MR"
+    ],
+    "startYear": 1960,
+    "endYear": 1960,
+    "summary": "Seventeen African countries become independent in one year.",
+    "body": "Fourteen of the seventeen had been ruled by France. The others were Nigeria, Somalia and the Congo. Their arrival changed the United Nations, which passed a declaration against colonialism in December 1960.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "Year of Africa",
+        "url": "https://en.wikipedia.org/wiki/Year_of_Africa"
+      }
+    ]
+  },
+  {
+    "kind": "history",
+    "slug": "organisation-of-african-unity",
+    "title": "Organisation of African Unity",
+    "countries": [
+      "ET"
+    ],
+    "startYear": 1963,
+    "endYear": 2002,
+    "summary": "Independent states form one organisation in Addis Ababa.",
+    "body": "Thirty-two governments signed the charter on 25 May 1963, which is now celebrated as Africa Day. The OAU supported liberation movements in southern Africa. In 1964 its members agreed to keep the borders they had at independence.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "Organisation of African Unity",
+        "url": "https://en.wikipedia.org/wiki/Organisation_of_African_Unity"
+      }
+    ]
+  },
+  {
+    "kind": "history",
+    "slug": "african-union",
+    "title": "African Union",
+    "countries": [
+      "ET"
+    ],
+    "startYear": 2002,
+    "endYear": null,
+    "summary": "The African Union replaces the OAU.",
+    "body": "The AU was launched in Durban in July 2002 and has its headquarters in Addis Ababa. It has 55 members, including the Sahrawi Republic, whose territory is disputed. It can step in when there is genocide, war crimes or crimes against humanity in a member state.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "African Union",
+        "url": "https://en.wikipedia.org/wiki/African_Union"
+      }
+    ]
+  },
+  {
+    "kind": "history",
+    "slug": "african-continental-free-trade-area",
+    "title": "African Continental Free Trade Area",
+    "countries": [
+      "GH",
+      "RW"
+    ],
+    "startYear": 2018,
+    "endYear": null,
+    "summary": "Countries agree to build one market across the continent.",
+    "body": "The agreement was signed in Kigali on 21 March 2018, and trading under it began on 1 January 2021. Its secretariat is in Accra.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "publisher": "Wikipedia",
+        "title": "African Continental Free Trade Area",
+        "url": "https://en.wikipedia.org/wiki/African_Continental_Free_Trade_Area"
+      }
+    ]
+  }
+]

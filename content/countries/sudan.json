@@ -1,0 +1,55 @@
+{
+  "iso": "SD",
+  "slug": "sudan",
+  "name": "Sudan",
+  "officialName": "Republic of the Sudan",
+  "region": "Eastern Africa",
+  "capital": "Khartoum",
+  "areaKm2": 1886068,
+  "population": 51767437,
+  "populationNote": "2025 estimate",
+  "languages": "Arabic, English",
+  "currency": "Sudanese pound",
+  "independenceDate": "1956-01-01",
+  "independenceFrom": "United Kingdom and Egypt",
+  "summary": "The kingdoms of Kerma and Kush grew on the Nile in northern Sudan, and Sudan has more ancient pyramids than Egypt. The Christian kingdoms of Nobatia, Makuria and Alodia came next. Egypt invaded in 1820, and the Mahdi's followers took Khartoum in 1885. South Sudan separated in 2011.",
+  "events": [
+    {
+      "year": -2500,
+      "title": "Kerma",
+      "text": "One of the first cities in inner Africa grows near the Third Cataract."
+    },
+    {
+      "year": 1885,
+      "title": "Mahdist State",
+      "text": "The Mahdi's army captures Khartoum."
+    },
+    {
+      "year": 1956,
+      "title": "Independence",
+      "text": "Sudan becomes independent on 1 January 1956."
+    },
+    {
+      "year": 2019,
+      "title": "Bashir removed",
+      "text": "After months of protest the army removes President Omar al-Bashir."
+    },
+    {
+      "year": 2023,
+      "title": "War",
+      "text": "Fighting starts on 15 April 2023 between the army and the Rapid Support Forces."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sudan",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sudan"
+    },
+    {
+      "title": "History of Sudan",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Sudan"
+    }
+  ]
+}

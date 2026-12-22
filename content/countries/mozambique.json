@@ -1,0 +1,50 @@
+{
+  "iso": "MZ",
+  "slug": "mozambique",
+  "name": "Mozambique",
+  "officialName": "Republic of Mozambique",
+  "region": "Southern Africa",
+  "capital": "Maputo",
+  "areaKm2": 801590,
+  "population": 34881007,
+  "populationNote": "2024 estimate",
+  "languages": "Portuguese",
+  "currency": "Metical",
+  "independenceDate": "1975-06-25",
+  "independenceFrom": "Portugal",
+  "summary": "Swahili port towns grew on this coast between the 7th and 11th centuries and traded with Arabia, Persia and India. Vasco da Gama arrived in 1498, and Portuguese settlement began in 1505. After a ten-year war Mozambique won independence, but a civil war followed until 1992.",
+  "events": [
+    {
+      "year": 1505,
+      "title": "Portuguese settlement",
+      "text": "Portugal starts to take over trading towns on the coast."
+    },
+    {
+      "year": 1964,
+      "title": "War of independence",
+      "text": "FRELIMO begins fighting on 25 September 1964."
+    },
+    {
+      "year": 1975,
+      "title": "Independence",
+      "text": "Mozambique becomes independent on 25 June 1975, with Samora Machel as president."
+    },
+    {
+      "year": 1992,
+      "title": "Peace agreement",
+      "text": "The civil war that began in 1977 ends. Multi-party elections follow in 1994."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mozambique",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mozambique"
+    },
+    {
+      "title": "History of Mozambique",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Mozambique"
+    }
+  ]
+}

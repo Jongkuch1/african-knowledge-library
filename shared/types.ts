@@ -1,0 +1,41 @@
+export const REGIONS = ['Northern Africa', 'Western Africa', 'Central Africa', 'Eastern Africa', 'Southern Africa'] as const;
+export type Region = (typeof REGIONS)[number];
+
+export const KINDS = ['history', 'state', 'person', 'knowledge'] as const;
+export type Kind = (typeof KINDS)[number];
+
+export const ACCESS = ['public-domain', 'open-licence', 'free-online', 'library-only'] as const;
+export type Access = (typeof ACCESS)[number];
+
+export interface Source { title: string; publisher: string; url: string | null }
+export interface CountryRef { iso: string; slug: string; name: string }
+export interface CountryCard extends CountryRef { region: Region; capital: string; items: number }
+export interface CountryEvent { year: number; title: string; text: string }
+
+export interface EntryCard {
+  slug: string; kind: Kind; title: string; summary: string;
+  startYear: number | null; endYear: number | null;
+  community: string | null; origin: 'library' | 'community'; countries: CountryRef[];
+}
+export interface Entry extends EntryCard {
+  id: number; body: string; custodians: string | null; contributor: string | null; sources: Source[];
+}
+export interface BookCard {
+  slug: string; title: string; author: string; year: number; language: string; access: Access;
+  topics: string[]; description: string; authorOrigin: string | null; chapters: number; countries: CountryRef[];
+}
+export interface Book extends BookCard { id: number; url: string; context: string | null; contents: { position: number; title: string }[] }
+export interface Chapter { position: number; title: string; body: string; total: number; book: { slug: string; title: string; author: string } }
+
+export interface Country extends CountryCard {
+  officialName: string; areaKm2: number; population: number | null; populationNote: string; languages: string;
+  currency: string; independenceDate: string | null; independenceFrom: string; summary: string;
+  events: CountryEvent[]; entries: EntryCard[]; books: BookCard[]; sources: Source[];
+}
+export interface TimelineItem { year: number; endYear: number | null; title: string; text: string; href: string; place: string; region: Region | null }
+export interface SearchHit { type: 'country' | 'event' | 'book' | Kind; title: string; text: string; href: string }
+export interface User { id: number; name: string; email: string; role: 'member' | 'admin' }
+export type Status = 'pending' | 'published' | 'rejected' | 'hidden';
+export interface Contribution extends Entry { status: Status; reviewNote: string | null; createdAt: string; contributorEmail?: string }
+export interface Report { id: number; message: string; contact: string | null; createdAt: string; entry: { slug: string; title: string; status: Status } | null; entryId: number | null; page: string }
+export interface Home { countries: CountryCard[]; counts: { countries: number; entries: number; books: number; events: number } }

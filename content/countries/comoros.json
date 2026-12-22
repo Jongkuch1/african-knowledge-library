@@ -1,0 +1,45 @@
+{
+  "iso": "KM",
+  "slug": "comoros",
+  "name": "Comoros",
+  "officialName": "Union of the Comoros",
+  "region": "Eastern Africa",
+  "capital": "Moroni",
+  "areaKm2": 1861,
+  "population": 944388,
+  "populationNote": "2026 estimate",
+  "languages": "Comorian, French, Arabic",
+  "currency": "Comorian franc",
+  "independenceDate": "1975-07-06",
+  "independenceFrom": "France",
+  "summary": "The Comoros sit at the northern end of the Mozambique Channel. The state is made up of Grande Comore, Anjouan and Mohéli. Nearby Mayotte is also claimed by the Comoros but is governed by France. Islam is the state religion, and the country is the only Arab League member entirely in the Southern Hemisphere.",
+  "events": [
+    {
+      "year": 1886,
+      "title": "French protection",
+      "text": "Grande Comore, Anjouan and Mohéli come under French rule."
+    },
+    {
+      "year": 1975,
+      "title": "Independence",
+      "text": "The Comoros declares independence on 6 July 1975."
+    },
+    {
+      "year": 2001,
+      "title": "Union of the Comoros",
+      "text": "A new constitution gives the islands more autonomy inside a union."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Comoros",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Comoros"
+    },
+    {
+      "title": "History of Comoros",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Comoros"
+    }
+  ]
+}

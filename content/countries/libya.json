@@ -1,0 +1,50 @@
+{
+  "iso": "LY",
+  "slug": "libya",
+  "name": "Libya",
+  "officialName": "State of Libya",
+  "region": "Northern Africa",
+  "capital": "Tripoli",
+  "areaKm2": 1759541,
+  "population": 7361263,
+  "populationNote": "2024 estimate",
+  "languages": "Arabic",
+  "currency": "Libyan dinar",
+  "independenceDate": "1951-12-24",
+  "independenceFrom": "United Kingdom and France (UN trusteeship)",
+  "summary": "Amazigh peoples lived here before Phoenicians, Greeks and Romans built cities on the coast. Tripolitania came under Ottoman rule in 1551. Italy invaded in 1911 and met long resistance, with Omar al-Mukhtar as its best-known leader. Britain and France ran the country after the Second World War.",
+  "events": [
+    {
+      "year": 1911,
+      "title": "Italian invasion",
+      "text": "Italy attacks Ottoman Libya. Libyan resistance goes on for decades."
+    },
+    {
+      "year": 1951,
+      "title": "Independence",
+      "text": "The Kingdom of Libya is independent from 24 December 1951."
+    },
+    {
+      "year": 1969,
+      "title": "Gaddafi takes power",
+      "text": "A coup on 1 September 1969 ends the monarchy."
+    },
+    {
+      "year": 2011,
+      "title": "Uprising and civil war",
+      "text": "A revolt starts on 17 February 2011 and Gaddafi is killed in October."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Libya",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Libya"
+    },
+    {
+      "title": "History of Libya",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Libya"
+    }
+  ]
+}

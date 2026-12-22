@@ -1,0 +1,50 @@
+{
+  "iso": "RW",
+  "slug": "rwanda",
+  "name": "Rwanda",
+  "officialName": "Republic of Rwanda",
+  "region": "Eastern Africa",
+  "capital": "Kigali",
+  "areaKm2": 26338,
+  "population": 14418145,
+  "populationNote": "2026 estimate",
+  "languages": "Kinyarwanda, English, French, Swahili",
+  "currency": "Rwandan franc",
+  "independenceDate": "1962-07-01",
+  "independenceFrom": "Belgium",
+  "summary": "The Kingdom of Rwanda dates from about the 15th century and slowly brought its neighbours under one crown. Germany and then Belgium ruled through the monarchy, and Belgium hardened the division between Hutu and Tutsi with identity cards. In 1994 more than 800,000 people, most of them Tutsi, were killed in the genocide.",
+  "events": [
+    {
+      "year": 1897,
+      "title": "German rule",
+      "text": "Rwanda is made part of German East Africa. Belgium takes over in 1916."
+    },
+    {
+      "year": 1962,
+      "title": "Independence",
+      "text": "Rwanda becomes independent on 1 July 1962."
+    },
+    {
+      "year": 1994,
+      "title": "Genocide against the Tutsi",
+      "text": "The killing starts on 7 April 1994 and lasts about 100 days."
+    },
+    {
+      "year": 2003,
+      "title": "New constitution",
+      "text": "A new constitution is adopted. It reserves at least 30% of decision-making posts for women."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rwanda",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Rwanda"
+    },
+    {
+      "title": "History of Rwanda",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Rwanda"
+    }
+  ]
+}

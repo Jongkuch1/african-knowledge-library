@@ -1,0 +1,50 @@
+{
+  "iso": "CM",
+  "slug": "cameroon",
+  "name": "Cameroon",
+  "officialName": "Republic of Cameroon",
+  "region": "Central Africa",
+  "capital": "Yaoundé",
+  "areaKm2": 475442,
+  "population": 30987821,
+  "populationNote": "2025 estimate",
+  "languages": "French, English",
+  "currency": "Central African CFA franc",
+  "independenceDate": "1960-01-01",
+  "independenceFrom": "France",
+  "summary": "Cameroon was a German colony, Kamerun, until the First World War, and was then divided between France and Britain. The French part became independent in 1960. The southern part of the British territory joined it in 1961, which is why the country has two official languages.",
+  "events": [
+    {
+      "year": 1884,
+      "title": "German Kamerun",
+      "text": "Germany declares a protectorate on the coast."
+    },
+    {
+      "year": 1960,
+      "title": "Independence",
+      "text": "French Cameroon becomes independent on 1 January 1960."
+    },
+    {
+      "year": 1961,
+      "title": "Two territories join",
+      "text": "British Southern Cameroons joins on 1 October 1961 to form a federal republic."
+    },
+    {
+      "year": 1972,
+      "title": "Unitary state",
+      "text": "A referendum on 20 May 1972 ends the federal system."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cameroon",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cameroon"
+    },
+    {
+      "title": "History of Cameroon",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Cameroon"
+    }
+  ]
+}

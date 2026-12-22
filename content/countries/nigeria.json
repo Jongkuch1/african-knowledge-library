@@ -1,0 +1,55 @@
+{
+  "iso": "NG",
+  "slug": "nigeria",
+  "name": "Nigeria",
+  "officialName": "Federal Republic of Nigeria",
+  "region": "Western Africa",
+  "capital": "Abuja",
+  "areaKm2": 923769,
+  "population": 242747130,
+  "populationNote": "2026 estimate",
+  "languages": "English, with Hausa, Yoruba and Igbo recognised",
+  "currency": "Naira",
+  "independenceDate": "1960-10-01",
+  "independenceFrom": "United Kingdom",
+  "summary": "Nigeria has more people than any other African country, and more than 500 languages. The Nok culture made terracotta figures here from about 1500 BC. Later came the Hausa city-states, Ife, Oyo, the Kingdom of Benin, Nri and the Sokoto Caliphate. Britain joined its northern and southern territories in 1914.",
+  "events": [
+    {
+      "year": -1500,
+      "title": "Nok culture",
+      "text": "Farming communities settle in central Nigeria. Their descendants later make some of Africa's oldest known large sculptures, in terracotta."
+    },
+    {
+      "year": 1804,
+      "title": "Sokoto jihad",
+      "text": "Usman dan Fodio leads the movement that creates the Sokoto Caliphate."
+    },
+    {
+      "year": 1914,
+      "title": "North and South joined",
+      "text": "Britain unites its two protectorates on 1 January 1914."
+    },
+    {
+      "year": 1960,
+      "title": "Independence",
+      "text": "Nigeria becomes independent on 1 October 1960."
+    },
+    {
+      "year": 1967,
+      "title": "Civil war",
+      "text": "The war over the breakaway state of Biafra lasts until January 1970."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nigeria",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nigeria"
+    },
+    {
+      "title": "History of Nigeria",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Nigeria"
+    }
+  ]
+}

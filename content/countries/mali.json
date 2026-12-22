@@ -1,0 +1,55 @@
+{
+  "iso": "ML",
+  "slug": "mali",
+  "name": "Mali",
+  "officialName": "Republic of Mali",
+  "region": "Western Africa",
+  "capital": "Bamako",
+  "areaKm2": 1240192,
+  "population": 22395489,
+  "populationNote": "2022 census",
+  "languages": "13 national languages including Bambara, Fula, Soninke, Songhay and Tamasheq",
+  "currency": "West African CFA franc",
+  "independenceDate": "1960-09-22",
+  "independenceFrom": "France",
+  "summary": "Three great empires, Ghana, Mali and Songhai, covered parts of this land. They controlled gold and salt trade across the Sahara, and Timbuktu became known for its scholars and manuscripts. France conquered the area in the late 19th century. French stopped being an official language in 2023.",
+  "events": [
+    {
+      "year": 1235,
+      "title": "Sundiata founds the Mali Empire",
+      "text": "His victory over the Sosso opens the way for a new empire."
+    },
+    {
+      "year": 1324,
+      "title": "Mansa Musa's pilgrimage",
+      "text": "The emperor travels to Mecca with so much gold that chroniclers write about it for years."
+    },
+    {
+      "year": 1960,
+      "title": "Independence",
+      "text": "Mali is proclaimed a republic on 22 September 1960, after its federation with Senegal breaks up."
+    },
+    {
+      "year": 2020,
+      "title": "Coup",
+      "text": "The army takes power in August 2020 and again in May 2021."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mali",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mali"
+    },
+    {
+      "title": "History of Mali",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Mali"
+    },
+    {
+      "publisher": "Wikipedia",
+      "title": "Mansa Musa",
+      "url": "https://en.wikipedia.org/wiki/Mansa_Musa"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "iso": "CF",
+  "slug": "central-african-republic",
+  "name": "Central African Republic",
+  "officialName": "Central African Republic",
+  "region": "Central Africa",
+  "capital": "Bangui",
+  "areaKm2": 622984,
+  "population": 5513282,
+  "populationNote": "2026 estimate",
+  "languages": "Sango, French",
+  "currency": "Central African CFA franc",
+  "independenceDate": "1960-08-13",
+  "independenceFrom": "France",
+  "summary": "People have lived in this region since at least 8000 BCE, and about 80 ethnic groups live here today. Most share one language, Sango. France started annexing the area in the late 19th century and set up the colony of Ubangi-Shari in 1903.",
+  "events": [
+    {
+      "year": 1903,
+      "title": "Ubangi-Shari",
+      "text": "France sets up the separate colony of Ubangi-Shari."
+    },
+    {
+      "year": 1960,
+      "title": "Independence",
+      "text": "The country becomes independent in August 1960."
+    },
+    {
+      "year": 1976,
+      "title": "An empire is declared",
+      "text": "Jean-Bédel Bokassa turns the republic into the Central African Empire. The republic is restored on 21 September 1979."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Central African Republic",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Central_African_Republic"
+    },
+    {
+      "title": "History of Central African Republic",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Central_African_Republic"
+    }
+  ]
+}

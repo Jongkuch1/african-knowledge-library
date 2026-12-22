@@ -1,0 +1,57 @@
+{
+  "name": "maktaba",
+  "version": "1.0.0",
+  "description": "Maktaba: a free library of African history, books and community knowledge",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "node --watch server/src/index.ts",
+    "dev:client": "vite client",
+    "build": "vite build client",
+    "start": "node server/src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test --test-concurrency=1 tests/*.test.ts",
+    "check:content": "node scripts/check-content.ts",
+    "check:sources": "node scripts/check-sources.ts",
+    "import:books": "node scripts/import-books.ts",
+    "build:map": "node scripts/build-map.ts"
+  },
+  "dependencies": {
+    "compression": "^1.8.2",
+    "cookie-parser": "^1.4.7",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0",
+    "pg": "^8.23.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@fontsource/andika": "^5.3.1",
+    "@fontsource/gentium-book-plus": "^5.3.1",
+    "@types/compression": "^1.8.1",
+    "@types/cookie-parser": "^1.4.10",
+    "@types/d3-geo": "^3.1.1",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/supertest": "^7.2.1",
+    "@types/topojson-client": "^3.1.5",
+    "@vitejs/plugin-react": "^6.3.1",
+    "d3-geo": "^3.1.2",
+    "node-html-parser": "^9.0.22",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router": "^8.5.5",
+    "supertest": "^7.3.2",
+    "topojson-client": "^3.1.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "world-atlas": "^2.0.2"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "iso": "BJ",
+  "slug": "benin",
+  "name": "Benin",
+  "officialName": "Republic of Benin",
+  "region": "Western Africa",
+  "capital": "Porto-Novo",
+  "areaKm2": 114763,
+  "population": 15170420,
+  "populationNote": "2026 estimate",
+  "languages": "French",
+  "currency": "West African CFA franc",
+  "independenceDate": "1960-08-01",
+  "independenceFrom": "France",
+  "summary": "The Kingdom of Dahomey, the city-state of Porto-Novo and several northern states shared this territory between the 17th and 19th centuries. France took it over in 1894. The country was called Dahomey until 1975. It has no direct link to the older Kingdom of Benin, which was in today's Nigeria.",
+  "events": [
+    {
+      "year": 1894,
+      "title": "French takeover",
+      "text": "France absorbs the territory, which becomes French Dahomey."
+    },
+    {
+      "year": 1960,
+      "title": "Independence",
+      "text": "Dahomey becomes independent on 1 August 1960."
+    },
+    {
+      "year": 1975,
+      "title": "A new name",
+      "text": "The country changes its name from Dahomey to Benin."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Benin",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Benin"
+    },
+    {
+      "title": "History of Benin",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Benin"
+    }
+  ]
+}

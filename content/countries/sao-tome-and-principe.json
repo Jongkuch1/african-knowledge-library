@@ -1,0 +1,50 @@
+{
+  "iso": "ST",
+  "slug": "sao-tome-and-principe",
+  "name": "São Tomé and Príncipe",
+  "officialName": "Democratic Republic of São Tomé and Príncipe",
+  "region": "Central Africa",
+  "capital": "São Tomé",
+  "areaKm2": 964,
+  "population": 220372,
+  "populationNote": "2023 estimate",
+  "languages": "Portuguese",
+  "currency": "Dobra",
+  "independenceDate": "1975-07-12",
+  "independenceFrom": "Portugal",
+  "summary": "Portuguese sailors reached these empty islands around 1470. Enslaved Africans were brought to grow sugar, and later coffee and cocoa. In 1595 a man called Amador led one of the largest slave revolts of its time. The country became a multi-party democracy in 1990.",
+  "events": [
+    {
+      "year": 1470,
+      "title": "Portuguese arrival",
+      "text": "João de Santarém and Pedro Escobar reach the islands around this date."
+    },
+    {
+      "year": 1595,
+      "title": "Amador's revolt",
+      "text": "Amador leads thousands of enslaved people against the planters."
+    },
+    {
+      "year": 1953,
+      "title": "Batepá massacre",
+      "text": "Colonial troops and landowners kill many Forros who refuse plantation labour."
+    },
+    {
+      "year": 1975,
+      "title": "Independence",
+      "text": "The country becomes independent on 12 July 1975."
+    }
+  ],
+  "sources": [
+    {
+      "title": "São Tomé and Príncipe",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/São_Tomé_and_Príncipe"
+    },
+    {
+      "title": "History of São Tomé and Príncipe",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_São_Tomé_and_Príncipe"
+    }
+  ]
+}

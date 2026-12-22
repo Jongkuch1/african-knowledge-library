@@ -1,0 +1,55 @@
+{
+  "iso": "ZA",
+  "slug": "south-africa",
+  "name": "South Africa",
+  "officialName": "Republic of South Africa",
+  "region": "Southern Africa",
+  "capital": "Pretoria",
+  "areaKm2": 1221037,
+  "population": 63015904,
+  "populationNote": "2024 estimate",
+  "languages": "12 official languages including isiZulu, isiXhosa, Afrikaans, Sepedi, Setswana, Sesotho and English",
+  "currency": "Rand",
+  "independenceDate": "1910-05-31",
+  "independenceFrom": "United Kingdom",
+  "summary": "Some of the oldest human fossils in the world come from South Africa. San and Khoikhoi people lived here first, and Bantu-speaking farmers were settled south of the Limpopo by the 4th or 5th century. The Dutch arrived in 1652 and the British followed. From 1948 apartheid law separated people by race, until the first free election in 1994. Pretoria, Cape Town and Bloemfontein share the role of capital.",
+  "events": [
+    {
+      "year": 1652,
+      "title": "Dutch at the Cape",
+      "text": "The Dutch East India Company sets up a station at Table Bay."
+    },
+    {
+      "year": 1816,
+      "title": "Shaka becomes Zulu king",
+      "text": "The Zulu kingdom starts to grow quickly."
+    },
+    {
+      "year": 1912,
+      "title": "ANC founded",
+      "text": "The South African Native National Congress is formed. It is later called the African National Congress."
+    },
+    {
+      "year": 1948,
+      "title": "Apartheid",
+      "text": "The National Party wins power and writes racial separation into law."
+    },
+    {
+      "year": 1994,
+      "title": "First free election",
+      "text": "Nelson Mandela becomes president on 10 May 1994."
+    }
+  ],
+  "sources": [
+    {
+      "title": "South Africa",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/South_Africa"
+    },
+    {
+      "title": "History of South Africa",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_South_Africa"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "iso": "CD",
+  "slug": "democratic-republic-of-the-congo",
+  "name": "Democratic Republic of the Congo",
+  "officialName": "Democratic Republic of the Congo",
+  "region": "Central Africa",
+  "capital": "Kinshasa",
+  "areaKm2": 2345409,
+  "population": 116452000,
+  "populationNote": "2026 estimate",
+  "languages": "French, Kikongo, Lingala, Swahili, Tshiluba",
+  "currency": "Congolese franc",
+  "independenceDate": "1960-06-30",
+  "independenceFrom": "Belgium",
+  "summary": "Central African foragers lived here around 90,000 years ago. The Kongo, Luba and Lunda states later governed large areas. King Leopold II of Belgium held the territory as his own property from 1885, and the forced labour of that time killed huge numbers of people. More than 200 languages are spoken in the country today.",
+  "events": [
+    {
+      "year": 1885,
+      "title": "Congo Free State",
+      "text": "Leopold II of Belgium takes the territory as his private possession."
+    },
+    {
+      "year": 1908,
+      "title": "Belgian Congo",
+      "text": "The Belgian state takes over from Leopold."
+    },
+    {
+      "year": 1960,
+      "title": "Independence",
+      "text": "The country becomes independent on 30 June 1960, with Patrice Lumumba as prime minister."
+    },
+    {
+      "year": 1971,
+      "title": "Zaire",
+      "text": "The country is called Zaire from 27 October 1971 until 1997."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Democratic Republic of the Congo",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo"
+    },
+    {
+      "title": "History of Democratic Republic of the Congo",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Democratic_Republic_of_the_Congo"
+    }
+  ]
+}

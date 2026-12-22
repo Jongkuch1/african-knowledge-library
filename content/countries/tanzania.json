@@ -1,0 +1,55 @@
+{
+  "iso": "TZ",
+  "slug": "tanzania",
+  "name": "Tanzania",
+  "officialName": "United Republic of Tanzania",
+  "region": "Eastern Africa",
+  "capital": "Dodoma",
+  "areaKm2": 947303,
+  "population": 67462121,
+  "populationNote": "2024 estimate",
+  "languages": "Swahili, English",
+  "currency": "Tanzanian shilling",
+  "independenceDate": "1961-12-09",
+  "independenceFrom": "United Kingdom",
+  "summary": "Olduvai Gorge and Laetoli in Tanzania hold some of the most important evidence about early humans. Kilwa and Zanzibar became rich in Indian Ocean trade. Germany took the mainland in the 1880s and Britain followed after the First World War. Tanganyika and Zanzibar joined in 1964. Julius Nyerere made Swahili the language that connects its many peoples.",
+  "events": [
+    {
+      "year": 1330,
+      "title": "Ibn Battuta visits Kilwa",
+      "text": "He calls it one of the most beautiful towns in the world."
+    },
+    {
+      "year": 1905,
+      "title": "Maji Maji war",
+      "text": "People across the south rise against German rule. The war lasts until 1907."
+    },
+    {
+      "year": 1961,
+      "title": "Independence of Tanganyika",
+      "text": "Tanganyika is independent from 9 December 1961. Zanzibar follows in December 1963."
+    },
+    {
+      "year": 1964,
+      "title": "Tanzania is formed",
+      "text": "Tanganyika and Zanzibar unite on 26 April 1964."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tanzania",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tanzania"
+    },
+    {
+      "title": "History of Tanzania",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Tanzania"
+    },
+    {
+      "publisher": "Wikipedia",
+      "title": "Ibn Battuta",
+      "url": "https://en.wikipedia.org/wiki/Ibn_Battuta"
+    }
+  ]
+}

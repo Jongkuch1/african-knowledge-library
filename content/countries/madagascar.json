@@ -1,0 +1,50 @@
+{
+  "iso": "MG",
+  "slug": "madagascar",
+  "name": "Madagascar",
+  "officialName": "Republic of Madagascar",
+  "region": "Eastern Africa",
+  "capital": "Antananarivo",
+  "areaKm2": 592796,
+  "population": 31964956,
+  "populationNote": "2024 estimate",
+  "languages": "Malagasy, French",
+  "currency": "Ariary",
+  "independenceDate": "1960-06-26",
+  "independenceFrom": "France",
+  "summary": "Madagascar split from Africa and then from India long before people existed, so more than 90% of its wildlife is found nowhere else. The Malagasy language is related to languages of Southeast Asia. The Merina kingdom united most of the island in the 19th century before France made it a colony in 1896.",
+  "events": [
+    {
+      "year": 1540,
+      "title": "Merina kingdom",
+      "text": "The highland kingdom begins around this time."
+    },
+    {
+      "year": 1896,
+      "title": "French colony",
+      "text": "France annexes the island on 6 August 1896."
+    },
+    {
+      "year": 1947,
+      "title": "Uprising",
+      "text": "Malagasy nationalists revolt against France, and many thousands are killed."
+    },
+    {
+      "year": 1960,
+      "title": "Independence",
+      "text": "Madagascar becomes independent on 26 June 1960."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Madagascar",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Madagascar"
+    },
+    {
+      "title": "History of Madagascar",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Madagascar"
+    }
+  ]
+}

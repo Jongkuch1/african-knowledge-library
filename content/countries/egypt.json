@@ -1,0 +1,50 @@
+{
+  "iso": "EG",
+  "slug": "egypt",
+  "name": "Egypt",
+  "officialName": "Arab Republic of Egypt",
+  "region": "Northern Africa",
+  "capital": "Cairo",
+  "areaKm2": 1010408,
+  "population": 120101175,
+  "populationNote": "2026 estimate",
+  "languages": "Arabic",
+  "currency": "Egyptian pound",
+  "independenceDate": "1922-02-28",
+  "independenceFrom": "United Kingdom",
+  "summary": "Egypt can trace its history along the Nile back to between the 6th and 4th millennia BCE. Ancient Egypt had some of the earliest writing, large-scale farming and central government. After nearly three thousand years of pharaohs it came under foreign rulers. It was an early centre of Christianity, and Islam spread from the 7th century.",
+  "events": [
+    {
+      "year": -3100,
+      "title": "Upper and Lower Egypt are united",
+      "text": "The first dynasty begins around this date."
+    },
+    {
+      "year": 641,
+      "title": "Arab conquest",
+      "text": "Egypt passes from Byzantine to Arab rule around this time."
+    },
+    {
+      "year": 1922,
+      "title": "Independence declared",
+      "text": "Britain recognises Egypt as independent on 28 February 1922 but keeps troops there."
+    },
+    {
+      "year": 1952,
+      "title": "Revolution",
+      "text": "Army officers overthrow the king on 23 July 1952. The republic is declared in June 1953."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Egypt",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Egypt"
+    },
+    {
+      "title": "History of Egypt",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Egypt"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "iso": "SO",
+  "slug": "somalia",
+  "name": "Somalia",
+  "officialName": "Federal Republic of Somalia",
+  "region": "Eastern Africa",
+  "capital": "Mogadishu",
+  "areaKm2": 637657,
+  "population": 20305907,
+  "populationNote": "2026 estimate",
+  "languages": "Somali, Arabic",
+  "currency": "Somali shilling",
+  "independenceDate": "1960-07-01",
+  "independenceFrom": "Italy and the United Kingdom",
+  "summary": "Somalia has the longest coastline on the African mainland. It was a trading centre in ancient times, and in the Middle Ages the Ajuran and Adal sultanates and later the Geledi controlled much of the region's trade. Italy and Britain divided the area in the late 19th century. Somaliland, in the north, declared itself separate in 1991.",
+  "events": [
+    {
+      "year": 1331,
+      "title": "Ibn Battuta in Mogadishu",
+      "text": "The traveller describes a large and rich trading city."
+    },
+    {
+      "year": 1899,
+      "title": "Dervish movement",
+      "text": "Mohammed Abdullah Hassan begins a twenty-year fight against colonial rule."
+    },
+    {
+      "year": 1960,
+      "title": "Independence and union",
+      "text": "British and Italian Somaliland join as one republic on 1 July 1960."
+    },
+    {
+      "year": 1991,
+      "title": "State collapse",
+      "text": "The government of Siad Barre falls and civil war spreads."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Somalia",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Somalia"
+    },
+    {
+      "title": "History of Somalia",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Somalia"
+    },
+    {
+      "publisher": "Wikipedia",
+      "title": "Mogadishu",
+      "url": "https://en.wikipedia.org/wiki/Mogadishu"
+    }
+  ]
+}

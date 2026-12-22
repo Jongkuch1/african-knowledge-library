@@ -1,0 +1,50 @@
+{
+  "iso": "BF",
+  "slug": "burkina-faso",
+  "name": "Burkina Faso",
+  "officialName": "Burkina Faso",
+  "region": "Western Africa",
+  "capital": "Ouagadougou",
+  "areaKm2": 274223,
+  "population": 22489126,
+  "populationNote": "2023 estimate",
+  "languages": "Mooré, Dyula, Fula, Bissa",
+  "currency": "West African CFA franc",
+  "independenceDate": "1960-08-05",
+  "independenceFrom": "France",
+  "summary": "The Mossi settled here between the 11th and 13th centuries and built kingdoms such as Ouagadougou, Tenkodogo and Yatenga. France colonised the area in 1896. The country was called Upper Volta until 1984, when Thomas Sankara's government gave it its present name.",
+  "events": [
+    {
+      "year": 1896,
+      "title": "French colonisation",
+      "text": "The Mossi heartland is taken into French West Africa."
+    },
+    {
+      "year": 1960,
+      "title": "Independence",
+      "text": "Upper Volta becomes independent on 5 August 1960, with Maurice Yaméogo as president."
+    },
+    {
+      "year": 1984,
+      "title": "Upper Volta becomes Burkina Faso",
+      "text": "The government of Thomas Sankara changes the country's name."
+    },
+    {
+      "year": 2022,
+      "title": "Two coups in one year",
+      "text": "The army takes power in January and again in September 2022."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Burkina Faso",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Burkina_Faso"
+    },
+    {
+      "title": "History of Burkina Faso",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Burkina_Faso"
+    }
+  ]
+}

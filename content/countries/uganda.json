@@ -1,0 +1,50 @@
+{
+  "iso": "UG",
+  "slug": "uganda",
+  "name": "Uganda",
+  "officialName": "Republic of Uganda",
+  "region": "Eastern Africa",
+  "capital": "Kampala",
+  "areaKm2": 241038,
+  "population": 45905417,
+  "populationNote": "2024 census",
+  "languages": "English, Swahili",
+  "currency": "Ugandan shilling",
+  "independenceDate": "1962-10-09",
+  "independenceFrom": "United Kingdom",
+  "summary": "Bantu and Nilotic groups arrived around 3,000 years ago. Kitara came first among the large kingdoms, then Bunyoro and Buganda, and the country's name comes from Buganda. Arab traders reached the area in the 1830s. Britain declared a protectorate in 1894.",
+  "events": [
+    {
+      "year": 1894,
+      "title": "British protectorate",
+      "text": "Britain declares the Uganda Protectorate."
+    },
+    {
+      "year": 1962,
+      "title": "Independence",
+      "text": "Uganda becomes independent on 9 October 1962, with Milton Obote as prime minister."
+    },
+    {
+      "year": 1971,
+      "title": "Idi Amin takes power",
+      "text": "His rule lasts until 1979 and costs very many lives."
+    },
+    {
+      "year": 1986,
+      "title": "Museveni takes power",
+      "text": "The National Resistance Army captures Kampala in January 1986."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Uganda",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Uganda"
+    },
+    {
+      "title": "History of Uganda",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Uganda"
+    }
+  ]
+}

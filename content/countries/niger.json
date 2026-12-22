@@ -1,0 +1,50 @@
+{
+  "iso": "NE",
+  "slug": "niger",
+  "name": "Niger",
+  "officialName": "Republic of the Niger",
+  "region": "Western Africa",
+  "capital": "Niamey",
+  "areaKm2": 1267000,
+  "population": 28814878,
+  "populationNote": "2026 estimate",
+  "languages": "Hausa",
+  "currency": "West African CFA franc",
+  "independenceDate": "1960-08-03",
+  "independenceFrom": "France",
+  "summary": "Over 80% of Niger lies in the Sahara. The Kanem-Bornu, Mali and Songhai empires all reached into its territory, and the Sultanate of Agadez controlled desert trade. It became a separate French colony in 1922. A charter adopted in March 2025 made Hausa the national language.",
+  "events": [
+    {
+      "year": 1449,
+      "title": "Sultanate of Agadez",
+      "text": "The Tuareg sultanate starts around the middle of the 15th century."
+    },
+    {
+      "year": 1922,
+      "title": "French colony",
+      "text": "Niger becomes a separate colony in French West Africa."
+    },
+    {
+      "year": 1960,
+      "title": "Independence",
+      "text": "Niger becomes independent on 3 August 1960."
+    },
+    {
+      "year": 2023,
+      "title": "Coup",
+      "text": "The army removes President Mohamed Bazoum on 26 July 2023."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Niger",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Niger"
+    },
+    {
+      "title": "History of Niger",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Niger"
+    }
+  ]
+}

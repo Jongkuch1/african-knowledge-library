@@ -1,0 +1,50 @@
+{
+  "iso": "TD",
+  "slug": "chad",
+  "name": "Chad",
+  "officialName": "Republic of Chad",
+  "region": "Central Africa",
+  "capital": "N'Djamena",
+  "areaKm2": 1284000,
+  "population": 20031602,
+  "populationNote": "2026 estimate",
+  "languages": "French, Arabic",
+  "currency": "Central African CFA franc",
+  "independenceDate": "1960-08-11",
+  "independenceFrom": "France",
+  "summary": "People moved into the Chad basin in large numbers from the 7th millennium BC. States such as Kanem later grew rich in the Sahel by controlling trade across the Sahara. France had conquered the territory by 1920. More than 200 ethnic and language groups live in the country.",
+  "events": [
+    {
+      "year": 700,
+      "title": "Kanem is founded",
+      "text": "The Kanem empire is thought to begin around this time, north-east of Lake Chad."
+    },
+    {
+      "year": 1920,
+      "title": "French conquest complete",
+      "text": "Chad is made part of French Equatorial Africa."
+    },
+    {
+      "year": 1960,
+      "title": "Independence",
+      "text": "Chad becomes independent on 11 August 1960 under François Tombalbaye."
+    },
+    {
+      "year": 1965,
+      "title": "Civil war",
+      "text": "Anger in the north against the government grows into a long war."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Chad",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Chad"
+    },
+    {
+      "title": "History of Chad",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Chad"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "iso": "CI",
+  "slug": "cote-divoire",
+  "name": "Côte d'Ivoire",
+  "officialName": "Republic of Côte d'Ivoire",
+  "region": "Western Africa",
+  "capital": "Yamoussoukro",
+  "areaKm2": 322462,
+  "population": 33293101,
+  "populationNote": "2026 estimate",
+  "languages": "French",
+  "currency": "West African CFA franc",
+  "independenceDate": "1960-08-07",
+  "independenceFrom": "France",
+  "summary": "Several states existed here before colonial rule, among them Gyaaman, the Kong Empire and Baoulé kingdoms. About 78 languages are spoken. Yamoussoukro is the capital, but Abidjan is the largest city and the centre of business. The country is also known in English as Ivory Coast.",
+  "events": [
+    {
+      "year": 1893,
+      "title": "French colony",
+      "text": "France makes the territory a colony."
+    },
+    {
+      "year": 1960,
+      "title": "Independence",
+      "text": "The country becomes independent on 7 August 1960, led by Félix Houphouët-Boigny."
+    },
+    {
+      "year": 1983,
+      "title": "A new capital",
+      "text": "Yamoussoukro is named the capital in place of Abidjan."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ivory Coast",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ivory_Coast"
+    },
+    {
+      "title": "History of Ivory Coast",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Ivory_Coast"
+    }
+  ]
+}

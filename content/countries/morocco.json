@@ -1,0 +1,50 @@
+{
+  "iso": "MA",
+  "slug": "morocco",
+  "name": "Morocco",
+  "officialName": "Kingdom of Morocco",
+  "region": "Northern Africa",
+  "capital": "Rabat",
+  "areaKm2": 446550,
+  "population": 37254695,
+  "populationNote": "2026 estimate",
+  "languages": "Arabic, Tamazight",
+  "currency": "Moroccan dirham",
+  "independenceDate": "1956-03-02",
+  "independenceFrom": "France and Spain",
+  "summary": "The Idrisids founded the first Moroccan state in 788. Amazigh dynasties followed, and the Almoravids and Almohads ruled lands on both sides of the Mediterranean. The Alawi family has ruled since 1631. Morocco has held most of neighbouring Western Sahara since 1975, and the status of that territory is disputed.",
+  "events": [
+    {
+      "year": 788,
+      "title": "Idrisid dynasty",
+      "text": "Idris I starts a state in northern Morocco."
+    },
+    {
+      "year": 859,
+      "title": "Al-Qarawiyyin",
+      "text": "The mosque and later university of al-Qarawiyyin is founded in Fez. Tradition credits Fatima al-Fihri."
+    },
+    {
+      "year": 1912,
+      "title": "Treaty of Fez",
+      "text": "Morocco becomes a French protectorate, with a Spanish zone."
+    },
+    {
+      "year": 1956,
+      "title": "Independence",
+      "text": "The protectorate ends."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Morocco",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Morocco"
+    },
+    {
+      "title": "History of Morocco",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Morocco"
+    }
+  ]
+}

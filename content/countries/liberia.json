@@ -1,0 +1,50 @@
+{
+  "iso": "LR",
+  "slug": "liberia",
+  "name": "Liberia",
+  "officialName": "Republic of Liberia",
+  "region": "Western Africa",
+  "capital": "Monrovia",
+  "areaKm2": 111369,
+  "population": 5437249,
+  "populationNote": "2024 estimate",
+  "languages": "English",
+  "currency": "Liberian dollar",
+  "independenceDate": "1847-07-26",
+  "independenceFrom": "American Colonization Society",
+  "summary": "Indigenous peoples had lived here for centuries when the American Colonization Society started sending freed and free-born Black Americans in 1822. The settlers declared independence in 1847, which makes Liberia Africa's oldest continuously independent republic. They ruled over the indigenous majority for more than a century.",
+  "events": [
+    {
+      "year": 1822,
+      "title": "Settlement starts",
+      "text": "The first American Colonization Society settlers arrive near today's Monrovia."
+    },
+    {
+      "year": 1847,
+      "title": "Independence",
+      "text": "Liberia declares independence on 26 July 1847."
+    },
+    {
+      "year": 2003,
+      "title": "End of civil war",
+      "text": "A peace agreement ends the second of two civil wars that began in 1989."
+    },
+    {
+      "year": 2006,
+      "title": "Ellen Johnson Sirleaf",
+      "text": "She takes office as the first woman elected head of state in Africa."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Liberia",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Liberia"
+    },
+    {
+      "title": "History of Liberia",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Liberia"
+    }
+  ]
+}

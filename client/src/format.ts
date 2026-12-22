@@ -1,0 +1,33 @@
+import type { Access, Kind, Region } from '../../shared/types.ts';
+
+export const REGION_CLASS: Record<Region, string> = {
+  'Northern Africa': 'north', 'Western Africa': 'west', 'Central Africa': 'central', 'Eastern Africa': 'east', 'Southern Africa': 'south',
+};
+
+export const KIND_LABEL: Record<Kind, string> = { history: 'Event', state: 'Kingdom or empire', person: 'Person', knowledge: 'Community knowledge' };
+
+export const ACCESS_LABEL: Record<Access, string> = {
+  'public-domain': 'Free to read, out of copyright',
+  'open-licence': 'Free to read, open licence',
+  'free-online': 'Free to read on the publisher\'s site',
+  'library-only': 'In copyright, find it in a library or shop',
+};
+
+export function formatYear(year: number): string {
+  if (year <= -10000) return `About ${(-year).toLocaleString('en')} years ago`;
+  return year < 0 ? `${-year} BC` : String(year);
+}
+
+export function formatSpan(start: number | null, end: number | null): string {
+  if (start === null) return end === null ? '' : `Until ${formatYear(end)}`;
+  if (end === null || end === start) return formatYear(start);
+  if (start < 0 && end < 0 && start > -10000) return `${-start} to ${formatYear(end)}`;
+  return `${formatYear(start)} to ${end > 0 && start < 0 ? `AD ${end}` : formatYear(end)}`;
+}
+
+export const formatDate = (iso: string): string =>
+  new Date(iso.length === 10 ? `${iso}T00:00:00Z` : iso).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+
+/** Names too long for a spine or a filter. */
+export const shortName = (name: string): string =>
+  ({ 'Democratic Republic of the Congo': 'DR Congo', 'Republic of the Congo': 'Congo', 'Central African Republic': 'Central African Rep.', 'São Tomé and Príncipe': 'São Tomé' })[name] ?? name;

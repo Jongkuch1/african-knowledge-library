@@ -1,0 +1,50 @@
+{
+  "iso": "DZ",
+  "slug": "algeria",
+  "name": "Algeria",
+  "officialName": "People's Democratic Republic of Algeria",
+  "region": "Northern Africa",
+  "capital": "Algiers",
+  "areaKm2": 2381741,
+  "population": 47400000,
+  "populationNote": "2025 estimate",
+  "languages": "Arabic, Amazigh",
+  "currency": "Algerian dinar",
+  "independenceDate": "1962-07-05",
+  "independenceFrom": "France",
+  "summary": "Amazigh societies shaped Algeria first, and the Numidian kingdom was one of the earliest large states in the region. Phoenician, Roman, Vandal and Byzantine powers followed on the coast. Islam and Arab settlement spread from the 7th century. France invaded in 1830, and independence came only after a long war.",
+  "events": [
+    {
+      "year": -202,
+      "title": "Numidia is united",
+      "text": "The Numidian kingdom takes shape in what is now northern Algeria."
+    },
+    {
+      "year": 1830,
+      "title": "French rule begins",
+      "text": "France invades and starts more than 130 years of colonial rule. Abdelkader leads an emirate against it from 1832."
+    },
+    {
+      "year": 1954,
+      "title": "War of independence",
+      "text": "The war starts on 1 November 1954. Fighting ends with the ceasefire of 19 March 1962."
+    },
+    {
+      "year": 1962,
+      "title": "Independence",
+      "text": "Algeria becomes independent on 5 July 1962."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Algeria",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Algeria"
+    },
+    {
+      "title": "History of Algeria",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Algeria"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "iso": "SL",
+  "slug": "sierra-leone",
+  "name": "Sierra Leone",
+  "officialName": "Republic of Sierra Leone",
+  "region": "Western Africa",
+  "capital": "Freetown",
+  "areaKm2": 73252,
+  "population": 8460512,
+  "populationNote": "2023 estimate",
+  "languages": "English, Krio widely spoken",
+  "currency": "Leone",
+  "independenceDate": "1961-04-27",
+  "independenceFrom": "United Kingdom",
+  "summary": "Freetown was founded in 1792 by formerly enslaved Black people who came from Nova Scotia. The British navy later landed thousands of people there from captured slave ships, and their descendants are the Krio. The interior was made a protectorate in 1896. Fourah Bay College opened in 1827.",
+  "events": [
+    {
+      "year": 1792,
+      "title": "Freetown",
+      "text": "Black settlers from Nova Scotia found the town."
+    },
+    {
+      "year": 1898,
+      "title": "Hut Tax War",
+      "text": "Bai Bureh leads resistance to a British tax."
+    },
+    {
+      "year": 1961,
+      "title": "Independence",
+      "text": "Sierra Leone becomes independent on 27 April 1961 under Milton Margai."
+    },
+    {
+      "year": 2002,
+      "title": "End of civil war",
+      "text": "The war that began in 1991 is declared over."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sierra Leone",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sierra_Leone"
+    },
+    {
+      "title": "History of Sierra Leone",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Sierra_Leone"
+    }
+  ]
+}

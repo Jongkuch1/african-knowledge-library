@@ -1,0 +1,55 @@
+{
+  "iso": "TN",
+  "slug": "tunisia",
+  "name": "Tunisia",
+  "officialName": "Republic of Tunisia",
+  "region": "Northern Africa",
+  "capital": "Tunis",
+  "areaKm2": 163610,
+  "population": 11972169,
+  "populationNote": "2024 census",
+  "languages": "Arabic",
+  "currency": "Tunisian dinar",
+  "independenceDate": "1956-03-20",
+  "independenceFrom": "France",
+  "summary": "Carthage, founded near today's Tunis in 814 BC by tradition, controlled much of the western Mediterranean until Rome destroyed it. Kairouan became a great centre of Islamic learning. The historian Ibn Khaldun was born in Tunis in 1332. The protests that started here in 2010 set off uprisings across the Arab world.",
+  "events": [
+    {
+      "year": -814,
+      "title": "Carthage",
+      "text": "The traditional date for the founding of the city by Phoenicians from Tyre."
+    },
+    {
+      "year": -146,
+      "title": "Fall of Carthage",
+      "text": "Rome destroys the city at the end of the Third Punic War."
+    },
+    {
+      "year": 670,
+      "title": "Kairouan",
+      "text": "Uqba ibn Nafi founds the city."
+    },
+    {
+      "year": 1956,
+      "title": "Independence",
+      "text": "Tunisia becomes independent on 20 March 1956 and a republic in 1957."
+    },
+    {
+      "year": 2011,
+      "title": "Revolution",
+      "text": "President Ben Ali leaves the country on 14 January 2011."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tunisia",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tunisia"
+    },
+    {
+      "title": "History of Tunisia",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Tunisia"
+    }
+  ]
+}

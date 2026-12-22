@@ -1,0 +1,50 @@
+{
+  "iso": "ZW",
+  "slug": "zimbabwe",
+  "name": "Zimbabwe",
+  "officialName": "Republic of Zimbabwe",
+  "region": "Southern Africa",
+  "capital": "Harare",
+  "areaKm2": 390757,
+  "population": 15178957,
+  "populationNote": "2022 census",
+  "languages": "16 official languages including Shona, Ndebele and English",
+  "currency": "Zimbabwe Gold",
+  "independenceDate": "1980-04-18",
+  "independenceFrom": "United Kingdom",
+  "summary": "The country is named after Great Zimbabwe, a stone city that Shona ancestors started building in the 11th century. The Mutapa, Rozvi and Ndebele states came after it. Cecil Rhodes' company occupied the land in 1890. A white minority government declared independence on its own in 1965, and a long war followed.",
+  "events": [
+    {
+      "year": 1100,
+      "title": "Great Zimbabwe",
+      "text": "Large-scale building in stone gets under way in the 11th century and continues until the 15th."
+    },
+    {
+      "year": 1896,
+      "title": "First Chimurenga",
+      "text": "Ndebele and Shona communities rise against company rule."
+    },
+    {
+      "year": 1965,
+      "title": "Unilateral declaration",
+      "text": "Ian Smith's government declares independence to avoid majority rule."
+    },
+    {
+      "year": 1980,
+      "title": "Independence",
+      "text": "Zimbabwe's independence is recognised on 18 April 1980."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Zimbabwe",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Zimbabwe"
+    },
+    {
+      "title": "History of Zimbabwe",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Zimbabwe"
+    }
+  ]
+}

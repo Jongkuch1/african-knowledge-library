@@ -1,0 +1,50 @@
+{
+  "iso": "ER",
+  "slug": "eritrea",
+  "name": "Eritrea",
+  "officialName": "State of Eritrea",
+  "region": "Eastern Africa",
+  "capital": "Asmara",
+  "areaKm2": 117600,
+  "population": null,
+  "populationNote": "Estimates run from 3.5 to 6.4 million (2024)",
+  "languages": "None official; Tigrinya, Arabic, Tigre and six others are recognised",
+  "currency": "Nakfa",
+  "independenceDate": "1993-05-24",
+  "independenceFrom": "Ethiopia",
+  "summary": "Eritrea was part of the heartland of the Kingdom of Aksum, which began in the first or second century AD. Later the highlands were governed by a ruler called the Bahr Negus, King of the Sea. Italy colonised the area in the 19th century. Eritreans fought Ethiopia for thirty years before winning independence.",
+  "events": [
+    {
+      "year": 1890,
+      "title": "Italian colony",
+      "text": "Italy declares its colony of Eritrea."
+    },
+    {
+      "year": 1961,
+      "title": "War of independence starts",
+      "text": "Fighting begins on 1 September 1961."
+    },
+    {
+      "year": 1991,
+      "title": "Fighters enter Asmara",
+      "text": "The country becomes independent in practice on 24 May 1991."
+    },
+    {
+      "year": 1993,
+      "title": "Independence",
+      "text": "Independence is formal from 24 May 1993, after a referendum."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Eritrea",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Eritrea"
+    },
+    {
+      "title": "History of Eritrea",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Eritrea"
+    }
+  ]
+}

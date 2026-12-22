@@ -1,0 +1,45 @@
+{
+  "iso": "GM",
+  "slug": "the-gambia",
+  "name": "The Gambia",
+  "officialName": "Republic of The Gambia",
+  "region": "Western Africa",
+  "capital": "Banjul",
+  "areaKm2": 11300,
+  "population": 2422712,
+  "populationNote": "2024 census",
+  "languages": "English",
+  "currency": "Dalasi",
+  "independenceDate": "1965-02-18",
+  "independenceFrom": "United Kingdom",
+  "summary": "The Gambia is the smallest country on the African mainland. It follows the lower Gambia River and has Senegal on every side except the coast. Trade across the Sahara linked the area to the north, and Islam arrived with it. The Portuguese came in 1455, and British control followed much later.",
+  "events": [
+    {
+      "year": 1455,
+      "title": "Portuguese arrival",
+      "text": "Portuguese ships enter the Gambia River."
+    },
+    {
+      "year": 1965,
+      "title": "Independence",
+      "text": "The Gambia becomes independent on 18 February 1965. It becomes a republic in 1970."
+    },
+    {
+      "year": 1982,
+      "title": "Senegambia Confederation",
+      "text": "The Gambia and Senegal form a confederation. It ends on 30 September 1989."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Gambia",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Gambia"
+    },
+    {
+      "title": "History of the Gambia",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_the_Gambia"
+    }
+  ]
+}

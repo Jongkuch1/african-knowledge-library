@@ -1,0 +1,159 @@
+import assert from 'node:assert/strict';
+import { after, before, test } from 'node:test';
+import request from 'supertest';
+import type { Contribution, Country, EntryCard, Home, Report, SearchHit, TimelineItem } from '../shared/types.ts';
+import { createApp } from '../server/src/app.ts';
+import { ensureAdmin } from '../server/src/auth.ts';
+import { closePool, migrate, query } from '../server/src/db.ts';
+import { seed } from '../server/src/seed.ts';
+
+process.env.DATABASE_URL = process.env.TEST_DATABASE_URL ?? 'postgres://postgres@localhost:5432/maktaba_test';
+process.env.DB_SCHEMA = 'maktaba_test';
+process.env.ADMIN_EMAIL = 'editor@example.org';
+process.env.ADMIN_PASSWORD = 'editor-password-1';
+
+const app = createApp();
+const visitor = request(app);
+const member = request.agent(app);
+const other = request.agent(app);
+const editor = request.agent(app);
+
+const knowledge = {
+  kind: 'knowledge', title: 'Milk gourds cleaned with smoke', countries: ['SS'], startYear: null, endYear: null,
+  community: 'Dinka', custodians: 'Women who keep the milk', consent: true,
+  summary: 'Smoke from chosen wood keeps milk gourds clean and sweet.',
+  body: 'The gourd is washed, dried in the sun and then held over smoke. This text is long enough to pass the check that asks for eighty characters.',
+  sources: [{ title: 'Told by a family elder', publisher: 'Interview, 2026', url: '' }],
+};
+
+before(async () => {
+  // Only ever drops the schema named above.
+  await query('DROP SCHEMA IF EXISTS maktaba_test CASCADE');
+  await migrate();
+  assert.equal(await seed(), true);
+  await ensureAdmin();
+  await member.post('/api/register').send({ name: 'Achol', email: 'Achol@Example.org', password: 'a-long-password' }).expect(201);
+  await other.post('/api/register').send({ name: 'Kofi', email: 'kofi@example.org', password: 'a-long-password' }).expect(201);
+  await editor.post('/api/login').send({ email: 'editor@example.org', password: 'editor-password-1' }).expect(200);
+});
+after(closePool);
+
+test('the shelf has 54 countries and each one opens with facts, dates and sources', async () => {
+  const home = (await visitor.get('/api/home').expect(200)).body as Home;
+  assert.equal(home.countries.length, 54);
+  for (const card of home.countries) {
+    const country = (await visitor.get(`/api/countries/${card.slug}`).expect(200)).body as Country;
+    assert.equal(country.items, card.items, card.name);
+    assert.ok(country.events.length >= 2 && country.sources.length >= 1, card.name);
+  }
+  await visitor.get('/api/countries/atlantis').expect(404);
+});
+
+test('seeding again changes nothing', async () => {
+  assert.equal(await seed(), false);
+});
+
+test('lists filter by kind, region and country', async () => {
+  const east = (await visitor.get('/api/entries').query({ kind: 'state', region: 'Eastern Africa' }).expect(200)).body as EntryCard[];
+  assert.ok(east.length > 0 && east.every((e) => e.kind === 'state'));
+  await visitor.get('/api/entries?kind=recipe').expect(400);
+  const free = (await visitor.get('/api/books?access=public-domain').expect(200)).body as { access: string }[];
+  assert.ok(free.length > 0 && free.every((b) => b.access === 'public-domain'));
+});
+
+test('the timeline is in order and respects its limits', async () => {
+  const items = (await visitor.get('/api/timeline?from=1000&to=1960').expect(200)).body as TimelineItem[];
+  assert.ok(items.length > 50);
+  assert.ok(items.every((t, i) => t.year >= 1000 && t.year <= 1960 && (i === 0 || t.year >= items[i - 1]!.year)));
+});
+
+test('search ignores accents, matches half words and survives odd input', async () => {
+  const find = async (q: string) => (await visitor.get('/api/search').query({ q }).expect(200)).body as SearchHit[];
+  assert.ok((await find('sao tome')).some((h) => h.title === 'São Tomé and Príncipe'));
+  assert.equal((await find('Nkrum'))[0]!.title, 'Kwame Nkrumah');
+  assert.deepEqual(await find("zzzz' | !& (<->"), []);
+  await visitor.get('/api/search?q=%20!!').expect(400);
+});
+
+test('accounts: bad input, duplicates, wrong password and logout', async () => {
+  await visitor.post('/api/register').send({ name: 'X', email: 'x@example.org', password: 'short' }).expect(400);
+  await visitor.post('/api/register').send({ name: 'X', email: 'achol@example.org', password: 'a-long-password' }).expect(409);
+  await visitor.post('/api/login').send({ email: 'achol@example.org', password: 'not-the-password' }).expect(401);
+  await visitor.post('/api/login').send({ email: 'nobody@example.org', password: 'not-the-password' }).expect(401);
+  const agent = request.agent(app);
+  const login = await agent.post('/api/login').send({ email: 'achol@example.org', password: 'a-long-password' }).expect(200);
+  assert.equal(login.body.hash, undefined);
+  assert.match(login.headers['set-cookie']![0]!, /HttpOnly; SameSite=Lax/);
+  assert.equal((await agent.get('/api/me')).body.name, 'Achol');
+  await agent.post('/api/logout').expect(200);
+  assert.equal((await agent.get('/api/me')).body, null);
+});
+
+test('saved items belong to one reader', async () => {
+  await visitor.get('/api/saved').expect(401);
+  await member.put('/api/saved/entry/kwame-nkrumah').expect(200);
+  await member.put('/api/saved/entry/kwame-nkrumah').expect(200);
+  await member.put('/api/saved/entry/nobody').expect(404);
+  assert.equal((await member.get('/api/saved')).body.entries.length, 1);
+  assert.equal((await other.get('/api/saved')).body.entries.length, 0);
+  await member.delete('/api/saved/entry/kwame-nkrumah').expect(200);
+  assert.equal((await member.get('/api/saved')).body.entries.length, 0);
+});
+
+test('a contribution needs a login, a source, a community and consent', async () => {
+  await visitor.post('/api/contributions').send(knowledge).expect(401);
+  for (const change of [{ sources: [] }, { community: '' }, { consent: false }, { countries: [] }, { countries: ['XX'] }, { sources: [{ ...knowledge.sources[0], url: 'javascript:alert(1)' }] }]) {
+    await member.post('/api/contributions').send({ ...knowledge, ...change }).expect(400);
+  }
+});
+
+test('a contribution is hidden until an editor publishes it, and a report can take it down', async () => {
+  await member.post('/api/contributions').send(knowledge).expect(201);
+  const [mine] = (await member.get('/api/contributions/mine').expect(200)).body as Contribution[];
+  assert.equal(mine!.status, 'pending');
+  assert.deepEqual((await other.get('/api/contributions/mine')).body, []);
+
+  const visible = async () => {
+    const page = await visitor.get(`/api/entries/${mine!.slug}`);
+    const list = (await visitor.get('/api/entries?kind=knowledge&country=SS')).body as EntryCard[];
+    const hits = (await visitor.get('/api/search?q=gourds')).body as SearchHit[];
+    return [page.status === 200, list.some((e) => e.slug === mine!.slug), hits.some((h) => h.href.endsWith(mine!.slug))];
+  };
+  assert.deepEqual(await visible(), [false, false, false]);
+
+  await visitor.get('/api/admin/contributions').expect(401);
+  await member.get('/api/admin/contributions').expect(403);
+  await member.post(`/api/admin/entries/${mine!.id}/status`).send({ status: 'published' }).expect(403);
+  await editor.post(`/api/admin/entries/${mine!.id}/status`).send({ status: 'rejected' }).expect(400);
+
+  await editor.post(`/api/admin/entries/${mine!.id}/status`).send({ status: 'published' }).expect(200);
+  assert.deepEqual(await visible(), [true, true, true]);
+
+  await visitor.post('/api/reports').send({ page: `/entries/${mine!.slug}`, message: 'Our elders ask you to take this down.', contact: '' }).expect(201);
+  const [report] = (await editor.get('/api/admin/reports').expect(200)).body as Report[];
+  assert.equal(report!.entryId, mine!.id);
+  await editor.post(`/api/admin/entries/${mine!.id}/status`).send({ status: 'hidden' }).expect(200);
+  assert.deepEqual(await visible(), [false, false, false]);
+  await editor.post(`/api/admin/reports/${report!.id}/resolve`).expect(200);
+  assert.deepEqual((await editor.get('/api/admin/reports')).body, []);
+});
+
+test('deleting an account removes drafts and the name, and keeps published pages', async () => {
+  const agent = request.agent(app);
+  await agent.post('/api/register').send({ name: 'Leaving Soon', email: 'leaving@example.org', password: 'a-long-password' }).expect(201);
+  await agent.post('/api/contributions').send({ ...knowledge, title: 'Published page' }).expect(201);
+  await agent.post('/api/contributions').send({ ...knowledge, title: 'Draft page' }).expect(201);
+  const mine = (await agent.get('/api/contributions/mine')).body as Contribution[];
+  const published = mine.find((c) => c.title === 'Published page')!;
+  await editor.post(`/api/admin/entries/${published.id}/status`).send({ status: 'published' }).expect(200);
+  await agent.delete('/api/me').send({ password: 'wrong' }).expect(401);
+  await agent.delete('/api/me').send({ password: 'a-long-password' }).expect(200);
+  assert.equal((await visitor.get(`/api/entries/${published.slug}`).expect(200)).body.contributor, null);
+  assert.equal((await query('SELECT 1 FROM entries WHERE title = $1', ['Draft page'])).length, 0);
+});
+
+test('bad requests get a plain message', async () => {
+  assert.ok((await visitor.post('/api/login').set('Content-Type', 'application/json').send('{').expect(400)).body.error);
+  await visitor.post('/api/reports').send({ page: '//evil.example', message: 'long enough message' }).expect(400);
+  await visitor.get('/api/nope').expect(404);
+});

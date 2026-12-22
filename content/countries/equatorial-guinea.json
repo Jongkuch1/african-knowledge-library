@@ -1,0 +1,50 @@
+{
+  "iso": "GQ",
+  "slug": "equatorial-guinea",
+  "name": "Equatorial Guinea",
+  "officialName": "Republic of Equatorial Guinea",
+  "region": "Central Africa",
+  "capital": "Ciudad de la Paz",
+  "areaKm2": 28050,
+  "population": 1795834,
+  "populationNote": "2025 estimate",
+  "languages": "Spanish, French, Portuguese",
+  "currency": "Central African CFA franc",
+  "independenceDate": "1968-10-12",
+  "independenceFrom": "Spain",
+  "summary": "This is the only African country where Spanish is the main official language. It has a mainland part, Río Muni, and several islands including Bioko, home of the Bubi people. Most of the population is Fang. The capital moved from Malabo to Ciudad de la Paz in January 2026.",
+  "events": [
+    {
+      "year": 1778,
+      "title": "Spain gains the territory",
+      "text": "Portugal hands Bioko, Annobón and rights on the mainland to Spain."
+    },
+    {
+      "year": 1968,
+      "title": "Independence",
+      "text": "The country becomes independent from Spain on 12 October 1968."
+    },
+    {
+      "year": 1979,
+      "title": "Coup",
+      "text": "Teodoro Obiang takes power on 3 August 1979."
+    },
+    {
+      "year": 2026,
+      "title": "A new capital",
+      "text": "Ciudad de la Paz replaces Malabo as the capital in January 2026."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Equatorial Guinea",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Equatorial_Guinea"
+    },
+    {
+      "title": "History of Equatorial Guinea",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Equatorial_Guinea"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "iso": "SN",
+  "slug": "senegal",
+  "name": "Senegal",
+  "officialName": "Republic of Senegal",
+  "region": "Western Africa",
+  "capital": "Dakar",
+  "areaKm2": 196722,
+  "population": 18847519,
+  "populationNote": "2024 estimate",
+  "languages": "French, Wolof widely spoken",
+  "currency": "West African CFA franc",
+  "independenceDate": "1960-06-20",
+  "independenceFrom": "France",
+  "summary": "Takrur, the Jolof Empire and the Serer kingdoms of Sine and Saloum all lay in what is now Senegal. Europeans set up trading posts on the coast, and Gorée Island was one of the places from which captives were shipped. The poet Léopold Sédar Senghor was its first president.",
+  "events": [
+    {
+      "year": 1350,
+      "title": "Jolof Empire",
+      "text": "The Wolof state of Jolof begins around the middle of the 14th century."
+    },
+    {
+      "year": 1444,
+      "title": "Portuguese on the coast",
+      "text": "Portuguese ships reach the Senegal River area."
+    },
+    {
+      "year": 1960,
+      "title": "Independence",
+      "text": "Independence comes on 20 June 1960 in federation with Mali. Senegal leaves the federation on 20 August."
+    },
+    {
+      "year": 2000,
+      "title": "First change of ruling party",
+      "text": "Abdoulaye Wade wins the presidential election."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Senegal",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Senegal"
+    },
+    {
+      "title": "History of Senegal",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Senegal"
+    },
+    {
+      "publisher": "Wikipedia",
+      "title": "Jolof Empire",
+      "url": "https://en.wikipedia.org/wiki/Jolof_Empire"
+    }
+  ]
+}

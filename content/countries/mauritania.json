@@ -1,0 +1,50 @@
+{
+  "iso": "MR",
+  "slug": "mauritania",
+  "name": "Mauritania",
+  "officialName": "Islamic Republic of Mauritania",
+  "region": "Northern Africa",
+  "capital": "Nouakchott",
+  "areaKm2": 1030000,
+  "population": 5461319,
+  "populationNote": "2026 estimate",
+  "languages": "Arabic, with Pulaar, Soninke and Wolof as national languages",
+  "currency": "Ouguiya",
+  "independenceDate": "1960-11-28",
+  "independenceFrom": "France",
+  "summary": "About 90% of Mauritania is Sahara. The capital of the Ghana Empire is thought to have been at Koumbi Saleh, in the south-east of the country. Amazigh and later Arab groups settled here, and Chinguetti became a town of learning and a stop for pilgrims. France colonised the area in the early 20th century.",
+  "events": [
+    {
+      "year": 830,
+      "title": "Ghana in written records",
+      "text": "Al-Khwarizmi makes the first known written mention of the Ghana Empire's rulers."
+    },
+    {
+      "year": 1960,
+      "title": "Independence",
+      "text": "Mauritania becomes independent on 28 November 1960."
+    },
+    {
+      "year": 1981,
+      "title": "Slavery abolished",
+      "text": "Mauritania is the last country in the world to abolish slavery by law. It becomes a crime in 2007."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mauritania",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mauritania"
+    },
+    {
+      "title": "History of Mauritania",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Mauritania"
+    },
+    {
+      "publisher": "Wikipedia",
+      "title": "Ghana Empire",
+      "url": "https://en.wikipedia.org/wiki/Ghana_Empire"
+    }
+  ]
+}

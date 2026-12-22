@@ -1,0 +1,50 @@
+{
+  "iso": "NA",
+  "slug": "namibia",
+  "name": "Namibia",
+  "officialName": "Republic of Namibia",
+  "region": "Southern Africa",
+  "capital": "Windhoek",
+  "areaKm2": 825615,
+  "population": 3022401,
+  "populationNote": "2023 census",
+  "languages": "English",
+  "currency": "Namibian dollar",
+  "independenceDate": "1990-03-21",
+  "independenceFrom": "South Africa",
+  "summary": "San, Khoi, Damara and Nama people have lived here since very early times, and Bantu-speaking groups arrived around the 14th century. Germany took the territory in 1884. Between 1904 and 1908 its troops killed most of the Herero and about half of the Nama. South Africa ruled after the First World War.",
+  "events": [
+    {
+      "year": 1884,
+      "title": "German South West Africa",
+      "text": "Germany declares a colony."
+    },
+    {
+      "year": 1904,
+      "title": "Genocide of the Herero and Nama",
+      "text": "German forces wage a campaign of killing that lasts until 1908."
+    },
+    {
+      "year": 1966,
+      "title": "Liberation war",
+      "text": "SWAPO starts its armed struggle against South African rule."
+    },
+    {
+      "year": 1990,
+      "title": "Independence",
+      "text": "Namibia becomes independent on 21 March 1990."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Namibia",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Namibia"
+    },
+    {
+      "title": "History of Namibia",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Namibia"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "iso": "ZM",
+  "slug": "zambia",
+  "name": "Zambia",
+  "officialName": "Republic of Zambia",
+  "region": "Southern Africa",
+  "capital": "Lusaka",
+  "areaKm2": 752617,
+  "population": 20216029,
+  "populationNote": "2023 estimate",
+  "languages": "English, with Bemba, Nyanja, Tonga, Lozi and others",
+  "currency": "Zambian kwacha",
+  "independenceDate": "1964-10-24",
+  "independenceFrom": "United Kingdom",
+  "summary": "Khoisan peoples lived here first, before Bantu-speaking groups spread across the region. Later states included the Lozi, Bemba and Lunda kingdoms. Britain formed Northern Rhodesia in 1911, and copper mining changed the north of the country. Kenneth Kaunda led Zambia at independence.",
+  "events": [
+    {
+      "year": 1911,
+      "title": "Northern Rhodesia",
+      "text": "Two British territories are joined."
+    },
+    {
+      "year": 1964,
+      "title": "Independence",
+      "text": "Zambia becomes independent on 24 October 1964."
+    },
+    {
+      "year": 1991,
+      "title": "Multi-party elections",
+      "text": "Kenneth Kaunda loses the election and steps down."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Zambia",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Zambia"
+    },
+    {
+      "title": "History of Zambia",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Zambia"
+    }
+  ]
+}

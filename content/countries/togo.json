@@ -1,0 +1,45 @@
+{
+  "iso": "TG",
+  "slug": "togo",
+  "name": "Togo",
+  "officialName": "Togolese Republic",
+  "region": "Western Africa",
+  "capital": "Lomé",
+  "areaKm2": 56785,
+  "population": 8095498,
+  "populationNote": "2022 census",
+  "languages": "French, with Ewe and Kabiye as national languages",
+  "currency": "West African CFA franc",
+  "independenceDate": "1960-04-27",
+  "independenceFrom": "France",
+  "summary": "Different peoples settled in Togo between the 11th and 16th centuries. From the 16th century the coast was a centre of European slave trading. Germany declared Togoland a protectorate in 1884. After the First World War it was divided, and the British part later joined Ghana.",
+  "events": [
+    {
+      "year": 1884,
+      "title": "Togoland",
+      "text": "Germany signs a treaty at Togoville and declares a protectorate."
+    },
+    {
+      "year": 1960,
+      "title": "Independence",
+      "text": "French Togoland becomes independent on 27 April 1960."
+    },
+    {
+      "year": 1963,
+      "title": "Olympio assassinated",
+      "text": "President Sylvanus Olympio is killed on 13 January 1963, in one of the first coups of independent Africa."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Togo",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Togo"
+    },
+    {
+      "title": "History of Togo",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Togo"
+    }
+  ]
+}

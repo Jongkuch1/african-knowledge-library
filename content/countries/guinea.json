@@ -1,0 +1,45 @@
+{
+  "iso": "GN",
+  "slug": "guinea",
+  "name": "Guinea",
+  "officialName": "Republic of Guinea",
+  "region": "Western Africa",
+  "capital": "Conakry",
+  "areaKm2": 245857,
+  "population": 17521167,
+  "populationNote": "2025 census",
+  "languages": "French, with several national languages including Susu, Fula and Malinke",
+  "currency": "Guinean franc",
+  "independenceDate": "1958-10-02",
+  "independenceFrom": "France",
+  "summary": "Parts of Guinea belonged to the Mali Empire, and in the 18th century Muslim leaders built the state of Futa Jallon in the highlands. Samori Ture fought the French here in the late 19th century. In 1958 Guinea was the only French colony in the region to vote for immediate independence.",
+  "events": [
+    {
+      "year": 1891,
+      "title": "French Guinea",
+      "text": "France sets up the colony."
+    },
+    {
+      "year": 1958,
+      "title": "Guinea votes no",
+      "text": "Voters reject the French Community on 28 September. Independence follows on 2 October 1958 under Ahmed Sékou Touré."
+    },
+    {
+      "year": 2021,
+      "title": "Coup",
+      "text": "The army takes power on 5 September 2021."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Guinea",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Guinea"
+    },
+    {
+      "title": "History of Guinea",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Guinea"
+    }
+  ]
+}

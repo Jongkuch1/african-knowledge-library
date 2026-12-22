@@ -1,0 +1,50 @@
+{
+  "iso": "KE",
+  "slug": "kenya",
+  "name": "Kenya",
+  "officialName": "Republic of Kenya",
+  "region": "Eastern Africa",
+  "capital": "Nairobi",
+  "areaKm2": 580367,
+  "population": 54227015,
+  "populationNote": "2026 estimate",
+  "languages": "Swahili, English",
+  "currency": "Kenyan shilling",
+  "independenceDate": "1963-12-12",
+  "independenceFrom": "United Kingdom",
+  "summary": "Fossils from Koobi Fora near Lake Turkana show that early humans lived here. Cushitic, Nilotic and Bantu-speaking peoples later made their homes in the region, and Swahili towns grew on the coast through Indian Ocean trade. Britain declared a protectorate in 1895. The Mau Mau uprising of the 1950s pushed the country toward independence.",
+  "events": [
+    {
+      "year": 1895,
+      "title": "British protectorate",
+      "text": "Britain declares the East Africa Protectorate."
+    },
+    {
+      "year": 1952,
+      "title": "Mau Mau uprising",
+      "text": "The colonial government declares an emergency as fighting over land and freedom spreads."
+    },
+    {
+      "year": 1963,
+      "title": "Independence",
+      "text": "Kenya becomes independent on 12 December 1963 and a republic one year later."
+    },
+    {
+      "year": 2010,
+      "title": "New constitution",
+      "text": "Kenyans approve a constitution that creates 47 county governments."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kenya",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kenya"
+    },
+    {
+      "title": "History of Kenya",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Kenya"
+    }
+  ]
+}

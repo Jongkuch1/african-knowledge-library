@@ -1,0 +1,50 @@
+{
+  "iso": "BI",
+  "slug": "burundi",
+  "name": "Burundi",
+  "officialName": "Republic of Burundi",
+  "region": "Central Africa",
+  "capital": "Gitega",
+  "areaKm2": 27834,
+  "population": 14151540,
+  "populationNote": "2024 estimate",
+  "languages": "Kirundi, French, English",
+  "currency": "Burundian franc",
+  "independenceDate": "1962-07-01",
+  "independenceFrom": "Belgium",
+  "summary": "The Twa, Hutu and Tutsi have lived in Burundi for at least 500 years, and for more than 200 of those years it was an independent kingdom. Germany and then Belgium ruled it in the colonial period. Gitega is the political capital, while Bujumbura stays the largest city and economic centre.",
+  "events": [
+    {
+      "year": 1680,
+      "title": "Kingdom of Burundi",
+      "text": "The founding of the kingdom is usually dated to about 1680."
+    },
+    {
+      "year": 1890,
+      "title": "German East Africa",
+      "text": "Burundi is made part of German East Africa. Belgium takes over in 1916."
+    },
+    {
+      "year": 1962,
+      "title": "Independence",
+      "text": "Burundi becomes independent from Belgium on 1 July 1962. It becomes a republic in 1966."
+    },
+    {
+      "year": 1993,
+      "title": "Civil war",
+      "text": "A war begins on 21 October 1993 and lasts until 2005."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Burundi",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Burundi"
+    },
+    {
+      "title": "History of Burundi",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Burundi"
+    }
+  ]
+}

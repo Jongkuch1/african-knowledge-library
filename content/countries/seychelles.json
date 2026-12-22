@@ -1,0 +1,45 @@
+{
+  "iso": "SC",
+  "slug": "seychelles",
+  "name": "Seychelles",
+  "officialName": "Republic of Seychelles",
+  "region": "Eastern Africa",
+  "capital": "Victoria",
+  "areaKm2": 457,
+  "population": 121355,
+  "populationNote": "2024 estimate",
+  "languages": "Seychellois Creole, English, French",
+  "currency": "Seychellois rupee",
+  "independenceDate": "1976-06-29",
+  "independenceFrom": "United Kingdom",
+  "summary": "Seychelles has 115 islands and the smallest population of any African country. Arab sailors knew the islands, but nobody settled them until the French claimed them in the 18th century and brought enslaved Africans. Britain used them as a place of exile. Yaa Asantewaa and Asantehene Prempeh I were both sent there.",
+  "events": [
+    {
+      "year": 1756,
+      "title": "French claim",
+      "text": "France takes formal possession of the islands."
+    },
+    {
+      "year": 1814,
+      "title": "British rule",
+      "text": "The Treaty of Paris gives Seychelles to Britain."
+    },
+    {
+      "year": 1976,
+      "title": "Independence",
+      "text": "Seychelles becomes independent on 29 June 1976."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Seychelles",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Seychelles"
+    },
+    {
+      "title": "History of Seychelles",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Seychelles"
+    }
+  ]
+}

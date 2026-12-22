@@ -1,0 +1,50 @@
+{
+  "iso": "SZ",
+  "slug": "eswatini",
+  "name": "Eswatini",
+  "officialName": "Kingdom of Eswatini",
+  "region": "Southern Africa",
+  "capital": "Mbabane",
+  "areaKm2": 17364,
+  "population": 1236126,
+  "populationNote": "2023 estimate",
+  "languages": "Siswati, English",
+  "currency": "Lilangeni",
+  "independenceDate": "1968-09-06",
+  "independenceFrom": "United Kingdom",
+  "summary": "The Swazi set up their kingdom in the mid-18th century under Ngwane III. The country takes its name from Mswati II, the 19th-century king who enlarged and united it. It remains a monarchy, with the king and the queen mother both holding a role. Mbabane is the executive capital and Lobamba the royal and legislative one.",
+  "events": [
+    {
+      "year": 1745,
+      "title": "Kingdom under Ngwane III",
+      "text": "Ngwane III begins his reign, which lasts until 1780. The Swazi kingdom takes shape under him."
+    },
+    {
+      "year": 1968,
+      "title": "Independence",
+      "text": "Swaziland becomes independent on 6 September 1968."
+    },
+    {
+      "year": 2018,
+      "title": "Swaziland becomes Eswatini",
+      "text": "King Mswati III announces the change of name on 19 April 2018."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Eswatini",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Eswatini"
+    },
+    {
+      "title": "History of Eswatini",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Eswatini"
+    },
+    {
+      "publisher": "Wikipedia",
+      "title": "Ngwane III",
+      "url": "https://en.wikipedia.org/wiki/Ngwane_III"
+    }
+  ]
+}

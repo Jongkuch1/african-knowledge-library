@@ -1,0 +1,50 @@
+{
+  "iso": "AO",
+  "slug": "angola",
+  "name": "Angola",
+  "officialName": "Republic of Angola",
+  "region": "Southern Africa",
+  "capital": "Luanda",
+  "areaKm2": 1246700,
+  "population": 36604681,
+  "populationNote": "2024 census",
+  "languages": "Portuguese",
+  "currency": "Angolan kwanza",
+  "independenceDate": "1975-11-11",
+  "independenceFrom": "Portugal",
+  "summary": "States had formed in the region by the 13th century. The Kingdom of Kongo grew strong in the north from the 14th century, with Ndongo and Matamba to its south. Portugal made contact with Kongo in 1483 and began colonising the coast in the 16th century, though the colony only reached its present borders in the early 20th.",
+  "events": [
+    {
+      "year": 1483,
+      "title": "Portuguese ships reach Kongo",
+      "text": "Portuguese explorers open relations with the Kingdom of Kongo."
+    },
+    {
+      "year": 1624,
+      "title": "Nzinga takes power in Ndongo",
+      "text": "Queen Nzinga begins a reign spent resisting Portuguese expansion. She later rules Matamba too."
+    },
+    {
+      "year": 1975,
+      "title": "Independence",
+      "text": "Angola becomes independent from Portugal on 11 November 1975."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Angola",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Angola"
+    },
+    {
+      "title": "History of Angola",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Angola"
+    },
+    {
+      "publisher": "Wikipedia",
+      "title": "Nzinga of Ndongo and Matamba",
+      "url": "https://en.wikipedia.org/wiki/Nzinga_of_Ndongo_and_Matamba"
+    }
+  ]
+}

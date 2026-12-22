@@ -1,0 +1,50 @@
+{
+  "iso": "ET",
+  "slug": "ethiopia",
+  "name": "Ethiopia",
+  "officialName": "Federal Democratic Republic of Ethiopia",
+  "region": "Eastern Africa",
+  "capital": "Addis Ababa",
+  "areaKm2": 1104300,
+  "population": 138902185,
+  "populationNote": "2025 estimate",
+  "languages": "Amharic, Oromo, Somali, Tigrinya, Afar",
+  "currency": "Birr",
+  "independenceDate": null,
+  "independenceFrom": "Never colonised, apart from the Italian occupation of 1936 to 1941",
+  "summary": "Ethiopia has one of the longest state traditions in Africa, going back through the Ethiopian Empire and Aksum to the older kingdom of Dʿmt. It defeated an Italian invasion at Adwa in 1896 and was never made a colony, though Italy occupied it from 1936 to 1941. It uses its own script and its own calendar.",
+  "events": [
+    {
+      "year": 1270,
+      "title": "Solomonic dynasty",
+      "text": "Yekuno Amlak founds the dynasty that rules, with breaks, until 1974."
+    },
+    {
+      "year": 1896,
+      "title": "Battle of Adwa",
+      "text": "Ethiopian forces under Menelik II and Taytu Betul defeat the Italian army on 1 March 1896."
+    },
+    {
+      "year": 1936,
+      "title": "Italian occupation",
+      "text": "Italy annexes Ethiopia in May 1936. Haile Selassie returns to Addis Ababa in 1941."
+    },
+    {
+      "year": 1974,
+      "title": "End of the empire",
+      "text": "A military council, the Derg, removes the emperor on 12 September 1974."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ethiopia",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+    },
+    {
+      "title": "History of Ethiopia",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Ethiopia"
+    }
+  ]
+}

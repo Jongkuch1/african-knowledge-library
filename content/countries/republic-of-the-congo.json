@@ -1,0 +1,50 @@
+{
+  "iso": "CG",
+  "slug": "republic-of-the-congo",
+  "name": "Republic of the Congo",
+  "officialName": "Republic of the Congo",
+  "region": "Central Africa",
+  "capital": "Brazzaville",
+  "areaKm2": 342000,
+  "population": 6142180,
+  "populationNote": "2023 census",
+  "languages": "French, Kituba, Lingala",
+  "currency": "Central African CFA franc",
+  "independenceDate": "1960-08-15",
+  "independenceFrom": "France",
+  "summary": "Bantu-speaking communities were here at least 3,000 years ago and built trade links into the Congo basin. The Tio kingdom appeared in the 14th century and Loango in the 16th. France took control in the late 19th century, and Brazzaville became the capital of French Equatorial Africa.",
+  "events": [
+    {
+      "year": 1550,
+      "title": "Kingdom of Loango",
+      "text": "Loango becomes a strong coastal kingdom around this time."
+    },
+    {
+      "year": 1882,
+      "title": "French Congo",
+      "text": "France sets up its colony north of the river."
+    },
+    {
+      "year": 1960,
+      "title": "Independence",
+      "text": "The country becomes independent on 15 August 1960."
+    },
+    {
+      "year": 1997,
+      "title": "Second civil war",
+      "text": "A war starts that lasts until 1999."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Republic of the Congo",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_the_Congo"
+    },
+    {
+      "title": "History of Republic of the Congo",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Republic_of_the_Congo"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "iso": "GW",
+  "slug": "guinea-bissau",
+  "name": "Guinea-Bissau",
+  "officialName": "Republic of Guinea-Bissau",
+  "region": "Western Africa",
+  "capital": "Bissau",
+  "areaKm2": 36125,
+  "population": 2080000,
+  "populationNote": "2023 estimate",
+  "languages": "Portuguese",
+  "currency": "West African CFA franc",
+  "independenceDate": "1973-09-24",
+  "independenceFrom": "Portugal",
+  "summary": "This land belonged to the kingdom of Kaabu, which grew out of the Mali Empire. Portugal claimed the coast from the 16th century. The PAIGC, led by Amílcar Cabral, fought a war of independence from 1963. Cabral was killed months before independence was declared.",
+  "events": [
+    {
+      "year": 1537,
+      "title": "Kaabu",
+      "text": "Kaabu becomes independent of Mali and lasts until 1867."
+    },
+    {
+      "year": 1963,
+      "title": "War of independence",
+      "text": "The PAIGC starts its armed struggle against Portuguese rule."
+    },
+    {
+      "year": 1973,
+      "title": "Independence declared",
+      "text": "Independence is declared on 24 September 1973. Portugal recognises it on 10 September 1974."
+    },
+    {
+      "year": 2025,
+      "title": "Coup",
+      "text": "The army takes power on 26 November 2025."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Guinea-Bissau",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Guinea-Bissau"
+    },
+    {
+      "title": "History of Guinea-Bissau",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Guinea-Bissau"
+    },
+    {
+      "publisher": "Wikipedia",
+      "title": "Kaabu",
+      "url": "https://en.wikipedia.org/wiki/Kaabu"
+    }
+  ]
+}

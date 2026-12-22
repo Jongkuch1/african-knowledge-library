@@ -1,0 +1,55 @@
+{
+  "iso": "GH",
+  "slug": "ghana",
+  "name": "Ghana",
+  "officialName": "Republic of Ghana",
+  "region": "Western Africa",
+  "capital": "Accra",
+  "areaKm2": 239567,
+  "population": 35039451,
+  "populationNote": "2025 estimate",
+  "languages": "English",
+  "currency": "Cedi",
+  "independenceDate": "1957-03-06",
+  "independenceFrom": "United Kingdom",
+  "summary": "Bonoman in the south and Dagbon in the north were among the earliest kingdoms here. The Asante Empire later became the strongest of the Akan states. Europeans competed for the coast from the 15th century, first for gold and then for enslaved people. Ghana took its name from the older Ghana Empire, which was further north.",
+  "events": [
+    {
+      "year": 1482,
+      "title": "Elmina Castle",
+      "text": "The Portuguese build a fort at Elmina, later a place where captives were held."
+    },
+    {
+      "year": 1701,
+      "title": "Rise of Asante",
+      "text": "Asante defeats Denkyira under Osei Tutu."
+    },
+    {
+      "year": 1900,
+      "title": "War of the Golden Stool",
+      "text": "Yaa Asantewaa leads Asante against the British."
+    },
+    {
+      "year": 1957,
+      "title": "Independence",
+      "text": "The Gold Coast becomes Ghana on 6 March 1957. It is a republic from 1 July 1960."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ghana",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ghana"
+    },
+    {
+      "title": "History of Ghana",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Ghana"
+    },
+    {
+      "publisher": "Wikipedia",
+      "title": "Asante Empire",
+      "url": "https://en.wikipedia.org/wiki/Ashanti_Empire"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+# Render Blueprint: one free web service. It uses a Postgres database
+# that already exists in the same workspace, named portfolio-db.
+services:
+  - type: web
+    name: maktaba
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: NODE_ENV
+        value: production
+      - key: DB_SCHEMA
+        value: maktaba
+      - key: DATABASE_URL
+        fromDatabase:
+          name: portfolio-db
+          property: connectionString
+      - key: ADMIN_EMAIL
+        value: editor@example.com
+      # Render makes this up. Read it on the service's Environment page to log in.
+      - key: ADMIN_PASSWORD
+        generateValue: true

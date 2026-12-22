@@ -1,0 +1,45 @@
+{
+  "iso": "BW",
+  "slug": "botswana",
+  "name": "Botswana",
+  "officialName": "Republic of Botswana",
+  "region": "Southern Africa",
+  "capital": "Gaborone",
+  "areaKm2": 581730,
+  "population": 2359609,
+  "populationNote": "2022 census",
+  "languages": "English, Setswana (national)",
+  "currency": "Pula",
+  "independenceDate": "1966-09-30",
+  "independenceFrom": "United Kingdom",
+  "summary": "Most Batswana descend from Bantu-speaking peoples who moved into southern Africa in several waves before AD 600. About 70% of the country lies in the Kalahari. Britain declared the Bechuanaland protectorate in 1885. Since independence Botswana has held regular elections without a break.",
+  "events": [
+    {
+      "year": 1885,
+      "title": "Bechuanaland protectorate",
+      "text": "Britain declares a protectorate over the area."
+    },
+    {
+      "year": 1966,
+      "title": "Independence",
+      "text": "Bechuanaland becomes the Republic of Botswana on 30 September 1966."
+    },
+    {
+      "year": 2024,
+      "title": "First change of ruling party",
+      "text": "The Umbrella for Democratic Change wins the general election and ends the Botswana Democratic Party's long hold on government."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Botswana",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Botswana"
+    },
+    {
+      "title": "History of Botswana",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Botswana"
+    }
+  ]
+}

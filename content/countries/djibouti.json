@@ -1,0 +1,45 @@
+{
+  "iso": "DJ",
+  "slug": "djibouti",
+  "name": "Djibouti",
+  "officialName": "Republic of Djibouti",
+  "region": "Eastern Africa",
+  "capital": "Djibouti City",
+  "areaKm2": 23200,
+  "population": 1066809,
+  "populationNote": "2024 census",
+  "languages": "Arabic, French, Somali and Afar (national)",
+  "currency": "Djiboutian franc",
+  "independenceDate": "1977-06-27",
+  "independenceFrom": "France",
+  "summary": "Djibouti lies where the Red Sea meets the Gulf of Aden. In ancient times the area is counted with the Land of Punt. Somali and Afar sultans signed treaties with France in the 19th century, and the colony of French Somaliland followed. A railway to Dire Dawa and later Addis Ababa made its port important.",
+  "events": [
+    {
+      "year": 1967,
+      "title": "A change of name",
+      "text": "French Somaliland is renamed the French Territory of the Afars and the Issas."
+    },
+    {
+      "year": 1977,
+      "title": "Independence",
+      "text": "Djibouti becomes independent on 27 June 1977."
+    },
+    {
+      "year": 2000,
+      "title": "Power-sharing agreement",
+      "text": "An agreement ends the armed conflict that began in the early 1990s."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Djibouti",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Djibouti"
+    },
+    {
+      "title": "History of Djibouti",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/History_of_Djibouti"
+    }
+  ]
+}
