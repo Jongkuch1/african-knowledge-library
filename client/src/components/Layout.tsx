@@ -96,7 +96,28 @@ export default function Layout() {
   );
 }
 
+const RELOADED = 'reloaded-at';
+const ONE_MINUTE = 60_000;
+
+/** After an update, a tab that was already open asks for page files that are gone. Loading the page once more brings the new ones. */
+function shouldReload(): boolean {
+  try {
+    if (!navigator.onLine || Date.now() - Number(sessionStorage.getItem(RELOADED)) < ONE_MINUTE) return false;
+    sessionStorage.setItem(RELOADED, String(Date.now()));
+    return true;
+  } catch {
+    // Without storage we can't tell a first try from a second, so leave it to the reader.
+    return false;
+  }
+}
+
 export function PageCrash() {
+  const [reloading, setReloading] = useState(true);
+  useEffect(() => {
+    if (shouldReload()) location.reload();
+    else setReloading(false);
+  }, []);
+  if (reloading) return <p className="loading" role="status">Loading</p>;
   return (
     <>
       <title>Page not loaded | Maktaba</title>
