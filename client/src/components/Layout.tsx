@@ -4,6 +4,7 @@ import { api } from '../api.ts';
 import { useUser } from '../user.tsx';
 
 const NAV = [
+  ['/', 'Home'],
   ['/countries', 'Countries'],
   ['/history', 'History'],
   ['/kingdoms', 'Kingdoms'],
@@ -65,11 +66,12 @@ export default function Layout() {
             <img src="/favicon.svg" alt="" width="34" height="34" />Maktaba
           </Link>
           <SearchForm />
+          <Link to="/" className="button quiet home-button">Home</Link>
           <button type="button" className="menu-button" aria-expanded={open} aria-controls="site-nav" onClick={() => setOpen(!open)}>
             {open ? 'Close' : 'Menu'}
           </button>
           <nav id="site-nav" aria-label="Main" className={open ? 'nav open' : 'nav'}>
-            {NAV.map(([to, label]) => <NavLink key={to} to={to}>{label}</NavLink>)}
+            {NAV.map(([to, label]) => <NavLink key={to} to={to} end={to === '/'}>{label}</NavLink>)}
             <span className="nav-end">
               <NavLink to="/contribute">Contribute</NavLink>
               {user?.role === 'admin' && <NavLink to="/editors">Review</NavLink>}

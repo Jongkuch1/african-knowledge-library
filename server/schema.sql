@@ -187,6 +187,7 @@ CREATE INDEX IF NOT EXISTS catalogue_added ON catalogue (added_at DESC) WHERE ad
 CREATE INDEX IF NOT EXISTS catalogue_title ON catalogue (lower(title));
 CREATE INDEX IF NOT EXISTS catalogue_countries ON catalogue USING gin (countries);
 CREATE INDEX IF NOT EXISTS catalogue_search ON catalogue USING gin (search);
+CREATE INDEX IF NOT EXISTS catalogue_read ON catalogue (african DESC, about DESC, (cover IS NULL), editions DESC, id) WHERE access = 'read';
 CREATE INDEX IF NOT EXISTS catalogue_order ON catalogue (african DESC, about DESC, (cover IS NULL), editions DESC, id);
 
 -- What to ask Open Library about, and where the last visit stopped.

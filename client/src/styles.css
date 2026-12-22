@@ -54,7 +54,7 @@ main.wrap { flex: 1; padding-block: 2.5rem 5rem; }
 .nav a:hover { border-color: var(--line); }
 .nav a.active { border-color: var(--indigo); }
 .nav-end { display: flex; gap: 1.5rem; margin-left: auto; }
-.menu-button { display: none; }
+.menu-button, .header-row .home-button { display: none; }
 .site-footer { background: var(--ink); color: #fff; }
 .site-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 2rem; padding-block: 2rem; }
 .site-footer a { color: #fff; margin-right: 1.25rem; }
@@ -221,7 +221,9 @@ section[id] { scroll-margin-top: 1rem; }
 .chosen { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.3rem 1.5rem; }
 
 @media (max-width: 50rem) {
-  .menu-button { display: block; }
+  .menu-button, .header-row .home-button { display: block; }
+  .header-row { column-gap: 0.5rem; }
+  .menu-button, .home-button { padding-inline: 0.7rem; }
   .search { order: 3; flex-basis: 100%; margin-bottom: 0.5rem; }
   .nav { order: 4; display: none; flex-direction: column; padding-bottom: 0.75rem; }
   .nav.open { display: flex; }
@@ -253,3 +255,7 @@ section[id] { scroll-margin-top: 1rem; }
 
 .google { margin: 1.5rem 0; max-width: 320px; }
 .google-button { min-height: 44px; }
+
+@media (max-width: 23rem) {
+  .brand { font-size: 1.4rem; gap: 0.4rem; }
+}

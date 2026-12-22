@@ -11,25 +11,49 @@ const router = Router();
 const iso = z.string().regex(/^[A-Z]{2}$/, 'Unknown country.');
 const year = z.coerce.number<string>().int().min(-400000).max(2100);
 
-router.get('/home', async (_req, res) => {
-  const [countries, african, stories, kingdoms, today, counts] = await Promise.all([
-    listCountries(),
+/** African writers first, starting with one book for each, then folk stories. And how big the catalogue is. */
+async function homeCatalogue() {
+  const [african, stories, sizes] = await Promise.all([
     listCatalogue({ access: 'read', african: true, size: 12 }),
     listCatalogue({ access: 'read', ts: toTsQuery('folk stories'), size: 12 }),
+    query<{ total: number; readable: number }>("SELECT (SELECT count(*) FROM catalogue) AS total, (SELECT count(*) FROM catalogue WHERE access = 'read') AS readable"),
+  ]);
+  const first = african.books.filter((b, i, all) => all.findIndex((o) => o.author === b.author) === i);
+  return { books: [...new Set([...first, ...african.books, ...stories.books])].slice(0, 12), ...sizes[0]! };
+}
+
+// Counting the whole catalogue is slow on a small database, so the home page keeps the answer and renews it in the background.
+const KEEP_MS = 10 * 60_000;
+let kept: { at: number; answer: Awaited<ReturnType<typeof homeCatalogue>> } | null = null;
+let renewing: Promise<Awaited<ReturnType<typeof homeCatalogue>>> | null = null;
+async function keptHomeCatalogue() {
+  if (!kept || Date.now() - kept.at > KEEP_MS) {
+    renewing ??= homeCatalogue().then((answer) => {
+      // While the catalogue is still loading there's nothing worth keeping.
+      if (answer.total > 0) kept = { at: Date.now(), answer };
+      return answer;
+    }).finally(() => { renewing = null; });
+    if (!kept) return renewing;
+    renewing.catch((error: unknown) => console.error('The home page books could not be renewed', error));
+  }
+  return kept.answer;
+}
+
+router.get('/home', async (_req, res) => {
+  const [countries, catalogue, kingdoms, today, counts] = await Promise.all([
+    listCountries(),
+    keptHomeCatalogue(),
     listEntries({ kind: 'state' }),
     // One person, one kingdom and one practice, different ones every day.
     query<EntryCard>(
       `SELECT DISTINCT ON (e.kind) ${ENTRY_COLUMNS} FROM entries e WHERE e.status = 'published' AND e.kind IN ('person', 'state', 'knowledge')
        ORDER BY e.kind, md5(e.slug || current_date::text)`,
     ),
-    query<Home['counts']>(`SELECT (SELECT count(*) FROM countries) AS countries, (SELECT count(*) FROM books) + (SELECT count(*) FROM catalogue) AS books,
-      (SELECT count(*) FROM catalogue WHERE access = 'read') AS readable,
+    query<Omit<Home['counts'], 'readable'>>(`SELECT (SELECT count(*) FROM countries) AS countries, (SELECT count(*) FROM books) AS books,
       (SELECT count(*) FROM entries WHERE status = 'published') AS entries, (SELECT count(*) FROM country_events) AS events`),
   ]);
-  // African writers first, starting with one book for each, then folk stories.
-  const first = african.books.filter((b, i, all) => all.findIndex((o) => o.author === b.author) === i);
-  const books = [...new Set([...first, ...african.books, ...stories.books])].slice(0, 12);
-  res.json({ countries, books, kingdoms, today, counts: counts[0]! } satisfies Home);
+  const { books, total, readable } = catalogue;
+  res.json({ countries, books, kingdoms, today, counts: { ...counts[0]!, books: counts[0]!.books + total, readable } } satisfies Home);
 });
 
 router.get('/countries', async (_req, res) => {

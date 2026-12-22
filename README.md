@@ -38,7 +38,7 @@ It runs on Render's free plan, so the first visit after a quiet spell can take a
 
 ## Features
 
-- **A catalogue of 176,701 published books** about Africa and its 54 countries, with covers. Search it by title, writer or subject, or filter by country, language and whether you can read the book free online. Every book has its own page on the site, and the free ones open right there in the Internet Archive's reader.
+- **A catalogue of 176,701 published books** about Africa and its 54 countries, with covers. Search it by title, writer or subject, or filter by country, language and whether you can read the book free online. Every book has its own page on the site, and 3,152 of them can be read for free right there, in the Internet Archive's reader. Those have a Read button on the cover.
 - **It fetches books by itself.** While the server is awake it asks Open Library one small question every 30 seconds, going through the 54 countries, Africa as a whole and a list of African writers. New books go into the catalogue and show under "Just added".
 - **A map of Africa on the home page.** Press a country to open it, or search for a book right away. Free books, a person, a kingdom and a practice for the day, and a chart of how long each kingdom lasted are on the same page.
 - **One timeline** from the first modern humans to this decade, with a filter for each region.
@@ -62,19 +62,27 @@ It runs on Render's free plan, so the first visit after a quiet spell can take a
 
 ## Screenshots
 
-| A country page | The timeline |
-| --- | --- |
-| ![Mali](docs/screenshots/country.png) | ![Timeline](docs/screenshots/history.png) |
+The home page is at the top of this page. These are the other main pages.
 
-| The countries map | Reading a book |
+| Books you can read on the site | One book |
 | --- | --- |
-| ![Map of Africa](docs/screenshots/countries.png) | ![Book reader](docs/screenshots/reader.png) |
+| ![The free books, each with a Read button](docs/screenshots/books.png) | ![A book page with the Read this book button](docs/screenshots/book-page.png) |
 
-![The book catalogue, with covers and filters](docs/screenshots/books.png)
-
-| Home on a phone | Contributing on a phone |
+| A country page | The countries map |
 | --- | --- |
-| ![Home on a phone](docs/screenshots/phone-home.png) | ![Form on a phone](docs/screenshots/phone-contribute.png) |
+| ![Mali](docs/screenshots/country.png) | ![Map of Africa](docs/screenshots/countries.png) |
+
+| The timeline | How long each kingdom lasted |
+| --- | --- |
+| ![Timeline](docs/screenshots/history.png) | ![Kingdoms as bars on a time line](docs/screenshots/kingdoms.png) |
+
+![Reading Native Life in South Africa on the site](docs/screenshots/reader.png)
+
+On a phone:
+
+| Home | Free books | One book | Contributing |
+| --- | --- | --- | --- |
+| ![Home on a phone](docs/screenshots/phone-home.png) | ![Free books on a phone](docs/screenshots/phone-books.png) | ![A book page on a phone](docs/screenshots/phone-book.png) | ![Form on a phone](docs/screenshots/phone-contribute.png) |
 
 ## How it works
 
