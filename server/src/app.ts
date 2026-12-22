@@ -15,7 +15,20 @@ import library from './routes/library.ts';
 export function createApp() {
   const app = express();
   app.set('trust proxy', 1);
-  app.use(helmet({ contentSecurityPolicy: { directives: { 'upgrade-insecure-requests': process.env.NODE_ENV === 'production' ? [] : null } } }));
+  // The Google button needs its script, its frame, a popup that can answer this page, and to see which site it is on.
+  const google = 'https://accounts.google.com/gsi/';
+  app.use(helmet({
+    contentSecurityPolicy: {
+      directives: {
+        'script-src': ["'self'", `${google}client`],
+        'frame-src': [google],
+        'connect-src': ["'self'", google],
+        'upgrade-insecure-requests': process.env.NODE_ENV === 'production' ? [] : null,
+      },
+    },
+    crossOriginOpenerPolicy: { policy: 'same-origin-allow-popups' },
+    referrerPolicy: { policy: 'strict-origin-when-cross-origin' },
+  }));
   app.use(compression());
 
   app.get('/api/health', async (_req, res) => {

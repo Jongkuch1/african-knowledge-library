@@ -2,10 +2,15 @@ CREATE TABLE IF NOT EXISTS users (
   id            bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
   name          text NOT NULL CHECK (length(name) BETWEEN 1 AND 80),
   email         text NOT NULL UNIQUE CHECK (email = lower(email)),
-  password_hash text NOT NULL,
+  password_hash text,
+  google_sub    text UNIQUE,
   role          text NOT NULL DEFAULT 'member' CHECK (role IN ('member', 'admin')),
   created_at    timestamptz NOT NULL DEFAULT now()
 );
+
+-- Accounts made with Google have no password. These two lines update databases made before Google sign-in.
+ALTER TABLE users ALTER COLUMN password_hash DROP NOT NULL;
+ALTER TABLE users ADD COLUMN IF NOT EXISTS google_sub text UNIQUE;
 
 -- Only a hash of each session token is stored, so a leaked table can't be used to log in.
 CREATE TABLE IF NOT EXISTS sessions (

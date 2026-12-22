@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router';
 import type { Contribution, Status, User } from '../../../shared/types.ts';
 import { api, useApi } from '../api.ts';
+import GoogleButton from '../components/GoogleButton.tsx';
 import { BookList, EntryList, Load, useSubmit } from '../components/common.tsx';
 import { formatDate } from '../format.ts';
 import { useUser, type SavedItems } from '../user.tsx';
@@ -11,12 +12,14 @@ function LogIn() {
   const navigate = useNavigate();
   const [params] = useSearchParams();
   const [creating, setCreating] = useState(false);
-  const { busy, onSubmit, message } = useSubmit(async (form) => {
-    const user = await api<User>(creating ? '/register' : '/login', { method: 'POST', body: Object.fromEntries(form) });
+  const finish = (user: User) => {
     setUser(user);
     const next = params.get('next');
     // Only follow paths on this site.
     if (next && /^\/[^/\\]/.test(next)) navigate(next);
+  };
+  const { busy, onSubmit, message } = useSubmit(async (form) => {
+    finish(await api<User>(creating ? '/register' : '/login', { method: 'POST', body: Object.fromEntries(form) }));
   });
   const title = creating ? 'Create an account' : 'Log in';
   return (
@@ -24,6 +27,7 @@ function LogIn() {
       <title>{`${title} | Maktaba`}</title>
       <h1>{title}</h1>
       <p>You only need an account to save pages and to add to the library. Reading is open to everyone.</p>
+      <GoogleButton onUser={finish} />
       <form onSubmit={onSubmit}>
         {creating && <label>Name shown on what you add<input name="name" autoComplete="name" required maxLength={80} /></label>}
         <label>Email<input name="email" type="email" autoComplete="email" required maxLength={200} /></label>
@@ -35,6 +39,7 @@ function LogIn() {
         <button type="submit" className="button" disabled={busy}>{creating ? 'Create account' : 'Log in'}</button>
       </form>
       <p>{creating ? 'Already have an account?' : 'New here?'} <button type="button" className="link" onClick={() => setCreating(!creating)}>{creating ? 'Log in' : 'Create an account'}</button></p>
+      <p className="small">See <Link to="/privacy">what we keep about you</Link>.</p>
     </div>
   );
 }
@@ -43,10 +48,27 @@ const STATUS_TEXT: Record<Status, string> = {
   pending: 'Waiting for an editor', published: 'Published', rejected: 'Not published', hidden: 'Hidden by an editor',
 };
 
-function DeleteAccount() {
+function ChangeName({ user }: { user: User }) {
   const { setUser } = useUser();
   const { busy, onSubmit, message } = useSubmit(async (form) => {
-    await api('/me', { method: 'DELETE', body: { password: form.get('password') } });
+    setUser(await api<User>('/me', { method: 'PATCH', body: { name: form.get('name') } }));
+  });
+  return (
+    <details className="report">
+      <summary>Change my name</summary>
+      <form onSubmit={onSubmit}>
+        <label>Name shown on what you add<input name="name" autoComplete="name" defaultValue={user.name} required maxLength={80} /></label>
+        {message}
+        <button type="submit" className="button" disabled={busy}>Save name</button>
+      </form>
+    </details>
+  );
+}
+
+function DeleteAccount({ user }: { user: User }) {
+  const { setUser } = useUser();
+  const { busy, onSubmit, message } = useSubmit(async (form) => {
+    await api('/me', { method: 'DELETE', body: { password: form.get('password') ?? undefined } });
     setUser(null);
   });
   return (
@@ -54,7 +76,9 @@ function DeleteAccount() {
       <summary>Delete my account</summary>
       <form onSubmit={onSubmit}>
         <p>Your saved pages and anything still waiting for an editor will be deleted. Published pages stay, without your name.</p>
-        <label>Your password<input name="password" type="password" autoComplete="current-password" required /></label>
+        {user.hasPassword
+          ? <label>Your password<input name="password" type="password" autoComplete="current-password" required /></label>
+          : <label className="check"><input name="sure" type="checkbox" required /> Yes, delete my account</label>}
         {message}
         <button type="submit" className="button danger" disabled={busy}>Delete my account</button>
       </form>
@@ -105,7 +129,8 @@ function MyLibrary({ user }: { user: User }) {
             )}
         </Load>
       </section>
-      {user.role !== 'admin' && <DeleteAccount />}
+      <ChangeName user={user} />
+      {user.role !== 'admin' && <DeleteAccount user={user} />}
     </>
   );
 }

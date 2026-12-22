@@ -50,7 +50,7 @@ export async function loadUser(req: Request, _res: Response, next: NextFunction)
   const token: unknown = req.cookies?.[COOKIE];
   if (typeof token === 'string') {
     const [user] = await query<User>(
-      `SELECT u.id, u.name, u.email, u.role FROM sessions s JOIN users u ON u.id = s.user_id WHERE s.token_hash = $1 AND s.expires_at > now()`,
+      `SELECT u.id, u.name, u.email, u.role, u.password_hash IS NOT NULL AS "hasPassword" FROM sessions s JOIN users u ON u.id = s.user_id WHERE s.token_hash = $1 AND s.expires_at > now()`,
       [hashToken(token)],
     );
     req.user = user;

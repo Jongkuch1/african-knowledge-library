@@ -22,7 +22,7 @@ export default function About() {
       <p>We list the 54 African countries that are members of the United Nations and group them the way the African Union does. The African Union also counts the Sahrawi Arab Democratic Republic as a member. Morocco controls most of that territory, Western Sahara, and the United Nations lists it as non-self-governing. We show it in grey on the map because the question isn't settled.</p>
 
       <h2 id="privacy">Your data</h2>
-      <p>We store your name, email and a scrambled password if you make an account, plus what you save and send. There are no ads and no trackers. You can delete the account yourself in <Link to="/account">My library</Link>.</p>
+      <p>There are no ads and no trackers, and you only need an account to save or add things. The <Link to="/privacy">privacy page</Link> says exactly what we store and how to delete it.</p>
     </article>
   );
 }

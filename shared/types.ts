@@ -34,7 +34,8 @@ export interface Country extends CountryCard {
 }
 export interface TimelineItem { year: number; endYear: number | null; title: string; text: string; href: string; place: string; region: Region | null }
 export interface SearchHit { type: 'country' | 'event' | 'book' | Kind; title: string; text: string; href: string }
-export interface User { id: number; name: string; email: string; role: 'member' | 'admin' }
+export interface User { id: number; name: string; email: string; role: 'member' | 'admin'; hasPassword: boolean }
+export interface Config { googleClientId: string | null }
 export type Status = 'pending' | 'published' | 'rejected' | 'hidden';
 export interface Contribution extends Entry { status: Status; reviewNote: string | null; createdAt: string; contributorEmail?: string }
 export interface Report { id: number; message: string; contact: string | null; createdAt: string; entry: { slug: string; title: string; status: Status } | null; entryId: number | null; page: string }

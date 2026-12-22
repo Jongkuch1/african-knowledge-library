@@ -1,10 +1,12 @@
 import assert from 'node:assert/strict';
 import { after, before, test } from 'node:test';
+import { createLocalJWKSet, exportJWK, generateKeyPair, SignJWT } from 'jose';
 import request from 'supertest';
 import type { Contribution, Country, EntryCard, Home, Report, SearchHit, TimelineItem } from '../shared/types.ts';
 import { createApp } from '../server/src/app.ts';
 import { ensureAdmin } from '../server/src/auth.ts';
 import { closePool, migrate, query } from '../server/src/db.ts';
+import { useKeys } from '../server/src/google.ts';
 import { seed } from '../server/src/seed.ts';
 
 process.env.DATABASE_URL = process.env.TEST_DATABASE_URL ?? 'postgres://postgres@localhost:5432/maktaba_test';
@@ -156,4 +158,50 @@ test('bad requests get a plain message', async () => {
   assert.ok((await visitor.post('/api/login').set('Content-Type', 'application/json').send('{').expect(400)).body.error);
   await visitor.post('/api/reports').send({ page: '//evil.example', message: 'long enough message' }).expect(400);
   await visitor.get('/api/nope').expect(404);
+});
+
+test('Google sign-in accepts only tokens Google signed for this site', async () => {
+  const { publicKey, privateKey } = await generateKeyPair('RS256');
+  const stranger = await generateKeyPair('RS256');
+  useKeys(createLocalJWKSet({ keys: [{ ...(await exportJWK(publicKey)), alg: 'RS256' }] }));
+  const token = (change: Record<string, unknown> = {}, { audience = 'client-1', issuer = 'https://accounts.google.com', expires = '1h', key = privateKey } = {}) =>
+    new SignJWT({ sub: '1001', email: 'Nyandeng@example.org', email_verified: true, name: 'Nyandeng', ...change })
+      .setProtectedHeader({ alg: 'RS256' }).setIssuer(issuer).setAudience(audience).setIssuedAt().setExpirationTime(expires).sign(key);
+  const send = async (credential: string, agent = request.agent(app)) => agent.post('/api/google').send({ credential });
+
+  delete process.env.GOOGLE_CLIENT_ID;
+  assert.equal((await send(await token())).status, 404);
+  process.env.GOOGLE_CLIENT_ID = 'client-1';
+  assert.equal((await visitor.get('/api/config')).body.googleClientId, 'client-1');
+
+  for (const bad of [
+    'not-a-token', await token({}, { audience: 'another-site' }), await token({}, { issuer: 'https://example.org' }),
+    await token({}, { expires: '-1h' }), await token({}, { key: stranger.privateKey }), await token({ email_verified: false }),
+  ]) assert.equal((await send(bad)).status, 401);
+
+  const agent = request.agent(app);
+  const first = await send(await token(), agent);
+  assert.equal(first.status, 200);
+  assert.deepEqual([first.body.name, first.body.email, first.body.hasPassword], ['Nyandeng', 'nyandeng@example.org', false]);
+  assert.equal((await send(await token({ email: 'new-address@example.org' }))).body.id, first.body.id);
+  await visitor.post('/api/login').send({ email: 'nyandeng@example.org', password: 'anything-at-all' }).expect(401);
+
+  assert.equal((await agent.patch('/api/me').send({ name: 'N. Deng' }).expect(200)).body.name, 'N. Deng');
+  await agent.delete('/api/me').send({}).expect(200);
+  assert.equal((await agent.get('/api/me')).body, null);
+
+  // Someone registered this address before its owner came. The owner's Google login locks them out.
+  const squatter = request.agent(app);
+  await squatter.post('/api/register').send({ name: 'Squatter', email: 'owner@example.org', password: 'a-long-password' }).expect(201);
+  assert.equal((await send(await token({ sub: '1002', email: 'owner@example.org' }))).status, 200);
+  assert.equal((await squatter.get('/api/me')).body, null);
+  await visitor.post('/api/login').send({ email: 'owner@example.org', password: 'a-long-password' }).expect(401);
+
+  // An editor account can't be taken over this way.
+  assert.equal((await send(await token({ sub: '1003', email: 'editor@example.org' }))).status, 409);
+});
+
+test('deleting an account with a password needs that password', async () => {
+  await other.delete('/api/me').send({}).expect(401);
+  await other.delete('/api/me').send({ password: 'a-long-password' }).expect(200);
 });

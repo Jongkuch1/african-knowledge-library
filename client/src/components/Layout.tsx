@@ -69,7 +69,7 @@ export default function Layout() {
       <footer className="site-footer">
         <div className="wrap">
           <p>Maktaba is Swahili for library. It's free to use and every page names its sources.</p>
-          <p><Link to="/about">About and sources</Link> <Link to="/contribute">Add to the library</Link></p>
+          <p><Link to="/about">About and sources</Link> <Link to="/contribute">Add to the library</Link> <Link to="/privacy">Privacy</Link></p>
         </div>
       </footer>
       <ScrollRestoration />

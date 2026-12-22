@@ -227,3 +227,6 @@ legend { font-weight: 700; padding: 0; }
 @media (prefers-reduced-motion: reduce) {
   .shelf a { transition: none; }
 }
+
+.google { margin: 1.5rem 0; max-width: 320px; }
+.google-button { min-height: 44px; }
