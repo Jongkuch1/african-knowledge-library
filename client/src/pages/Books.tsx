@@ -4,12 +4,8 @@ import type { CatalogueNews, CataloguePage, CountryCard } from '../../../shared/
 import { useApi } from '../api.ts';
 import CatalogueGrid from '../components/CatalogueGrid.tsx';
 import { Load } from '../components/common.tsx';
+import { LANGUAGES } from '../format.ts';
 
-const LANGUAGES = {
-  eng: 'English', fre: 'French', ara: 'Arabic', por: 'Portuguese', swa: 'Swahili', afr: 'Afrikaans', amh: 'Amharic', hau: 'Hausa', ibo: 'Igbo',
-  kin: 'Kinyarwanda', mlg: 'Malagasy', sna: 'Shona', som: 'Somali', sot: 'Sotho', tir: 'Tigrinya', tsn: 'Tswana', wol: 'Wolof', xho: 'Xhosa', yor: 'Yoruba', zul: 'Zulu',
-  ger: 'German', ita: 'Italian', spa: 'Spanish',
-};
 const FILTERS = ['q', 'country', 'access', 'language', 'writer', 'added', 'page'] as const;
 
 export default function Books() {
@@ -43,7 +39,7 @@ export default function Books() {
     <>
       <title>{`${country ? `Books about ${country.name}` : 'Books'} | Maktaba`}</title>
       <h1>{country ? `Books about ${country.name}` : 'Books'}</h1>
-      <p className="lead">Published books about Africa and its 54 countries. Each one opens on Open Library, where you can read it, borrow it with a free account or see which libraries have it.</p>
+      <p className="lead">Published books about Africa and its 54 countries. Every book has its own page here, and the free ones open right on it.</p>
       <p className="jump">
         <Link to="/books/picks?read=here">Read a full book on this site</Link>
         <Link to="/books/picks">Not sure where to start?</Link>
@@ -62,7 +58,7 @@ export default function Books() {
         </label>
         <label>How to read it
           <select value={get('access')} onChange={(e) => set('access', e.target.value)}>
-            <option value="">Every book</option><option value="read">Free to read online</option><option value="borrow">Free to borrow online</option>
+            <option value="">Every book</option><option value="read">Read it here, free</option><option value="borrow">On loan online</option>
           </select>
         </label>
         <label>Writers
@@ -84,14 +80,13 @@ export default function Books() {
               {total.toLocaleString('en')} {total === 1 ? 'book' : 'books'}{pages > 1 && `, page ${page.toLocaleString('en')} of ${pages.toLocaleString('en')}`}
               {asked.size > (get('page') ? 1 : 0) && <> <button type="button" className="link" onClick={() => setParams({}, { preventScrollReset: true })}>Clear the search</button></>}
             </p>
-            {books.length > 0 ? <CatalogueGrid books={books} /> : <p>No book fits all of that. Try fewer words or another country.</p>}
+            {books.length > 0 ? <CatalogueGrid books={books} /> : <p>No book fits all of that. Try fewer words, only the writer's last name, or another country.</p>}
             {pages > 1 && (
               <nav className="pager" aria-label="Pages of books">
                 {page > 1 ? <Link className="button quiet" to={pageLink(page - 1)}>Previous page</Link> : <span />}
                 {page < pages && <Link className="button" to={pageLink(page + 1)}>Next page</Link>}
               </nav>
             )}
-            {get('q') && <p className="notice">Not the book you wanted? <a href={`https://openlibrary.org/search?q=${encodeURIComponent(get('q'))}`} rel="noopener">Search all of Open Library for “{get('q')}”</a></p>}
           </>
         )}
       </Load>

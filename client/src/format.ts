@@ -31,3 +31,10 @@ export const formatDate = (iso: string): string =>
 /** Names too long for a spine or a filter. */
 export const shortName = (name: string): string =>
   ({ 'Democratic Republic of the Congo': 'DR Congo', 'Republic of the Congo': 'Congo', 'Central African Republic': 'Central African Rep.', 'São Tomé and Príncipe': 'São Tomé' })[name] ?? name;
+
+/** Languages by their three-letter library code. */
+export const LANGUAGES: Record<string, string> = {
+  eng: 'English', fre: 'French', ara: 'Arabic', por: 'Portuguese', swa: 'Swahili', afr: 'Afrikaans', amh: 'Amharic', hau: 'Hausa', ibo: 'Igbo',
+  kin: 'Kinyarwanda', mlg: 'Malagasy', sna: 'Shona', som: 'Somali', sot: 'Sotho', tir: 'Tigrinya', tsn: 'Tswana', wol: 'Wolof', xho: 'Xhosa', yor: 'Yoruba', zul: 'Zulu',
+  ger: 'German', ita: 'Italian', spa: 'Spanish',
+};

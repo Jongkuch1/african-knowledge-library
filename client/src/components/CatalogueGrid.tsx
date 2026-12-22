@@ -1,11 +1,12 @@
 import { useState } from 'react';
+import { Link } from 'react-router';
 import type { CatalogueAccess, CatalogueBook } from '../../../shared/types.ts';
 
-const HOW: Record<CatalogueAccess, string> = { read: 'Read free online', borrow: 'Borrow free online', find: 'Find it in a library' };
+const HOW: Record<CatalogueAccess, string> = { read: 'Read it here', borrow: 'In copyright, on loan online', find: 'In libraries' };
 const SPINES = ['north', 'west', 'central', 'east', 'south'];
 
 /** Books without a picture get a plain cloth cover with their title, in one of the shelf colours. */
-function Cover({ book }: { book: CatalogueBook }) {
+export function Cover({ book }: { book: CatalogueBook }) {
   const [failed, setFailed] = useState(false);
   if (book.cover !== null && !failed) {
     return <img className="cover" src={`https://covers.openlibrary.org/b/id/${book.cover}-M.jpg?default=false`} alt="" loading="lazy" onError={() => setFailed(true)} />;
@@ -19,10 +20,10 @@ export default function CatalogueGrid({ books, heading: Heading = 'h2' }: { book
     <ul className="book-grid">
       {books.map((b) => (
         <li key={b.key}>
-          <a href={`https://openlibrary.org/works/${b.key}`} rel="noopener">
+          <Link to={`/books/catalogue/${b.key}`}>
             <Cover book={b} />
             <Heading>{b.title}</Heading>
-          </a>
+          </Link>
           <p>{b.author}</p>
           <p className="small">{b.year !== null && `${b.year}. `}{HOW[b.access]}</p>
         </li>

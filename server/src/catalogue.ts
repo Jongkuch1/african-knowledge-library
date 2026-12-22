@@ -1,9 +1,9 @@
 import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import { gunzipSync } from 'node:zlib';
-import type { CatalogueAccess, CatalogueBook, CatalogueNews, CataloguePage } from '../../shared/types.ts';
+import type { CatalogueAccess, CatalogueBook, CatalogueBookPage, CatalogueNews, CataloguePage } from '../../shared/types.ts';
 import { query, transaction, type Db, getPool } from './db.ts';
-import { ask, countryQueries, GENERAL_QUERY, PAGE, SUBJECTS, toRow, writerQuery, WRITERS } from './open-library.ts';
+import { ask, countryQueries, findScan, GENERAL_QUERY, PAGE, SUBJECTS, toRow, writerQuery, WRITERS } from './open-library.ts';
 import { fold, searchSql } from './text.ts';
 
 /** One line of content/catalogue.ndjson.gz, made by scripts/build-catalogue.ts. */
@@ -119,13 +119,42 @@ export async function listCatalogue(f: CatalogueFilter): Promise<CataloguePage> 
   const [[count], books] = await Promise.all([
     query<{ total: number }>(`SELECT count(*) AS total FROM catalogue ${where}`, values),
     query<CatalogueBook>(
-      `SELECT key, title, author, year, cover, access, languages FROM catalogue ${where}
+      `SELECT ${COLUMNS} FROM catalogue ${where}
        ORDER BY ${f.added ? 'added_at DESC, ' : ''}african DESC, about DESC, ${rank} (cover IS NULL), editions DESC, id LIMIT $7 OFFSET $8`,
       [...values, size, (page - 1) * size],
     ),
   ]);
   const total = count!.total;
   return { total, page, pages: Math.ceil(total / size), books };
+}
+
+const COLUMNS = 'key, title, author, year, cover, access, languages';
+
+export async function catalogueBook(key: string): Promise<CatalogueBookPage | null> {
+  const [found] = await query<CatalogueBook & { isos: string[] }>(`SELECT ${COLUMNS}, countries AS isos FROM catalogue WHERE key = $1`, [key]);
+  if (!found) return null;
+  const { isos, ...book } = found;
+  const [countries, byWriter, similar] = await Promise.all([
+    query<CatalogueBookPage['countries'][number]>(
+      'SELECT iso, slug, name, (SELECT count(*) FROM catalogue WHERE countries @> ARRAY[c.iso::text]) AS total FROM countries c WHERE iso = ANY($1) ORDER BY name', [isos],
+    ),
+    query<CatalogueBook>(`SELECT ${COLUMNS} FROM catalogue WHERE author = $1 AND key <> $2 ORDER BY (cover IS NULL), editions DESC, id LIMIT 6`, [book.author, key]),
+    isos.length === 0 ? [] : query<CatalogueBook>(
+      `SELECT ${COLUMNS} FROM catalogue WHERE countries @> ARRAY[$1] AND author <> $2 AND about ORDER BY abs(coalesce(year, 0) - $3), (cover IS NULL), editions DESC, id LIMIT 6`,
+      [isos[0], book.author, book.year ?? 0],
+    ),
+  ]);
+  return { ...book, countries, byWriter, similar };
+}
+
+/** Where the pages of a free book are. Asked once, then remembered. */
+export async function catalogueScan(key: string, look: typeof findScan = findScan): Promise<string | null> {
+  const [book] = await query<{ title: string; access: CatalogueAccess; scan: string | null }>('SELECT title, access, scan FROM catalogue WHERE key = $1', [key]);
+  if (book?.access !== 'read') return null;
+  if (book.scan !== null) return book.scan || null;
+  const scan = await look(key, book.title);
+  await query('UPDATE catalogue SET scan = $2 WHERE key = $1', [key, scan ?? '']);
+  return scan;
 }
 
 export async function catalogueNews(): Promise<CatalogueNews> {

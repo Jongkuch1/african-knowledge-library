@@ -17,6 +17,7 @@ import Book from './pages/Book.tsx';
 import Books from './pages/Books.tsx';
 import Picks from './pages/Picks.tsx';
 import Entries from './pages/Entries.tsx';
+import CataloguePage from './pages/CatalogueBook.tsx';
 import Entry from './pages/Entry.tsx';
 import History from './pages/History.tsx';
 import Home from './pages/Home.tsx';
@@ -48,6 +49,7 @@ const router = createBrowserRouter([
           { path: 'entries/:slug', element: <Entry /> },
           { path: 'books', element: <Books /> },
           { path: 'books/picks', element: <Picks /> },
+          { path: 'books/catalogue/:key', element: <CataloguePage /> },
           { path: 'books/:slug', element: <Book /> },
           { path: 'books/:slug/read/:position', element: <Reader /> },
           { path: 'search', element: <Search /> },

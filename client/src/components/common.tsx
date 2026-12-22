@@ -69,6 +69,11 @@ export function BookList({ books, heading: Heading = 'h2' }: { books: BookCard[]
   );
 }
 
+/** A scanned book in the Internet Archive's reader, inside our own page. */
+export function ScanReader({ scan, title }: { scan: string; title: string }) {
+  return <iframe className="scan" src={`https://archive.org/embed/${scan}`} title={`Pages of ${title}`} allowFullScreen />;
+}
+
 export function Sources({ sources }: { sources: Source[] }) {
   return (
     <section className="sources" id="sources">

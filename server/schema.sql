@@ -180,6 +180,9 @@ CREATE TABLE IF NOT EXISTS catalogue (
 );
 -- Set on books the server fetched by itself. The others come from content/catalogue.ndjson.gz.
 ALTER TABLE catalogue ADD COLUMN IF NOT EXISTS added_at timestamptz;
+-- The Internet Archive scan of a free book, looked up the first time someone opens it. Empty when there is none.
+ALTER TABLE catalogue ADD COLUMN IF NOT EXISTS scan text;
+CREATE INDEX IF NOT EXISTS catalogue_author ON catalogue (author);
 CREATE INDEX IF NOT EXISTS catalogue_added ON catalogue (added_at DESC) WHERE added_at IS NOT NULL;
 CREATE INDEX IF NOT EXISTS catalogue_title ON catalogue (lower(title));
 CREATE INDEX IF NOT EXISTS catalogue_countries ON catalogue USING gin (countries);

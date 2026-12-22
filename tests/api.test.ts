@@ -2,10 +2,10 @@ import assert from 'node:assert/strict';
 import { after, before, test } from 'node:test';
 import { createLocalJWKSet, exportJWK, generateKeyPair, SignJWT } from 'jose';
 import request from 'supertest';
-import type { CatalogueNews, CataloguePage, Contribution, Country, EntryCard, Home, Report, SearchHit, TimelineItem } from '../shared/types.ts';
+import type { CatalogueBookPage, CatalogueNews, CataloguePage, Contribution, Country, EntryCard, Home, Report, SearchHit, TimelineItem } from '../shared/types.ts';
 import { createApp } from '../server/src/app.ts';
 import { ensureAdmin } from '../server/src/auth.ts';
-import { fetchBooks, seedCatalogue } from '../server/src/catalogue.ts';
+import { catalogueScan, fetchBooks, seedCatalogue } from '../server/src/catalogue.ts';
 import { closePool, migrate, query } from '../server/src/db.ts';
 import { useKeys } from '../server/src/google.ts';
 import { seed } from '../server/src/seed.ts';
@@ -104,6 +104,24 @@ test('the server adds new books from Open Library by itself, once each', async (
   await query('UPDATE seed_state SET catalogue_hash = NULL');
   assert.equal(await seedCatalogue(), true);
   assert.equal(((await visitor.get('/api/catalogue/news').expect(200)).body as CatalogueNews).added, 1);
+});
+
+test('every catalogue book has a page, and a free one can be opened on it', async () => {
+  const [free] = ((await visitor.get('/api/catalogue?country=KE&access=read').expect(200)).body as CataloguePage).books;
+  const page = (await visitor.get(`/api/catalogue/${free!.key}`).expect(200)).body as CatalogueBookPage;
+  assert.equal(page.title, free!.title);
+  assert.ok(page.countries.some((c) => c.slug === 'kenya' && c.total > 100));
+  assert.ok(page.similar.length > 0 && page.similar.every((b) => b.key !== page.key));
+  let looked = 0;
+  const look = async () => { looked++; return 'kenya00leys'; };
+  assert.equal(await catalogueScan(free!.key, look), 'kenya00leys');
+  assert.equal(await catalogueScan(free!.key, look), 'kenya00leys');
+  assert.equal(looked, 1, 'the answer is remembered');
+  assert.equal(((await visitor.get(`/api/catalogue/${free!.key}/scan`).expect(200)).body as { scan: string }).scan, 'kenya00leys');
+  const [lent] = ((await visitor.get('/api/catalogue?country=KE&access=borrow').expect(200)).body as CataloguePage).books;
+  await visitor.get(`/api/catalogue/${lent!.key}/scan`).expect(404);
+  await visitor.get('/api/catalogue/OL0W').expect(404);
+  await visitor.get('/api/catalogue/nonsense').expect(400);
 });
 
 test('lists filter by kind, region and country', async () => {

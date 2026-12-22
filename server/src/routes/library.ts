@@ -1,7 +1,7 @@
 import { Router } from 'express';
 import { z } from 'zod';
 import { ACCESS, CATALOGUE_ACCESS, KINDS, REGIONS, type Book, type Chapter, type Country, type Entry, type Home, type SearchHit, type TimelineItem } from '../../../shared/types.ts';
-import { catalogueNews, listCatalogue } from '../catalogue.ts';
+import { catalogueBook, catalogueNews, catalogueScan, listCatalogue } from '../catalogue.ts';
 import { query } from '../db.ts';
 import { HttpError, notFound, param, parse } from '../http.ts';
 import { BOOK_COLUMNS, ENTRY_COLUMNS, listBooks, listCountries, listEntries } from '../queries.ts';
@@ -100,6 +100,20 @@ router.get('/catalogue', async (req, res) => {
 
 router.get('/catalogue/news', async (_req, res) => {
   res.json(await catalogueNews());
+});
+
+const catalogueKey = z.string().regex(/^OL\d+[WM]$/, 'Unknown book.');
+
+router.get('/catalogue/:key', async (req, res) => {
+  const book = await catalogueBook(parse(catalogueKey, req.params.key));
+  if (!book) throw new HttpError(404, 'This book is not in the library.');
+  res.json(book);
+});
+
+router.get('/catalogue/:key/scan', async (req, res) => {
+  const scan = await catalogueScan(parse(catalogueKey, req.params.key));
+  if (!scan) throw new HttpError(404, "We looked, but there's no free copy of this book that we can open here.");
+  res.json({ scan });
 });
 
 router.get('/books/:slug', async (req, res) => {

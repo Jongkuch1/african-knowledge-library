@@ -2,6 +2,7 @@
 import { readFile } from 'node:fs/promises';
 import { setTimeout as wait } from 'node:timers/promises';
 import type { CatalogueRow } from './catalogue.ts';
+import { HttpError } from './http.ts';
 import { fold } from './text.ts';
 
 export const PAGE = 200;
@@ -64,6 +65,43 @@ export async function ask(q: string, page: number, options: { sort?: string; att
 }
 
 const field = (name: 'subject' | 'place', words: string[]) => `(${words.map((w) => `${name}:"${w}"`).join(' OR ')})`;
+/** Ask a server that drops connections at times, and try again before giving up. */
+async function getJson<T>(url: string): Promise<T> {
+  for (let attempt = 1; attempt <= 4; attempt++) {
+    try {
+      const res = await fetch(url, { headers: { 'User-Agent': 'african-library-catalogue/1.0' }, signal: AbortSignal.timeout(10_000) });
+      if (res.ok) return (await res.json()) as T;
+    } catch { /* the connection dropped; try again */ }
+    await wait(400 * attempt);
+  }
+  throw new HttpError(502, "The book didn't open this time. Try again in a moment.");
+}
+
+const longWords = (text: string): string[] => fold(text).toLowerCase().match(/\p{L}{4,}/gu) ?? [];
+
+/** Open Library sometimes points at the wrong scan, or at one that is only lent out. Ask the Internet Archive what it really is. */
+async function isFreeCopy(scan: string, title: string): Promise<boolean> {
+  const { result } = await getJson<{ result?: Record<string, string | string[]> }>(`https://archive.org/metadata/${scan}/metadata`);
+  if (!result || result['access-restricted-item'] === 'true' || result.mediatype !== 'texts') return false;
+  const words = longWords(title);
+  const scanTitle = longWords([result.title ?? ''].flat().join(' '));
+  return words.length === 0 || words.some((w) => scanTitle.includes(w));
+}
+
+/** The free scan of a book on the Internet Archive, or null when it has none. */
+export async function findScan(key: string, title: string): Promise<string | null> {
+  const params = new URLSearchParams({
+    q: `key:/works/${key} AND ebook_access:public`, limit: '1', fields: 'key,ia,editions,editions.ebook_access,editions.ia',
+  });
+  const { docs } = await getJson<{ docs: { ia?: string[]; editions?: { docs: { ebook_access?: string; ia?: string[] }[] } }[] }>(`https://openlibrary.org/search.json?${params}`);
+  const editions = docs[0]?.editions?.docs.filter((e) => e.ebook_access === 'public').flatMap((e) => e.ia ?? []) ?? [];
+  // Newer names with four zeros, "bwb_" or "isbn_" are mostly books on loan, so they come last.
+  const rest = (docs[0]?.ia ?? []).toSorted((a, b) => Number(/0000|^bwb_|^isbn_/.test(a)) - Number(/0000|^bwb_|^isbn_/.test(b)));
+  const candidates = [...new Set([...editions, ...rest])].filter((id) => /^[\w.-]+$/.test(id)).slice(0, 8);
+  const free = await Promise.all(candidates.map((id) => isFreeCopy(id, title)));
+  return candidates.find((_, at) => free[at]) ?? null;
+}
+
 const quote = (words: string) => `"${words.replaceAll('"', '')}"`;
 
 export function countryQueries(iso: string): { about: string; setting: string } {

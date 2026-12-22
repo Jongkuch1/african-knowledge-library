@@ -38,7 +38,7 @@ It runs on Render's free plan, so the first visit after a quiet spell can take a
 
 ## Features
 
-- **A catalogue of 176,701 published books** about Africa and its 54 countries, with covers. Search it by title, writer or subject, or filter by country, language and whether you can read the book free online. Each one opens on Open Library.
+- **A catalogue of 176,701 published books** about Africa and its 54 countries, with covers. Search it by title, writer or subject, or filter by country, language and whether you can read the book free online. Every book has its own page on the site, and the free ones open right there in the Internet Archive's reader.
 - **It fetches books by itself.** While the server is awake it asks Open Library one small question every 30 seconds, going through the 54 countries, Africa as a whole and a list of African writers. New books go into the catalogue and show under "Just added".
 - **A shelf of countries.** The home page shows one spine per country. The thicker the spine, the more the library holds on that country, so you can see right away which ones need more work.
 - **One timeline** from the first modern humans to this decade, with a filter for each region.
@@ -147,6 +147,7 @@ Everything is JSON under `/api`.
 | `GET /timeline?from=&to=&region=` | All dates in order |
 | `GET /books?topic=&access=&country=&origin=`, `GET /books/:slug`, `GET /books/:slug/chapters/:n` | Books and full texts |
 | `GET /catalogue?q=&country=&access=&language=&writer=&page=` | The book catalogue, 24 books a page |
+| `GET /catalogue/:key`, `GET /catalogue/:key/scan` | One book of the catalogue, and where the pages of a free one are |
 | `GET /catalogue/news` | How many books the server added by itself, and when it last looked |
 | `GET /search?q=` | Search |
 | `POST /register`, `POST /login`, `POST /logout`, `GET /me`, `DELETE /me` | Accounts |

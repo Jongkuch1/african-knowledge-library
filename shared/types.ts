@@ -35,6 +35,7 @@ export interface Book extends BookCard { id: number; url: string; context: strin
 export const CATALOGUE_ACCESS = ['read', 'borrow', 'find'] as const;
 export type CatalogueAccess = (typeof CATALOGUE_ACCESS)[number];
 export interface CatalogueBook { key: string; title: string; author: string; year: number | null; cover: number | null; access: CatalogueAccess; languages: string[] }
+export interface CatalogueBookPage extends CatalogueBook { countries: (CountryRef & { total: number })[]; byWriter: CatalogueBook[]; similar: CatalogueBook[] }
 /** What the server found on Open Library by itself. */
 export interface CatalogueNews { added: number; checkedAt: string | null }
 export interface CataloguePage { total: number; page: number; pages: number; books: CatalogueBook[] }
