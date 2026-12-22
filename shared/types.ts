@@ -31,13 +31,19 @@ export interface BookCard {
   topics: string[]; description: string; authorOrigin: string | null; chapters: number; countries: CountryRef[];
 }
 export interface Book extends BookCard { id: number; url: string; context: string | null; contents: { position: number; title: string }[] }
+/** How a book in the big catalogue can be read: free online, on loan with a free account, or in a library or shop. */
+export const CATALOGUE_ACCESS = ['read', 'borrow', 'find'] as const;
+export type CatalogueAccess = (typeof CATALOGUE_ACCESS)[number];
+export interface CatalogueBook { key: string; title: string; author: string; year: number | null; cover: number | null; access: CatalogueAccess; languages: string[] }
+export interface CataloguePage { total: number; page: number; pages: number; books: CatalogueBook[] }
+
 export interface Chapter { position: number; title: string; body: string; total: number; book: { slug: string; title: string; author: string } }
 
 export interface Country extends CountryCard {
   officialName: string; areaKm2: number; population: number | null; populationNote: string; languages: string;
   currency: string; independenceDate: string | null; independenceFrom: string; summary: string;
   sections: CountrySection[]; facts: FactGroup[]; heritage: Heritage;
-  events: CountryEvent[]; entries: EntryCard[]; books: BookCard[]; sources: Source[];
+  events: CountryEvent[]; entries: EntryCard[]; books: BookCard[]; sources: Source[]; catalogue: CataloguePage;
 }
 export interface TimelineItem { year: number; endYear: number | null; title: string; text: string; href: string; place: string; region: Region | null }
 export interface SearchHit { type: 'country' | 'event' | 'book' | Kind; title: string; text: string; href: string }
@@ -46,4 +52,4 @@ export interface Config { googleClientId: string | null }
 export type Status = 'pending' | 'published' | 'rejected' | 'hidden';
 export interface Contribution extends Entry { status: Status; reviewNote: string | null; createdAt: string; contributorEmail?: string }
 export interface Report { id: number; message: string; contact: string | null; createdAt: string; entry: { slug: string; title: string; status: Status } | null; entryId: number | null; page: string }
-export interface Home { countries: CountryCard[]; counts: { countries: number; entries: number; books: number; events: number } }
+export interface Home { countries: CountryCard[]; counts: { countries: number; entries: number; books: number; events: number; readable: number } }

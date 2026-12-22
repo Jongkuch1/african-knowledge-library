@@ -198,6 +198,33 @@ legend { font-weight: 700; padding: 0; }
 .country-top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 21rem); gap: 3rem; align-items: start; }
 .spine-title { border-left: 0.6rem solid var(--spine); padding-left: 1rem; margin-top: 0.5rem; }
 
+/* Finding your way */
+.doors { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem; }
+.doors a { padding: 0.6rem 1.1rem; border-radius: 4px; background: #e8ebf7; font-weight: 700; text-decoration: none; }
+.doors a:hover { background: var(--indigo); color: #fff; }
+.contents-row { margin-top: 2.5rem; padding: 1rem 1.25rem; background: var(--wash); border-radius: 4px; }
+.contents-row h2 { font-size: 1.2rem; }
+.contents-row ul { display: flex; flex-wrap: wrap; gap: 0 1.5rem; list-style: none; padding: 0; margin-top: 0.3rem; }
+.contents-row a { display: inline-block; padding-block: 0.35rem; }
+section[id] { scroll-margin-top: 1rem; }
+
+/* The book catalogue */
+.book-search { margin-top: 2rem; max-width: 46rem; gap: 0.3rem; justify-items: stretch; }
+.book-search > div { display: flex; gap: 0.5rem; }
+.book-search input { flex: 1; min-width: 0; }
+.book-search .button { flex: none; }
+.book-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(9.5rem, 44%), 1fr)); gap: 2rem 1.5rem; list-style: none; padding: 0; margin-top: 1.5rem; }
+.book-grid li { min-width: 0; overflow-wrap: anywhere; }
+.book-grid a { display: block; color: var(--ink); text-decoration: none; }
+.book-grid a:hover :is(h2, h3) { text-decoration: underline; }
+.book-grid :is(h2, h3) { font-size: 1.08rem; margin-top: 0.7rem; text-wrap: wrap; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+.cover { display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: contain; object-position: left bottom; }
+.cloth { display: flex; background: var(--spine); color: #fff; padding: 1rem 0.8rem 1rem 1.2rem; border-left: 0.4rem solid rgb(0 0 0 / 0.25); border-radius: 2px; overflow: hidden; }
+.cloth.east { color: var(--ink); }
+.cloth span { font: 700 1.05rem/1.3 var(--serif); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 7; overflow: hidden; align-self: start; }
+.gap-top { margin-top: 2.5rem; }
+#books .rows + .book-grid { margin-top: 2rem; }
+
 /* Contribute */
 .long-form { gap: 1.4rem; }
 .years { display: flex; flex-wrap: wrap; gap: 1rem 2rem; }
@@ -228,6 +255,10 @@ legend { font-weight: 700; padding: 0; }
   .countries, .country-top { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; }
   .map-box { position: static; }
   .country-top .map { max-width: 16rem; }
+  .filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
+  .filters label { min-width: 0; }
+  .doors { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; }
+  .doors a { padding-inline: 0.8rem; }
   .facts, .fact-group .facts { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .facts dd { margin-bottom: 0.6rem; }
 }

@@ -13,6 +13,13 @@ export default function Home() {
         <h1>Take a country off the shelf</h1>
         <p>History, books and community knowledge from all 54 countries of Africa. Free to read, with sources on every page.</p>
       </div>
+      <nav aria-label="Start here" className="doors">
+        <Link to="/countries">Pick a country</Link>
+        <Link to="/books">Find a book</Link>
+        <Link to="/people">Meet the people</Link>
+        <Link to="/kingdoms">See the kingdoms</Link>
+        <Link to="/history">Follow the history</Link>
+      </nav>
       <Load from={home}>
         {({ countries, counts }) => (
           <>
@@ -24,7 +31,7 @@ export default function Home() {
               </div>
               <div>
                 <h2><Link to="/books">Find a book</Link></h2>
-                <p>{counts.books} books, with African and diaspora writers first. We tell you which ones are free and where to read them.</p>
+                <p>{counts.books.toLocaleString('en')} published books, each with a link to read, borrow or find it. You can read {counts.readable} of them in full on this site.</p>
               </div>
               <div>
                 <h2><Link to="/community-knowledge">Learn from communities</Link></h2>

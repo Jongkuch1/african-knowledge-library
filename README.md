@@ -28,15 +28,17 @@ It runs on Render's free plan, so the first visit after a quiet spell can take a
 
 | Content | Amount |
 | --- | --- |
-| Countries, with facts and key dates | 54 countries, 204 dates |
+| Countries, with facts and key dates | 54 countries, 614 dates |
 | Kingdoms and empires | 14 |
-| People | 16 |
+| People | 66 |
 | Community knowledge | 18 |
 | Events that touched many countries | 10 |
-| Books | 37, of which 20 can be read in full on the site |
+| Books chosen and described by us | 37, of which 20 can be read in full on the site |
+| Book catalogue | 176,703 published books from Open Library |
 
 ## Features
 
+- **A catalogue of 176,703 published books** about Africa and its 54 countries, with covers. Search it by title, writer or subject, or filter by country, language and whether you can read the book free online. Each one opens on Open Library.
 - **A shelf of countries.** The home page shows one spine per country. The thicker the spine, the more the library holds on that country, so you can see right away which ones need more work.
 - **One timeline** from the first modern humans to this decade, with a filter for each region.
 - **A book reader** for 20 books that are out of copyright, by writers such as Olaudah Equiano, Sol Plaatje and W. E. B. Du Bois. Other books link to a legal copy or to a page about them.
@@ -67,6 +69,8 @@ It runs on Render's free plan, so the first visit after a quiet spell can take a
 | --- | --- |
 | ![Map of Africa](docs/screenshots/countries.png) | ![Book reader](docs/screenshots/reader.png) |
 
+![The book catalogue, with covers and filters](docs/screenshots/books.png)
+
 | Home on a phone | Contributing on a phone |
 | --- | --- |
 | ![Home on a phone](docs/screenshots/phone-home.png) | ![Form on a phone](docs/screenshots/phone-contribute.png) |
@@ -76,11 +80,11 @@ It runs on Render's free plan, so the first visit after a quiet spell can take a
 The content that comes with the library lives in JSON files under `content/`. When the server starts, it checks those files and copies them into PostgreSQL if they changed. What readers add goes straight to the database, and loading the files again never touches it.
 
 ```
-content/     countries, entries, books and full book texts
+content/     countries, entries, books, full book texts and the book catalogue
 shared/      types used by both the server and the website
 server/      Express API, SQL schema, login, content loading
 client/      React website
-scripts/     content checks, book import, map drawing
+scripts/     content checks, book import, catalogue, map drawing
 tests/       API tests
 ```
 
@@ -128,6 +132,8 @@ To fix a country, edit its file in `content/countries/`. People, kingdoms, commu
 
 To host the full text of a book from Project Gutenberg, set its `gutenbergId`, make sure its access is `public-domain` and run `npm run import:books`. A book that's still in copyright is refused.
 
+`npm run build:catalogue` collects the book catalogue again from Open Library and writes `content/catalogue.ndjson.gz`. It takes about half an hour because it asks slowly, and a stopped run carries on where it was. The server loads the file into PostgreSQL once, after it has started. `content/african-writers.txt` lists the writers whose books come first.
+
 ## API
 
 Everything is JSON under `/api`.
@@ -138,6 +144,7 @@ Everything is JSON under `/api`.
 | `GET /entries?kind=&country=&region=`, `GET /entries/:slug` | People, kingdoms, community knowledge, events |
 | `GET /timeline?from=&to=&region=` | All dates in order |
 | `GET /books?topic=&access=&country=&origin=`, `GET /books/:slug`, `GET /books/:slug/chapters/:n` | Books and full texts |
+| `GET /catalogue?q=&country=&access=&language=&writer=&page=` | The book catalogue, 24 books a page |
 | `GET /search?q=` | Search |
 | `POST /register`, `POST /login`, `POST /logout`, `GET /me`, `DELETE /me` | Accounts |
 | `GET /saved`, `PUT` and `DELETE /saved/:type/:slug` | Saved pages |
@@ -158,12 +165,13 @@ Everything is JSON under `/api`.
 
 ## Where the facts come from
 
-Country pages cite the CIA World Factbook, BBC country profiles, Countries and Their Cultures, and news reports for recent years. Biographies, kingdoms and history cite Britannica, South African History Online, BlackPast, World History Encyclopedia, museums, universities and the Nobel Prize. Community knowledge cites UNESCO and FAO. Open wikis are not accepted as sources, and `npm run check:content` refuses them. Full book texts come from the public domain books on Project Gutenberg, with its name and licence text taken out as its terms ask. Map outlines are from Natural Earth.
+Country pages cite the CIA World Factbook, BBC country profiles, Countries and Their Cultures, and news reports for recent years. Biographies, kingdoms and history cite Britannica, South African History Online, BlackPast, World History Encyclopedia, museums, universities and the Nobel Prize. Community knowledge cites UNESCO and FAO. Open wikis are not accepted as sources, and `npm run check:content` refuses them. Full book texts come from the public domain books on Project Gutenberg, with its name and licence text taken out as its terms ask. The book catalogue and the covers come from [Open Library](https://openlibrary.org), a project of the Internet Archive. Map outlines are from Natural Earth.
 
 `npm run check:sources` looks for each year in the pages it cites. That catches a wrong date. It can't tell if the sentence around the date is right, so mistakes are still possible, and each page has a form to report them.
 
 ## Known limits
 
+- The catalogue repeats what library records say, so a few books sit under the wrong country and some have no cover.
 - Every country has a page with its history, people, economy and dates. It's still an introduction and not a full history.
 - The site is in English only for now.
 - Editors have to look at the Review page. The app doesn't send email, so a reader who forgets their password can't reset it yet.

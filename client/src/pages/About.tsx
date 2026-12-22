@@ -12,6 +12,7 @@ export default function About() {
       <p>Found a mistake? Every page has a report form at the bottom, and you don't need an account to use it.</p>
 
       <h2 id="books">Books and copyright</h2>
+      <p>The <Link to="/books">book catalogue</Link> comes from <a href="https://openlibrary.org">Open Library</a>, a free project of the Internet Archive that lists books from libraries around the world. We took every record it files under Africa or one of the 54 countries. Library records have mistakes now and then, so a title can carry the wrong year or turn up under the wrong country. If a book isn't in our catalogue, the search page sends you to the whole of Open Library.</p>
       <p>We only put a full book on this site when it's out of copyright or its licence allows it. For the rest we link to a legal copy, or tell you to ask a library or bookshop. Some old books about Africa were written by colonial officers and missionaries, and their language can be racist. We keep a few because they hold records you can't get elsewhere, and each one starts with a note.</p>
 
       <h2 id="community-knowledge">Community knowledge</h2>

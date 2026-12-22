@@ -15,6 +15,7 @@ import Layout, { PageCrash } from './components/Layout.tsx';
 import About from './pages/About.tsx';
 import Book from './pages/Book.tsx';
 import Books from './pages/Books.tsx';
+import Picks from './pages/Picks.tsx';
 import Entries from './pages/Entries.tsx';
 import Entry from './pages/Entry.tsx';
 import History from './pages/History.tsx';
@@ -46,6 +47,7 @@ const router = createBrowserRouter([
           { path: 'community-knowledge', element: <Entries key="knowledge" kind="knowledge" /> },
           { path: 'entries/:slug', element: <Entry /> },
           { path: 'books', element: <Books /> },
+          { path: 'books/picks', element: <Picks /> },
           { path: 'books/:slug', element: <Book /> },
           { path: 'books/:slug/read/:position', element: <Reader /> },
           { path: 'search', element: <Search /> },

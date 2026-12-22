@@ -162,7 +162,28 @@ CREATE TABLE IF NOT EXISTS reports (
 );
 CREATE INDEX IF NOT EXISTS reports_open ON reports (created_at) WHERE resolved_at IS NULL;
 
+-- The big catalogue: one row for each book Open Library files under Africa or one of its countries.
+CREATE TABLE IF NOT EXISTS catalogue (
+  id        integer GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+  key       text NOT NULL UNIQUE,
+  title     text NOT NULL,
+  author    text NOT NULL,
+  year      integer,
+  cover     integer,
+  access    text NOT NULL CHECK (access IN ('read', 'borrow', 'find')),
+  african   boolean NOT NULL,
+  about     boolean NOT NULL, -- false when the place is only the setting
+  editions  integer NOT NULL,
+  languages text[] NOT NULL,
+  countries text[] NOT NULL,
+  search    tsvector NOT NULL
+);
+CREATE INDEX IF NOT EXISTS catalogue_countries ON catalogue USING gin (countries);
+CREATE INDEX IF NOT EXISTS catalogue_search ON catalogue USING gin (search);
+CREATE INDEX IF NOT EXISTS catalogue_order ON catalogue (african DESC, about DESC, (cover IS NULL), editions DESC, id);
+
 CREATE TABLE IF NOT EXISTS seed_state (
   id   boolean PRIMARY KEY DEFAULT true CHECK (id),
   hash text NOT NULL
 );
+ALTER TABLE seed_state ADD COLUMN IF NOT EXISTS catalogue_hash text;

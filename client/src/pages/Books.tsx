@@ -1,61 +1,96 @@
-import { useSearchParams } from 'react-router';
-import type { BookCard } from '../../../shared/types.ts';
+import type { FormEvent } from 'react';
+import { Link, useSearchParams } from 'react-router';
+import type { CataloguePage, CountryCard } from '../../../shared/types.ts';
 import { useApi } from '../api.ts';
-import { BookList, Load } from '../components/common.tsx';
+import CatalogueGrid from '../components/CatalogueGrid.tsx';
+import { Load } from '../components/common.tsx';
 
-const FREE = new Set(['public-domain', 'open-licence', 'free-online']);
+const LANGUAGES = {
+  eng: 'English', fre: 'French', ara: 'Arabic', por: 'Portuguese', swa: 'Swahili', afr: 'Afrikaans', amh: 'Amharic', hau: 'Hausa', ibo: 'Igbo',
+  kin: 'Kinyarwanda', mlg: 'Malagasy', sna: 'Shona', som: 'Somali', sot: 'Sotho', tir: 'Tigrinya', tsn: 'Tswana', wol: 'Wolof', xho: 'Xhosa', yor: 'Yoruba', zul: 'Zulu',
+  ger: 'German', ita: 'Italian', spa: 'Spanish',
+};
+const FILTERS = ['q', 'country', 'access', 'language', 'writer', 'page'] as const;
 
 export default function Books() {
   const [params, setParams] = useSearchParams();
-  const books = useApi<BookCard[]>('/books');
-  const topic = params.get('topic') ?? '';
-  const access = params.get('read') ?? '';
-  const writer = params.get('writer') ?? '';
-  const set = (name: string, value: string) => setParams((old) => {
-    if (value) old.set(name, value);
-    else old.delete(name);
-    return old;
-  }, { replace: true, preventScrollReset: true });
+  const get = (name: (typeof FILTERS)[number]) => params.get(name) ?? '';
+  const asked = new URLSearchParams(FILTERS.flatMap((name) => (get(name) ? [[name, get(name)]] : [])));
+  const result = useApi<CataloguePage>(`/catalogue?${asked}`);
+  const countries = useApi<CountryCard[]>('/countries');
+  const country = countries.data?.find((c) => c.iso === get('country'));
+
+  /** Changing a filter always goes back to the first page. */
+  function set(name: string, value: string) {
+    const next = new URLSearchParams(asked);
+    next.delete('page');
+    if (value) next.set(name, value);
+    else next.delete(name);
+    setParams(next, { preventScrollReset: true });
+  }
+  function search(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    set('q', String(new FormData(event.currentTarget).get('q') ?? '').trim());
+  }
+  const pageLink = (page: number) => {
+    const next = new URLSearchParams(asked);
+    next.set('page', String(page));
+    return `/books?${next}`;
+  };
 
   return (
     <>
-      <title>Books | Maktaba</title>
-      <h1>Books</h1>
-      <p className="lead">African and diaspora writers come first. Older books by European travellers and officials are here too, because they hold records you can't find elsewhere, and each one carries a note about who wrote it.</p>
-      <Load from={books}>
-        {(all) => {
-          const shown = all.filter((b) =>
-            (!topic || b.topics.includes(topic))
-            && (!access || (access === 'here' ? b.chapters > 0 : FREE.has(b.access)))
-            && (!writer || (writer === 'other' ? b.authorOrigin === null : b.authorOrigin === writer)));
-          const topics = [...new Set(all.flatMap((b) => b.topics))].sort();
-          return (
-            <>
-              <div className="filters">
-                <label>Topic
-                  <select value={topic} onChange={(e) => set('topic', e.target.value)}>
-                    <option value="">Every topic</option>{topics.map((t) => <option key={t}>{t}</option>)}
-                  </select>
-                </label>
-                <label>Reading
-                  <select value={access} onChange={(e) => set('read', e.target.value)}>
-                    <option value="">All books</option><option value="free">Free to read</option>
-                    {all.some((b) => b.chapters > 0) && <option value="here">Full text on this site</option>}
-                  </select>
-                </label>
-                <label>Writers
-                  <select value={writer} onChange={(e) => set('writer', e.target.value)}>
-                    <option value="">All writers</option><option value="African">African</option><option value="Diaspora">Diaspora</option><option value="other">Others</option>
-                  </select>
-                </label>
-              </div>
-              <p role="status" className="small">{shown.length} {shown.length === 1 ? 'book' : 'books'}</p>
-              {shown.length > 0
-                ? <BookList books={shown} />
-                : <p>No book fits all of that. <button type="button" className="link" onClick={() => setParams({}, { replace: true })}>Show every book</button></p>}
-            </>
-          );
-        }}
+      <title>{`${country ? `Books about ${country.name}` : 'Books'} | Maktaba`}</title>
+      <h1>{country ? `Books about ${country.name}` : 'Books'}</h1>
+      <p className="lead">Published books about Africa and its 54 countries. Each one opens on Open Library, where you can read it, borrow it with a free account or see which libraries have it.</p>
+      <p className="jump">
+        <Link to="/books/picks?read=here">Read a full book on this site</Link>
+        <Link to="/books/picks">Not sure where to start?</Link>
+        {country && <Link to={`/countries/${country.slug}`}>About {country.name}</Link>}
+      </p>
+      <form className="book-search" role="search" onSubmit={search}>
+        <label htmlFor="book-search">Title, writer or subject</label>
+        <div><input key={get('q')} id="book-search" name="q" type="search" defaultValue={get('q')} maxLength={200} /><button type="submit" className="button">Find books</button></div>
+      </form>
+      <div className="filters">
+        <label>Country
+          <select value={get('country')} onChange={(e) => set('country', e.target.value)}>
+            <option value="">All of Africa</option>{countries.data?.map((c) => <option key={c.iso} value={c.iso}>{c.name}</option>)}
+          </select>
+        </label>
+        <label>How to read it
+          <select value={get('access')} onChange={(e) => set('access', e.target.value)}>
+            <option value="">Every book</option><option value="read">Free to read online</option><option value="borrow">Free to borrow online</option>
+          </select>
+        </label>
+        <label>Writers
+          <select value={get('writer')} onChange={(e) => set('writer', e.target.value)}>
+            <option value="">All writers</option><option value="african">Well-known African writers</option>
+          </select>
+        </label>
+        <label>Language
+          <select value={get('language')} onChange={(e) => set('language', e.target.value)}>
+            <option value="">Every language</option>{Object.entries(LANGUAGES).map(([code, name]) => <option key={code} value={code}>{name}</option>)}
+          </select>
+        </label>
+      </div>
+      <Load from={result}>
+        {({ total, page, pages, books }) => (
+          <>
+            <p role="status" className="small">
+              {total.toLocaleString('en')} {total === 1 ? 'book' : 'books'}{pages > 1 && `, page ${page.toLocaleString('en')} of ${pages.toLocaleString('en')}`}
+              {asked.size > (get('page') ? 1 : 0) && <> <button type="button" className="link" onClick={() => setParams({}, { preventScrollReset: true })}>Clear the search</button></>}
+            </p>
+            {books.length > 0 ? <CatalogueGrid books={books} /> : <p>No book fits all of that. Try fewer words or another country.</p>}
+            {pages > 1 && (
+              <nav className="pager" aria-label="Pages of books">
+                {page > 1 ? <Link className="button quiet" to={pageLink(page - 1)}>Previous page</Link> : <span />}
+                {page < pages && <Link className="button" to={pageLink(page + 1)}>Next page</Link>}
+              </nav>
+            )}
+            {get('q') && <p className="notice">Not the book you wanted? <a href={`https://openlibrary.org/search?q=${encodeURIComponent(get('q'))}`} rel="noopener">Search all of Open Library for “{get('q')}”</a></p>}
+          </>
+        )}
       </Load>
     </>
   );

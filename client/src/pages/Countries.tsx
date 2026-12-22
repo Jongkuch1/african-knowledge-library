@@ -1,4 +1,4 @@
-import { Link } from 'react-router';
+import { Link, useNavigate } from 'react-router';
 import { REGIONS, type CountryCard } from '../../../shared/types.ts';
 import { useApi } from '../api.ts';
 import AfricaMap from '../components/AfricaMap.tsx';
@@ -7,6 +7,7 @@ import { REGION_CLASS } from '../format.ts';
 
 export default function Countries() {
   const countries = useApi<CountryCard[]>('/countries');
+  const navigate = useNavigate();
   return (
     <>
       <title>Countries | Maktaba</title>
@@ -14,6 +15,15 @@ export default function Countries() {
       <p className="lead">All 54 African members of the United Nations, in the five regions the African Union uses.</p>
       <Load from={countries}>
         {(list) => (
+          <>
+          <div className="filters">
+            <label>Go to a country
+              <select defaultValue="" onChange={(e) => navigate(`/countries/${e.target.value}`)}>
+                <option value="" disabled>Choose one</option>
+                {list.map((c) => <option key={c.iso} value={c.slug}>{c.name}</option>)}
+              </select>
+            </label>
+          </div>
           <div className="countries">
             <div className="map-box">
               <AfricaMap countries={list} />
@@ -30,6 +40,7 @@ export default function Countries() {
               ))}
             </div>
           </div>
+          </>
         )}
       </Load>
     </>

@@ -1,6 +1,7 @@
 import { Router } from 'express';
 import { z } from 'zod';
-import { ACCESS, KINDS, REGIONS, type Book, type Chapter, type Country, type Entry, type Home, type SearchHit, type TimelineItem } from '../../../shared/types.ts';
+import { ACCESS, CATALOGUE_ACCESS, KINDS, REGIONS, type Book, type Chapter, type Country, type Entry, type Home, type SearchHit, type TimelineItem } from '../../../shared/types.ts';
+import { listCatalogue } from '../catalogue.ts';
 import { query } from '../db.ts';
 import { HttpError, notFound, param, parse } from '../http.ts';
 import { BOOK_COLUMNS, ENTRY_COLUMNS, listBooks, listCountries, listEntries } from '../queries.ts';
@@ -13,7 +14,8 @@ const year = z.coerce.number<string>().int().min(-400000).max(2100);
 router.get('/home', async (_req, res) => {
   const [countries, counts] = await Promise.all([
     listCountries(),
-    query<Home['counts']>(`SELECT (SELECT count(*) FROM countries) AS countries, (SELECT count(*) FROM books) AS books,
+    query<Home['counts']>(`SELECT (SELECT count(*) FROM countries) AS countries, (SELECT count(*) FROM books) + (SELECT count(*) FROM catalogue) AS books,
+      (SELECT count(DISTINCT book_id) FROM book_chapters) AS readable,
       (SELECT count(*) FROM entries WHERE status = 'published') AS entries, (SELECT count(*) FROM country_events) AS events`),
   ]);
   res.json({ countries, counts: counts[0]! } satisfies Home);
@@ -24,20 +26,21 @@ router.get('/countries', async (_req, res) => {
 });
 
 router.get('/countries/:slug', async (req, res) => {
-  const [row] = await query<Omit<Country, 'events' | 'entries' | 'books' | 'sources' | 'items'>>(
+  const [row] = await query<Omit<Country, 'events' | 'entries' | 'books' | 'sources' | 'items' | 'catalogue'>>(
     `SELECT iso, slug, name, official_name AS "officialName", region, capital, area_km2 AS "areaKm2", population, population_note AS "populationNote",
        languages, currency, independence_date AS "independenceDate", independence_from AS "independenceFrom", summary, sections, facts, heritage
      FROM countries WHERE slug = $1`,
     [param(req, 'slug')],
   );
   if (!row) throw notFound('country');
-  const [events, entries, books, sources] = await Promise.all([
+  const [events, entries, books, sources, catalogue] = await Promise.all([
     query<Country['events'][number]>('SELECT year, title, body AS text FROM country_events WHERE iso = $1 ORDER BY year, id', [row.iso]),
     listEntries({ iso: row.iso }),
     listBooks({ iso: row.iso }),
     query<Country['sources'][number]>('SELECT title, publisher, url FROM sources WHERE iso = $1 ORDER BY id', [row.iso]),
+    listCatalogue({ iso: row.iso, size: 12 }),
   ]);
-  res.json({ ...row, events, entries, books, sources, items: events.length + entries.length + books.length } satisfies Country);
+  res.json({ ...row, events, entries, books, sources, catalogue, items: events.length + entries.length + books.length } satisfies Country);
 });
 
 router.get('/entries', async (req, res) => {
@@ -82,6 +85,17 @@ router.get('/books', async (req, res) => {
     country: iso.optional(), topic: z.string().max(40).optional(), access: z.enum(ACCESS).optional(), origin: z.enum(['African', 'Diaspora']).optional(),
   }), req.query);
   res.json(await listBooks({ iso: f.country, topic: f.topic, access: f.access, origin: f.origin }));
+});
+
+router.get('/catalogue', async (req, res) => {
+  const f = parse(z.object({
+    q: z.string().max(200, 'Use a shorter search.').default(''), country: iso.optional(), access: z.enum(CATALOGUE_ACCESS).optional(),
+    language: z.string().regex(/^[a-z]{3}$/, 'Unknown language.').optional(), writer: z.literal('african').optional(),
+    page: z.coerce.number<string>().int().min(1).max(5000).default(1),
+  }), req.query);
+  const ts = toTsQuery(f.q);
+  if (f.q.trim() && !ts) throw new HttpError(400, 'Type a word to search for.');
+  res.json(await listCatalogue({ ts, iso: f.country, access: f.access, language: f.language, african: f.writer ? true : undefined, page: f.page }));
 });
 
 router.get('/books/:slug', async (req, res) => {

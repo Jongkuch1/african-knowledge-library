@@ -18,6 +18,7 @@
     "check:content": "node scripts/check-content.ts",
     "check:sources": "node scripts/check-sources.ts",
     "import:books": "node scripts/import-books.ts",
+    "build:catalogue": "node scripts/build-catalogue.ts",
     "build:map": "node scripts/build-map.ts"
   },
   "dependencies": {

@@ -71,7 +71,7 @@ export function BookList({ books, heading: Heading = 'h2' }: { books: BookCard[]
 
 export function Sources({ sources }: { sources: Source[] }) {
   return (
-    <section className="sources">
+    <section className="sources" id="sources">
       <h2>Sources</h2>
       <ol>
         {sources.map((s, i) => (

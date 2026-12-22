@@ -2,9 +2,10 @@ import assert from 'node:assert/strict';
 import { after, before, test } from 'node:test';
 import { createLocalJWKSet, exportJWK, generateKeyPair, SignJWT } from 'jose';
 import request from 'supertest';
-import type { Contribution, Country, EntryCard, Home, Report, SearchHit, TimelineItem } from '../shared/types.ts';
+import type { CataloguePage, Contribution, Country, EntryCard, Home, Report, SearchHit, TimelineItem } from '../shared/types.ts';
 import { createApp } from '../server/src/app.ts';
 import { ensureAdmin } from '../server/src/auth.ts';
+import { seedCatalogue } from '../server/src/catalogue.ts';
 import { closePool, migrate, query } from '../server/src/db.ts';
 import { useKeys } from '../server/src/google.ts';
 import { seed } from '../server/src/seed.ts';
@@ -33,6 +34,7 @@ before(async () => {
   await query('DROP SCHEMA IF EXISTS maktaba_test CASCADE');
   await migrate();
   assert.equal(await seed(), true);
+  assert.equal(await seedCatalogue(), true);
   await ensureAdmin();
   await member.post('/api/register').send({ name: 'Achol', email: 'Achol@Example.org', password: 'a-long-password' }).expect(201);
   await other.post('/api/register').send({ name: 'Kofi', email: 'kofi@example.org', password: 'a-long-password' }).expect(201);
@@ -53,6 +55,28 @@ test('the shelf has 54 countries and each one opens with facts, dates and source
 
 test('seeding again changes nothing', async () => {
   assert.equal(await seed(), false);
+  assert.equal(await seedCatalogue(), false);
+});
+
+test('the book catalogue can be searched, filtered and paged', async () => {
+  const get = async (q: object) => (await visitor.get('/api/catalogue').query(q).expect(200)).body as CataloguePage;
+  const all = await get({});
+  assert.ok(all.total > 10_000 && all.books.length === 24);
+  const second = await get({ page: 2 });
+  assert.ok(second.books.every((b) => !all.books.some((a) => a.key === b.key)));
+  const kenya = await get({ country: 'KE' });
+  assert.ok(kenya.total > 100 && kenya.total < all.total);
+  const free = await get({ country: 'KE', access: 'read' });
+  assert.ok(free.total < kenya.total && free.books.every((b) => b.access === 'read'));
+  const french = await get({ language: 'fre' });
+  assert.ok(french.books.every((b) => b.languages.includes('fre')));
+  const achebe = await get({ q: 'achebe things fall apart' });
+  assert.match(achebe.books[0]!.title, /things fall apart/i);
+  for (const { iso } of ((await visitor.get('/api/home').expect(200)).body as Home).countries) {
+    assert.ok((await get({ country: iso })).total > 0, `no books for ${iso}`);
+  }
+  await visitor.get('/api/catalogue?access=stolen').expect(400);
+  await visitor.get('/api/catalogue?page=0').expect(400);
 });
 
 test('lists filter by kind, region and country', async () => {
