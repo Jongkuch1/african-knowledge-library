@@ -61,13 +61,13 @@ async function write(c: pg.PoolClient, content: Content): Promise<void> {
   const texts = new Map(content.texts.map((t) => [t.slug, t]));
   for (const b of content.books) {
     const { rows } = await c.query<{ id: number }>(
-      `INSERT INTO books (slug, title, author, author_origin, year, language, access, topics, description, context, url, search)
-       VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11, ${searchSql('$12', '$13', '$14')})
+      `INSERT INTO books (slug, title, author, author_origin, year, language, access, topics, description, context, url, cover, search)
+       VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12, ${searchSql('$13', '$14', '$15')})
        ON CONFLICT (slug) DO UPDATE SET title = excluded.title, author = excluded.author, author_origin = excluded.author_origin, year = excluded.year,
          language = excluded.language, access = excluded.access, topics = excluded.topics, description = excluded.description,
-         context = excluded.context, url = excluded.url, search = excluded.search
+         context = excluded.context, url = excluded.url, cover = excluded.cover, search = excluded.search
        RETURNING id`,
-      [b.slug, b.title, b.author, b.authorOrigin, b.year, b.language, b.access, b.topics, b.description, b.context, b.url,
+      [b.slug, b.title, b.author, b.authorOrigin, b.year, b.language, b.access, b.topics, b.description, b.context, b.url, b.cover,
         fold(b.title), fold(`${b.author} ${b.topics.join(' ')}`), fold(b.description)],
     );
     const id = rows[0]!.id;

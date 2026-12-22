@@ -22,8 +22,8 @@ export function createApp() {
       directives: {
         'script-src': ["'self'", `${google}client`],
         'frame-src': [google],
-        // Book covers come from Open Library and pictures of book pages from the Internet Archive, which keeps both.
-        'img-src': ["'self'", 'data:', 'https://covers.openlibrary.org', 'https://archive.org', 'https://*.archive.org'],
+        // Book covers come from Open Library, the Internet Archive and Google Books, and pictures of book pages from the Internet Archive.
+        'img-src': ["'self'", 'data:', 'https://covers.openlibrary.org', 'https://archive.org', 'https://*.archive.org', 'https://books.google.com'],
         'connect-src': ["'self'", google],
         'upgrade-insecure-requests': process.env.NODE_ENV === 'production' ? [] : null,
       },

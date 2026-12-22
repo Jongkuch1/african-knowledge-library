@@ -1,28 +1,49 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link } from 'react-router';
 import type { CatalogueAccess, CatalogueBook, CataloguePage } from '../../../shared/types.ts';
-import { useApi } from '../api.ts';
+import { api, useApi } from '../api.ts';
 
 const HOW: Record<CatalogueAccess, string> = { read: '', borrow: 'In copyright', find: 'In libraries only' };
 const SPINES = ['north', 'west', 'central', 'east', 'south'];
 
 /** Books without a picture get a plain cloth cover with their title, in one of the shelf colours. */
-export function Cover({ book }: { book: CatalogueBook }) {
-  const [failed, setFailed] = useState(false);
-  if (book.cover !== null && !failed) {
-    return <img className="cover" src={`https://covers.openlibrary.org/b/id/${book.cover}-M.jpg?default=false`} alt="" loading="lazy" onError={() => setFailed(true)} />;
+export function Cover({ picture, title }: { picture: string | null | undefined; title: string }) {
+  const [tries, setTries] = useState(0);
+  if (picture && tries < 2) {
+    // The picture servers drop a request now and then, so ask once more before giving up.
+    return <img key={tries} className="cover" src={picture} alt="" loading="lazy" onError={() => setTimeout(() => setTries(tries + 1), 1000)} />;
   }
-  const colour = SPINES[[...book.key].reduce((sum, ch) => sum + ch.charCodeAt(0), 0) % SPINES.length];
-  return <span className={`cover cloth ${colour}`} aria-hidden="true"><span>{book.title}</span></span>;
+  const colour = SPINES[[...title].reduce((sum, ch) => sum + ch.charCodeAt(0), 0) % SPINES.length];
+  return <span className={`cover cloth ${colour}`} aria-hidden="true"><span>{title}</span></span>;
+}
+
+const AT_ONCE = 24;
+
+/** The covers of these books. Ones nobody has looked for yet are looked up now and show a moment later. */
+export function usePictures(books: CatalogueBook[]): (book: CatalogueBook) => string | null | undefined {
+  const [found, setFound] = useState<Record<string, string>>({});
+  const missing = books.filter((b) => b.picture === null).map((b) => b.key).join(',');
+  useEffect(() => {
+    if (!missing) return;
+    const controller = new AbortController();
+    const keys = missing.split(',');
+    for (let start = 0; start < keys.length; start += AT_ONCE) {
+      api<Record<string, string>>(`/catalogue/pictures?keys=${keys.slice(start, start + AT_ONCE).join(',')}`, { signal: controller.signal })
+        .then((more) => setFound((old) => ({ ...old, ...more })), () => { /* the plain cover stays */ });
+    }
+    return () => controller.abort();
+  }, [missing]);
+  return (book) => book.picture ?? found[book.key];
 }
 
 export default function CatalogueGrid({ books, heading: Heading = 'h2' }: { books: CatalogueBook[]; heading?: 'h2' | 'h3' }) {
+  const picture = usePictures(books);
   return (
     <ul className="book-grid">
       {books.map((b) => (
         <li key={b.key}>
           <Link to={`/books/catalogue/${b.key}`}>
-            <Cover book={b} />
+            <Cover picture={picture(b)} title={b.title} />
             <Heading>{b.title}</Heading>
           </Link>
           <p>{b.author}</p>

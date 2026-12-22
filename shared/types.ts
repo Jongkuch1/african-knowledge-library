@@ -28,13 +28,14 @@ export interface Entry extends EntryCard {
 }
 export interface BookCard {
   slug: string; title: string; author: string; year: number; language: string; access: Access;
-  topics: string[]; description: string; authorOrigin: string | null; chapters: number; countries: CountryRef[];
+  topics: string[]; description: string; authorOrigin: string | null; cover: string | null; chapters: number; countries: CountryRef[];
 }
 export interface Book extends BookCard { id: number; url: string; context: string | null; contents: { position: number; title: string }[] }
 /** How a book in the big catalogue can be read: free online, on loan with a free account, or in a library or shop. */
 export const CATALOGUE_ACCESS = ['read', 'borrow', 'find'] as const;
 export type CatalogueAccess = (typeof CATALOGUE_ACCESS)[number];
-export interface CatalogueBook { key: string; title: string; author: string; year: number | null; cover: number | null; access: CatalogueAccess; languages: string[] }
+/** picture: null when nobody has looked for a cover yet, empty when there is none. */
+export interface CatalogueBook { key: string; title: string; author: string; year: number | null; picture: string | null; access: CatalogueAccess; languages: string[] }
 /** scan: where the pages are on the Internet Archive. Null when nobody has looked yet. */
 export interface CatalogueBookPage extends CatalogueBook {
   /** The same book with its full text on our own shelf. */

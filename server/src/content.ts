@@ -34,6 +34,8 @@ export const bookSchema = z.strictObject({
   slug, title: z.string().min(1), author: z.string().min(1), year: z.int(), language: z.string().min(1), access: z.enum(ACCESS),
   topics: z.array(z.string().min(1)).min(1), countries: z.array(iso), description: z.string().min(1), url,
   gutenbergId: z.int().nullable(), authorOrigin: z.enum(['African', 'Diaspora']).nullable(), context: z.string().nullable(),
+  /** A picture of the cover or title page, from one of the sites the pages may load pictures from. */
+  cover: z.string().regex(/^https:\/\/(covers\.openlibrary\.org|archive\.org|books\.google\.com)\//).nullable(),
 });
 
 const textSchema = z.strictObject({

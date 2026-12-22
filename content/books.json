@@ -17,7 +17,8 @@
     "url": "https://www.gutenberg.org/ebooks/15399",
     "gutenbergId": 15399,
     "authorOrigin": "African",
-    "context": "Equiano says he was born in Igbo country. Some historians have questioned this, and the discussion is still open."
+    "context": "Equiano says he was born in Igbo country. Some historians have questioned this, and the discussion is still open.",
+    "cover": "https://covers.openlibrary.org/b/id/2074044-M.jpg?default=false"
   },
   {
     "slug": "native-life-in-south-africa",
@@ -37,7 +38,8 @@
     "url": "https://www.gutenberg.org/ebooks/1452",
     "gutenbergId": 1452,
     "authorOrigin": "African",
-    "context": null
+    "context": null,
+    "cover": "https://archive.org/services/img/nativelifeinsout0000solt"
   },
   {
     "slug": "a-narrative-of-the-most-remarkable-particulars-in-the-life-of-james-al",
@@ -57,7 +59,8 @@
     "url": "https://www.gutenberg.org/ebooks/15042",
     "gutenbergId": 15042,
     "authorOrigin": "African",
-    "context": null
+    "context": null,
+    "cover": "https://archive.org/services/img/narrativeofmostr00gron_1"
   },
   {
     "slug": "an-account-of-timbuctoo-and-housa",
@@ -78,7 +81,8 @@
     "url": "https://www.gutenberg.org/ebooks/22631",
     "gutenbergId": 22631,
     "authorOrigin": "African",
-    "context": null
+    "context": null,
+    "cover": "https://covers.openlibrary.org/b/id/8990531-M.jpg?default=false"
   },
   {
     "slug": "the-negro",
@@ -95,7 +99,8 @@
     "url": "https://www.gutenberg.org/ebooks/15359",
     "gutenbergId": 15359,
     "authorOrigin": "Diaspora",
-    "context": null
+    "context": null,
+    "cover": "https://covers.openlibrary.org/b/id/602716-M.jpg?default=false"
   },
   {
     "slug": "the-suppression-of-the-african-slave-trade-to-the-united-states-of-ame",
@@ -113,7 +118,8 @@
     "url": "https://www.gutenberg.org/ebooks/17700",
     "gutenbergId": 17700,
     "authorOrigin": "Diaspora",
-    "context": null
+    "context": null,
+    "cover": "https://covers.openlibrary.org/b/id/2889756-M.jpg?default=false"
   },
   {
     "slug": "the-history-of-the-yorubas",
@@ -133,7 +139,8 @@
     "url": "https://archive.org/details/historyofyorubas00john",
     "gutenbergId": null,
     "authorOrigin": "African",
-    "context": null
+    "context": null,
+    "cover": "https://covers.openlibrary.org/b/id/2298065-M.jpg?default=false"
   },
   {
     "slug": "specimens-of-bushman-folklore",
@@ -153,7 +160,8 @@
     "url": "https://archive.org/details/specimensofbushm00bleeuoft",
     "gutenbergId": null,
     "authorOrigin": null,
-    "context": "Most of the narrators had been prisoners. The word Bushman is seen as offensive by many people today."
+    "context": "Most of the narrators had been prisoners. The word Bushman is seen as offensive by many people today.",
+    "cover": "https://covers.openlibrary.org/b/id/6268929-M.jpg?default=false"
   },
   {
     "slug": "folk-stories-from-southern-nigeria-west-africa",
@@ -172,7 +180,8 @@
     "url": "https://www.gutenberg.org/ebooks/34655",
     "gutenbergId": 34655,
     "authorOrigin": null,
-    "context": "The storytellers are not named in the book. Written by a European outsider in the colonial period. It contains racist language and ideas. Read it as a source about its time and check it against African accounts."
+    "context": "The storytellers are not named in the book. Written by a European outsider in the colonial period. It contains racist language and ideas. Read it as a source about its time and check it against African accounts.",
+    "cover": "https://covers.openlibrary.org/b/id/5703087-M.jpg?default=false"
   },
   {
     "slug": "ikom-folk-stories-from-southern-nigeria",
@@ -191,7 +200,8 @@
     "url": "https://www.gutenberg.org/ebooks/70959",
     "gutenbergId": 70959,
     "authorOrigin": null,
-    "context": "Written by a European outsider in the colonial period. It contains racist language and ideas. Read it as a source about its time and check it against African accounts."
+    "context": "Written by a European outsider in the colonial period. It contains racist language and ideas. Read it as a source about its time and check it against African accounts.",
+    "cover": "https://covers.openlibrary.org/b/id/6260488-M.jpg?default=false"
   },
   {
     "slug": "egyptian-tales-first-series",
@@ -211,7 +221,8 @@
     "url": "https://www.gutenberg.org/ebooks/7386",
     "gutenbergId": 7386,
     "authorOrigin": null,
-    "context": "Flinders Petrie was an English archaeologist who also promoted eugenics. The stories were edited for general readers, so use a modern translation if you need the exact words."
+    "context": "Flinders Petrie was an English archaeologist who also promoted eugenics. The stories were edited for general readers, so use a modern translation if you need the exact words.",
+    "cover": "https://covers.openlibrary.org/b/id/5716433-M.jpg?default=false"
   },
   {
     "slug": "egyptian-tales-second-series",
@@ -231,7 +242,8 @@
     "url": "https://www.gutenberg.org/ebooks/7413",
     "gutenbergId": 7413,
     "authorOrigin": null,
-    "context": "Flinders Petrie was an English archaeologist who also promoted eugenics. The stories were edited for general readers, so use a modern translation if you need the exact words."
+    "context": "Flinders Petrie was an English archaeologist who also promoted eugenics. The stories were edited for general readers, so use a modern translation if you need the exact words.",
+    "cover": "https://covers.openlibrary.org/b/id/312848-M.jpg?default=false"
   },
   {
     "slug": "the-literature-of-the-ancient-egyptians",
@@ -251,7 +263,8 @@
     "url": "https://www.gutenberg.org/ebooks/15932",
     "gutenbergId": 15932,
     "authorOrigin": null,
-    "context": "Written by a British Museum curator more than 100 years ago. Scholars have corrected many of his translations since then."
+    "context": "Written by a British Museum curator more than 100 years ago. Scholars have corrected many of his translations since then.",
+    "cover": "https://covers.openlibrary.org/b/id/12008858-M.jpg?default=false"
   },
   {
     "slug": "legends-of-the-gods",
@@ -271,7 +284,8 @@
     "url": "https://www.gutenberg.org/ebooks/9411",
     "gutenbergId": 9411,
     "authorOrigin": null,
-    "context": "Written by a British Museum curator more than 100 years ago. Scholars have corrected many of his translations since then."
+    "context": "Written by a British Museum curator more than 100 years ago. Scholars have corrected many of his translations since then.",
+    "cover": "https://covers.openlibrary.org/b/id/2891013-M.jpg?default=false"
   },
   {
     "slug": "an-account-of-egypt",
@@ -291,7 +305,8 @@
     "url": "https://www.gutenberg.org/ebooks/2131",
     "gutenbergId": 2131,
     "authorOrigin": null,
-    "context": "Herodotus repeats stories that historians no longer accept."
+    "context": "Herodotus repeats stories that historians no longer accept.",
+    "cover": "https://covers.openlibrary.org/b/id/2890548-M.jpg?default=false"
   },
   {
     "slug": "ancient-egypt",
@@ -310,7 +325,8 @@
     "url": "https://www.gutenberg.org/ebooks/15663",
     "gutenbergId": 15663,
     "authorOrigin": null,
-    "context": "Much has been discovered since this was written."
+    "context": "Much has been discovered since this was written.",
+    "cover": "https://covers.openlibrary.org/b/id/5943351-M.jpg?default=false"
   },
   {
     "slug": "manual-of-egyptian-archaeology",
@@ -330,7 +346,8 @@
     "url": "https://www.gutenberg.org/ebooks/14400",
     "gutenbergId": 14400,
     "authorOrigin": null,
-    "context": "A French archaeologist's handbook from the 1880s. A lot has been dug up and dated again since then."
+    "context": "A French archaeologist's handbook from the 1880s. A lot has been dug up and dated again since then.",
+    "cover": "https://covers.openlibrary.org/b/id/8417529-M.jpg?default=false"
   },
   {
     "slug": "timbuctoo-the-mysterious",
@@ -350,7 +367,8 @@
     "url": "https://www.gutenberg.org/ebooks/78611",
     "gutenbergId": 78611,
     "authorOrigin": null,
-    "context": "Written by a European outsider in the colonial period. It contains racist language and ideas. Read it as a source about its time and check it against African accounts."
+    "context": "Written by a European outsider in the colonial period. It contains racist language and ideas. Read it as a source about its time and check it against African accounts.",
+    "cover": "https://covers.openlibrary.org/b/id/5739325-M.jpg?default=false"
   },
   {
     "slug": "travels-in-the-interior-of-africa-volume-1",
@@ -371,7 +389,8 @@
     "url": "https://www.gutenberg.org/ebooks/5266",
     "gutenbergId": 5266,
     "authorOrigin": null,
-    "context": "Written by a European outsider in the colonial period. It contains racist language and ideas. Read it as a source about its time and check it against African accounts."
+    "context": "Written by a European outsider in the colonial period. It contains racist language and ideas. Read it as a source about its time and check it against African accounts.",
+    "cover": "https://covers.openlibrary.org/b/id/6318879-M.jpg?default=false"
   },
   {
     "slug": "travels-in-the-interior-of-africa-volume-2",
@@ -392,7 +411,8 @@
     "url": "https://www.gutenberg.org/ebooks/5305",
     "gutenbergId": 5305,
     "authorOrigin": null,
-    "context": "Written by a European outsider in the colonial period. It contains racist language and ideas. Read it as a source about its time and check it against African accounts."
+    "context": "Written by a European outsider in the colonial period. It contains racist language and ideas. Read it as a source about its time and check it against African accounts.",
+    "cover": "https://covers.openlibrary.org/b/id/5776530-M.jpg?default=false"
   },
   {
     "slug": "travels-in-west-africa",
@@ -413,7 +433,8 @@
     "url": "https://www.gutenberg.org/ebooks/5891",
     "gutenbergId": 5891,
     "authorOrigin": null,
-    "context": "Written by a European outsider in the colonial period. It contains racist language and ideas. Read it as a source about its time and check it against African accounts."
+    "context": "Written by a European outsider in the colonial period. It contains racist language and ideas. Read it as a source about its time and check it against African accounts.",
+    "cover": "https://covers.openlibrary.org/b/id/297840-M.jpg?default=false"
   },
   {
     "slug": "missionary-travels-and-researches-in-south-africa",
@@ -436,7 +457,8 @@
     "url": "https://www.gutenberg.org/ebooks/1039",
     "gutenbergId": 1039,
     "authorOrigin": null,
-    "context": "Written by a European outsider in the colonial period. It contains racist language and ideas. Read it as a source about its time and check it against African accounts."
+    "context": "Written by a European outsider in the colonial period. It contains racist language and ideas. Read it as a source about its time and check it against African accounts.",
+    "cover": "https://covers.openlibrary.org/b/id/5990609-M.jpg?default=false"
   },
   {
     "slug": "first-footsteps-in-east-africa",
@@ -456,7 +478,8 @@
     "url": "https://www.gutenberg.org/ebooks/6886",
     "gutenbergId": 6886,
     "authorOrigin": null,
-    "context": "Written by a European outsider in the colonial period. It contains racist language and ideas. Read it as a source about its time and check it against African accounts."
+    "context": "Written by a European outsider in the colonial period. It contains racist language and ideas. Read it as a source about its time and check it against African accounts.",
+    "cover": "https://archive.org/services/img/firstfootstepsin02burt"
   },
   {
     "slug": "narrative-of-a-mission-to-central-africa-volume-1",
@@ -476,7 +499,8 @@
     "url": "https://www.gutenberg.org/ebooks/17164",
     "gutenbergId": 17164,
     "authorOrigin": null,
-    "context": "Written by a European outsider in the colonial period. It contains racist language and ideas. Read it as a source about its time and check it against African accounts."
+    "context": "Written by a European outsider in the colonial period. It contains racist language and ideas. Read it as a source about its time and check it against African accounts.",
+    "cover": "https://covers.openlibrary.org/b/id/11546628-M.jpg?default=false"
   },
   {
     "slug": "the-discovery-of-the-source-of-the-nile",
@@ -496,7 +520,8 @@
     "url": "https://www.gutenberg.org/ebooks/3284",
     "gutenbergId": 3284,
     "authorOrigin": null,
-    "context": "Written by a European outsider in the colonial period. It contains racist language and ideas. Read it as a source about its time and check it against African accounts."
+    "context": "Written by a European outsider in the colonial period. It contains racist language and ideas. Read it as a source about its time and check it against African accounts.",
+    "cover": "https://covers.openlibrary.org/b/id/312054-M.jpg?default=false"
   },
   {
     "slug": "the-story-of-an-african-farm",
@@ -515,7 +540,8 @@
     "url": "https://www.gutenberg.org/ebooks/1441",
     "gutenbergId": 1441,
     "authorOrigin": null,
-    "context": "The writer was a white South African. Black characters are pushed to the side and described in racist terms."
+    "context": "The writer was a white South African. Black characters are pushed to the side and described in racist terms.",
+    "cover": "https://covers.openlibrary.org/b/id/118810-M.jpg?default=false"
   },
   {
     "slug": "the-abolition-of-the-african-slave-trade-by-the-british-parliament",
@@ -533,7 +559,8 @@
     "url": "https://www.gutenberg.org/ebooks/10633",
     "gutenbergId": 10633,
     "authorOrigin": null,
-    "context": "The book says little about what Africans themselves did to end slavery."
+    "context": "The book says little about what Africans themselves did to end slavery.",
+    "cover": "https://covers.openlibrary.org/b/id/2039717-M.jpg?default=false"
   },
   {
     "slug": "unesco-general-history-of-africa-eight-volumes",
@@ -550,7 +577,8 @@
     "url": "https://en.unesco.org/general-history-africa",
     "gutenbergId": null,
     "authorOrigin": "African",
-    "context": null
+    "context": null,
+    "cover": "https://covers.openlibrary.org/b/id/8520947-M.jpg?default=false"
   },
   {
     "slug": "african-storybook",
@@ -568,7 +596,8 @@
     "url": "https://www.africanstorybook.org/",
     "gutenbergId": null,
     "authorOrigin": "African",
-    "context": null
+    "context": null,
+    "cover": null
   },
   {
     "slug": "things-fall-apart",
@@ -587,7 +616,8 @@
     "url": "https://openlibrary.org/works/OL891786W",
     "gutenbergId": null,
     "authorOrigin": "African",
-    "context": null
+    "context": null,
+    "cover": "https://covers.openlibrary.org/b/id/12816943-M.jpg?default=false"
   },
   {
     "slug": "season-of-migration-to-the-north",
@@ -606,7 +636,8 @@
     "url": "https://openlibrary.org/works/OL2970107W",
     "gutenbergId": null,
     "authorOrigin": "African",
-    "context": null
+    "context": null,
+    "cover": "https://covers.openlibrary.org/b/id/692835-M.jpg?default=false"
   },
   {
     "slug": "so-long-a-letter",
@@ -625,7 +656,8 @@
     "url": "https://openlibrary.org/works/OL4672081W",
     "gutenbergId": null,
     "authorOrigin": "African",
-    "context": null
+    "context": null,
+    "cover": "https://books.google.com/books/content?id=zA51b1qCgCEC&printsec=frontcover&img=1&zoom=1&fife=w400-h600"
   },
   {
     "slug": "decolonising-the-mind",
@@ -645,7 +677,8 @@
     "url": "https://openlibrary.org/works/OL7986924W",
     "gutenbergId": null,
     "authorOrigin": "African",
-    "context": null
+    "context": null,
+    "cover": "https://books.google.com/books/content?id=Dgk7EAAAQBAJ&printsec=frontcover&img=1&zoom=1&fife=w400-h600"
   },
   {
     "slug": "nervous-conditions",
@@ -664,7 +697,8 @@
     "url": "https://openlibrary.org/works/OL17661158W",
     "gutenbergId": null,
     "authorOrigin": "African",
-    "context": null
+    "context": null,
+    "cover": "https://books.google.com/books/content?id=t7iWQgAACAAJ&printsec=frontcover&img=1&zoom=1&fife=w400-h600"
   },
   {
     "slug": "the-african-origin-of-civilization",
@@ -684,7 +718,8 @@
     "url": "https://openlibrary.org/works/OL2335890W",
     "gutenbergId": null,
     "authorOrigin": "African",
-    "context": "Other scholars dispute parts of the argument."
+    "context": "Other scholars dispute parts of the argument.",
+    "cover": "https://covers.openlibrary.org/b/id/5414450-M.jpg?default=false"
   },
   {
     "slug": "unbowed",
@@ -704,7 +739,8 @@
     "url": "https://openlibrary.org/works/OL4436882W",
     "gutenbergId": null,
     "authorOrigin": "African",
-    "context": null
+    "context": null,
+    "cover": "https://covers.openlibrary.org/b/id/167337-M.jpg?default=false"
   },
   {
     "slug": "long-walk-to-freedom",
@@ -724,6 +760,7 @@
     "url": "https://openlibrary.org/works/OL1783377W",
     "gutenbergId": null,
     "authorOrigin": "African",
-    "context": null
+    "context": null,
+    "cover": "https://covers.openlibrary.org/b/id/12702407-M.jpg?default=false"
   }
 ]

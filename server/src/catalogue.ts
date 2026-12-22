@@ -4,6 +4,7 @@ import { gunzipSync } from 'node:zlib';
 import type { CatalogueAccess, CatalogueBook, CatalogueBookPage, CatalogueNews, CataloguePage } from '../../shared/types.ts';
 import { query, transaction, type Db, getPool } from './db.ts';
 import { ask, countryQueries, findScans, GENERAL_QUERY, PAGE, SUBJECTS, toRow, writerQuery, WRITERS } from './open-library.ts';
+import { PICTURE_SQL } from './pictures.ts';
 import { fold, searchSql } from './text.ts';
 
 /** One line of content/catalogue.ndjson.gz, made by scripts/build-catalogue.ts. */
@@ -145,7 +146,7 @@ export async function listCatalogue(f: CatalogueFilter): Promise<CataloguePage> 
   return { total, page, pages: Math.ceil(total / size), books };
 }
 
-const COLUMNS = 'key, title, author, year, cover, access, languages';
+const COLUMNS = `key, title, author, year, ${PICTURE_SQL} AS picture, access, languages`;
 
 export async function catalogueBook(key: string): Promise<CatalogueBookPage | null> {
   const [found] = await query<CatalogueBook & { isos: string[]; scan: string | null }>(`SELECT ${COLUMNS}, scan, countries AS isos FROM catalogue WHERE key = $1`, [key]);

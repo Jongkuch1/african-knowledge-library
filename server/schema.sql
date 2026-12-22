@@ -122,6 +122,7 @@ CREATE TABLE IF NOT EXISTS books (
   url           text NOT NULL CHECK (url ~ '^https?://'),
   search        tsvector NOT NULL
 );
+ALTER TABLE books ADD COLUMN IF NOT EXISTS cover text;
 CREATE INDEX IF NOT EXISTS books_search ON books USING gin (search);
 
 CREATE TABLE IF NOT EXISTS book_countries (
@@ -189,6 +190,12 @@ CREATE INDEX IF NOT EXISTS catalogue_countries ON catalogue USING gin (countries
 CREATE INDEX IF NOT EXISTS catalogue_search ON catalogue USING gin (search);
 CREATE INDEX IF NOT EXISTS catalogue_read ON catalogue (african DESC, about DESC, (cover IS NULL), editions DESC, id) WHERE access = 'read';
 CREATE INDEX IF NOT EXISTS catalogue_order ON catalogue (african DESC, about DESC, (cover IS NULL), editions DESC, id);
+
+-- Covers for catalogue books that Open Library has no picture of. Empty when we looked and found none. Kept apart, so loading the catalogue again doesn't lose them.
+CREATE TABLE IF NOT EXISTS catalogue_pictures (
+  key text PRIMARY KEY,
+  url text NOT NULL
+);
 
 -- What to ask Open Library about, and where the last visit stopped.
 CREATE TABLE IF NOT EXISTS catalogue_topics (

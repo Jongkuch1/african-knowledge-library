@@ -1,6 +1,7 @@
 import { Link, useParams } from 'react-router';
 import type { Book as BookData } from '../../../shared/types.ts';
 import { useApi } from '../api.ts';
+import { Cover } from '../components/CatalogueGrid.tsx';
 import { CountryLinks, Load, ReportForm, SaveButton } from '../components/common.tsx';
 import { ACCESS_LABEL } from '../format.ts';
 
@@ -22,6 +23,7 @@ export default function Book() {
         <article className="reading">
           <title>{`${b.title} | Maktaba`}</title>
           <p><Link to="/books">Books</Link></p>
+          {b.cover && <div className="book-cover"><Cover picture={b.cover} title={b.title} /></div>}
           <h1>{b.title}</h1>
           <p className="lead">{b.author}, {b.year}</p>
           <p className="actions">

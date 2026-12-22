@@ -8,7 +8,7 @@ const countriesOf = (table: string, column: string, id: string) => `
 export const ENTRY_COLUMNS = `e.slug, e.kind, e.title, e.summary, e.start_year AS "startYear", e.end_year AS "endYear", e.community, e.origin,
   ${countriesOf('entry_countries', 'entry_id', 'e.id')} AS countries`;
 
-export const BOOK_COLUMNS = `b.slug, b.title, b.author, b.year, b.language, b.access, b.topics, b.description, b.author_origin AS "authorOrigin",
+export const BOOK_COLUMNS = `b.slug, b.title, b.author, b.year, b.language, b.access, b.topics, b.description, b.author_origin AS "authorOrigin", b.cover,
   (SELECT count(*) FROM book_chapters ch WHERE ch.book_id = b.id) AS chapters,
   ${countriesOf('book_countries', 'book_id', 'b.id')} AS countries`;
 

@@ -10,6 +10,7 @@ import { bookPages, pagesFromXml } from '../server/src/book-text.ts';
 import { catalogueScan, fetchBooks, seedCatalogue } from '../server/src/catalogue.ts';
 import { closePool, migrate, query } from '../server/src/db.ts';
 import { useKeys } from '../server/src/google.ts';
+import { findPictures, picturesOf } from '../server/src/pictures.ts';
 import { seed } from '../server/src/seed.ts';
 
 process.env.DATABASE_URL = process.env.TEST_DATABASE_URL ?? 'postgres://postgres@localhost:5432/maktaba_test';
@@ -109,6 +110,39 @@ test('the server adds new books from Open Library by itself, once each', async (
   await query('UPDATE seed_state SET catalogue_hash = NULL');
   assert.equal(await seedCatalogue(), true);
   assert.equal(((await visitor.get('/api/catalogue/news').expect(200)).body as CatalogueNews).added, 1);
+});
+
+test('a book without a cover gets one looked up once, and the answer is remembered', async () => {
+  const rows = await query<{ key: string }>("SELECT key FROM catalogue WHERE cover IS NULL AND coalesce(scan, '') = '' AND added_at IS NULL ORDER BY id LIMIT 2");
+  const [a, b] = rows.map((r) => r.key) as [string, string];
+  const asked: string[][] = [];
+  const look = async (keys: string[]) => { asked.push(keys); return new Map([[a, 'https://books.google.com/a']]); };
+  await assert.doesNotReject(picturesOf([a, b], async () => { throw new Error('offline'); }));
+  assert.deepEqual(await picturesOf([a, b], look), { [a]: 'https://books.google.com/a' });
+  assert.deepEqual((await visitor.get(`/api/catalogue/pictures?keys=${a},${b}`).expect(200)).body, { [a]: 'https://books.google.com/a' });
+  assert.equal(asked.length, 1, 'a book without a cover is not asked about again');
+  assert.equal(((await visitor.get(`/api/catalogue/${b}`).expect(200)).body as CatalogueBookPage).picture, '');
+  await visitor.get('/api/catalogue/pictures?keys=nonsense').expect(400);
+  await visitor.get('/api/catalogue/pictures').expect(400);
+});
+
+test('covers come from Google Books, but not empty pages, and then from the scan', async (t) => {
+  t.mock.method(globalThis, 'fetch', async (url: string) => {
+    if (url.startsWith('https://openlibrary.org/')) {
+      return Response.json({ docs: [
+        { key: '/works/OL1W', isbn: ['9780000000001'] }, { key: '/works/OL2W', oclc: ['22'], ia: ['scan22'] }, { key: '/works/OL3W', isbn: ['3'] }, { key: '/works/OL4W' },
+      ] });
+    }
+    if (url.includes('viewapi')) {
+      const found = (id: string) => ({ thumbnail_url: `https://books.google.com/books/content?id=${id}&zoom=5` });
+      return new Response(`x(${JSON.stringify({ 'ISBN:9780000000001': found('good'), 'OCLC:22': found('empty'), 'ISBN:3': {} })});`);
+    }
+    return new Response('x'.repeat(url.includes('id=good') ? 9000 : 900));
+  });
+  const found = await findPictures(['OL1W', 'OL2W', 'OL3W', 'OL4W']);
+  assert.deepEqual([...found.keys()].sort(), ['OL1W', 'OL2W']);
+  assert.match(found.get('OL1W')!, /books\.google\.com.*id=good/);
+  assert.equal(found.get('OL2W'), 'https://archive.org/services/img/scan22');
 });
 
 test('every catalogue book has a page, and a free one can be opened on it', async () => {

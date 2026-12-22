@@ -2,7 +2,8 @@ import { useState, type FormEvent, type ReactNode } from 'react';
 import { Link, useLocation } from 'react-router';
 import type { BookCard, CountryRef, EntryCard, Source } from '../../../shared/types.ts';
 import { api, type Loaded } from '../api.ts';
-import { ACCESS_LABEL, formatSpan, shortName } from '../format.ts';
+import { ACCESS_LABEL, formatSpan, formatYear, shortName } from '../format.ts';
+import { Cover } from './CatalogueGrid.tsx';
 import NotFound from '../pages/NotFound.tsx';
 import { useUser, type SavedType } from '../user.tsx';
 
@@ -53,13 +54,13 @@ export function EntryList({ entries, heading: Heading = 'h2' }: { entries: Entry
 
 export function BookList({ books, heading: Heading = 'h2' }: { books: BookCard[]; heading?: 'h2' | 'h3' }) {
   return (
-    <ul className="rows">
+    <ul className="rows book-rows">
       {books.map((b) => (
         <li key={b.slug}>
-          <p className="row-side">{b.year}</p>
+          <div className="row-cover"><Cover picture={b.cover} title={b.title} /></div>
           <div>
             <Heading className="row-title"><Link to={`/books/${b.slug}`}>{b.title}</Link></Heading>
-            <p>{b.author}{b.language !== 'English' && `, in ${b.language}`}</p>
+            <p>{b.author}, {formatYear(b.year)}{b.language !== 'English' && `, in ${b.language}`}</p>
             <p>{b.description}</p>
             <p className="small">{b.chapters > 0 ? 'Read it here in full' : ACCESS_LABEL[b.access]}</p>
           </div>

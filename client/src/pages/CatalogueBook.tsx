@@ -2,7 +2,7 @@ import { useEffect } from 'react';
 import { Link, useParams } from 'react-router';
 import type { CatalogueBookPage } from '../../../shared/types.ts';
 import { api, useApi } from '../api.ts';
-import CatalogueGrid, { Cover } from '../components/CatalogueGrid.tsx';
+import CatalogueGrid, { Cover, usePictures } from '../components/CatalogueGrid.tsx';
 import { Load } from '../components/common.tsx';
 import { LANGUAGES } from '../format.ts';
 
@@ -11,13 +11,14 @@ function CataloguePage({ book: b }: { book: CatalogueBookPage }) {
   useEffect(() => {
     if (b.access === 'read' && !b.ours) api(`/catalogue/${b.key}/pages`).catch(() => { /* the reader says so when the book is opened */ });
   }, []);
+  const picture = usePictures([b]);
   const languages = b.languages.flatMap((code) => LANGUAGES[code] ?? []);
   return (
     <article>
       <title>{`${b.title} | Maktaba`}</title>
       <p><Link to="/books">Books</Link></p>
       <div className="book-top">
-        <Cover book={b} />
+        <Cover picture={picture(b)} title={b.title} />
         <div>
           <h1>{b.title}</h1>
           <p className="lead">{b.author}</p>

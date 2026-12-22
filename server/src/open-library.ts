@@ -6,6 +6,7 @@ import { HttpError } from './http.ts';
 import { fold } from './text.ts';
 
 export const PAGE = 200;
+export const HEADERS = { 'User-Agent': 'african-library-catalogue/1.0' };
 
 export interface Doc {
   key: string; title?: string; author_name?: string[]; first_publish_year?: number; cover_i?: number;
@@ -50,7 +51,7 @@ export async function ask(q: string, page: number, options: { sort?: string; att
   for (let attempt = 1; attempt <= (options.attempts ?? 3); attempt++) {
     try {
       const res = await fetch(`https://openlibrary.org/search.json?${params}`, {
-        headers: { 'User-Agent': 'african-library-catalogue/1.0' }, signal: AbortSignal.timeout(60_000),
+        headers: HEADERS, signal: AbortSignal.timeout(60_000),
       });
       if (res.ok) {
         const data = (await res.json()) as { numFound: number; docs: Doc[] };
@@ -66,10 +67,10 @@ export async function ask(q: string, page: number, options: { sort?: string; att
 
 const field = (name: 'subject' | 'place', words: string[]) => `(${words.map((w) => `${name}:"${w}"`).join(' OR ')})`;
 /** Ask a server that drops connections at times, and try again before giving up. */
-async function getJson<T>(url: string): Promise<T> {
+export async function getJson<T>(url: string): Promise<T> {
   for (let attempt = 1; attempt <= 4; attempt++) {
     try {
-      const res = await fetch(url, { headers: { 'User-Agent': 'african-library-catalogue/1.0' }, signal: AbortSignal.timeout(10_000) });
+      const res = await fetch(url, { headers: HEADERS, signal: AbortSignal.timeout(10_000) });
       if (res.ok) return (await res.json()) as T;
     } catch { /* the connection dropped; try again */ }
     await wait(400 * attempt);

@@ -184,7 +184,7 @@ Everything is JSON under `/api`.
 
 ## Where the facts come from
 
-Country pages cite the CIA World Factbook, BBC country profiles, Countries and Their Cultures, and news reports for recent years. Biographies, kingdoms and history cite Britannica, South African History Online, BlackPast, World History Encyclopedia, museums, universities and the Nobel Prize. Community knowledge cites UNESCO and FAO. Open wikis are not accepted as sources, and `npm run check:content` refuses them. Full book texts come from the public domain books on Project Gutenberg, with its name and licence text taken out as its terms ask. The book catalogue and the covers come from [Open Library](https://openlibrary.org), a project of the Internet Archive. Map outlines are from Natural Earth.
+Country pages cite the CIA World Factbook, BBC country profiles, Countries and Their Cultures, and news reports for recent years. Biographies, kingdoms and history cite Britannica, South African History Online, BlackPast, World History Encyclopedia, museums, universities and the Nobel Prize. Community knowledge cites UNESCO and FAO. Open wikis are not accepted as sources, and `npm run check:content` refuses them. Full book texts come from the public domain books on Project Gutenberg, with its name and licence text taken out as its terms ask. The book catalogue and most covers come from [Open Library](https://openlibrary.org), a project of the Internet Archive. Covers it doesn't have come from Google Books, looked up by ISBN or WorldCat number. Map outlines are from Natural Earth.
 
 `npm run check:sources` looks for each year in the pages it cites. That catches a wrong date. It can't tell if the sentence around the date is right, so mistakes are still possible, and each page has a form to report them.
 
@@ -192,7 +192,8 @@ Country pages cite the CIA World Factbook, BBC country profiles, Countries and T
 
 - A computer read the words of the scanned books, so some are wrong, mostly in old or badly printed ones. The picture of the page is the original.
 - A catalogue book gets a Read button only when the Internet Archive has a free scan with a matching title, and the book is over 95 years old or its publisher gave it an open licence.
-- The catalogue repeats what library records say, so a few books sit under the wrong country and some have no cover.
+- The catalogue repeats what library records say, so a few books sit under the wrong country.
+- Where nobody has put a cover online, the book gets a plain one with its title. The server looks for missing covers while it's awake and remembers what it found.
 - Every country has a page with its history, people, economy and dates. It's still an introduction and not a full history.
 - The site is in English only for now.
 - Editors have to look at the Review page. The app doesn't send email, so a reader who forgets their password can't reset it yet.

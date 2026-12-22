@@ -2,6 +2,7 @@ import { Router, type Request, type Response } from 'express';
 import { z } from 'zod';
 import { ACCESS, CATALOGUE_ACCESS, KINDS, REGIONS, type Book, type BookPages, type Chapter, type Country, type Entry, type EntryCard, type Home, type SearchHit, type TimelineItem } from '../../../shared/types.ts';
 import { catalogueBook, catalogueNews, catalogueScan, listCatalogue } from '../catalogue.ts';
+import { picturesOf } from '../pictures.ts';
 import { bookPages } from '../book-text.ts';
 import { query } from '../db.ts';
 import { HttpError, notFound, param, parse } from '../http.ts';
@@ -139,6 +140,11 @@ router.get('/catalogue/news', async (_req, res) => {
 });
 
 const catalogueKey = z.string().regex(/^OL\d+[WM]$/, 'Unknown book.');
+
+router.get('/catalogue/pictures', async (req, res) => {
+  const { keys } = parse(z.object({ keys: z.string().max(400).transform((k) => k.split(',')).pipe(z.array(catalogueKey).max(24)) }), req.query);
+  res.json(await picturesOf(keys));
+});
 
 router.get('/catalogue/:key', async (req, res) => {
   const book = await catalogueBook(parse(catalogueKey, req.params.key));

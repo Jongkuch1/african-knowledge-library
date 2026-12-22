@@ -3,6 +3,7 @@ import { ensureAdmin } from './auth.ts';
 import { setTimeout as wait } from 'node:timers/promises';
 import { fetchBooks, seedCatalogue } from './catalogue.ts';
 import { closePool, migrate } from './db.ts';
+import { keepFindingPictures } from './pictures.ts';
 import { seed } from './seed.ts';
 
 const port = Number(process.env.PORT) || 3000;
@@ -32,7 +33,7 @@ async function keepFetching() {
     await wait(FETCH_EVERY_MS, undefined, { ref: false });
   }
 }
-loadCatalogue().catch(report).then(() => { if (process.env.FETCH_BOOKS !== 'false') return keepFetching(); });
+loadCatalogue().catch(report).then(() => { if (process.env.FETCH_BOOKS !== 'false') return Promise.all([keepFetching(), keepFindingPictures()]); });
 
 // During a deploy the old version can wake up and load its old content over ours. Look again once it's gone.
 setTimeout(() => {
