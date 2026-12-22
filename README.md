@@ -2,6 +2,10 @@
 
 **A free library of African history, books and community knowledge.** It covers all 54 countries, and every page names its sources. Maktaba is Swahili for library.
 
+**Live site:** https://maktaba-cy3l.onrender.com
+
+It runs on Render's free plan, so the first visit after a quiet spell can take about a minute.
+
 ![The home page, where each country is a book spine on a shelf](docs/screenshots/home.png)
 
 ## Contents
