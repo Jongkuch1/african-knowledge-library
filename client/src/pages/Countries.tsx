@@ -26,7 +26,7 @@ export default function Countries() {
           </div>
           <div className="countries">
             <div className="map-box">
-              <AfricaMap countries={list} />
+              <AfricaMap countries={list} links />
               <p className="small">Western Sahara is grey because its status is disputed. <Link to="/about#western-sahara">Why it has no page</Link></p>
             </div>
             <div>

@@ -162,7 +162,7 @@ legend { font-weight: 700; padding: 0; }
 
 /* Countries */
 .countries { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3rem; margin-top: 2rem; align-items: start; }
-.map-box { position: sticky; top: 1rem; }
+.map-box { position: sticky; top: 9rem; }
 .map { display: block; width: 100%; height: auto; }
 .map path { fill: var(--spine); stroke: #fff; stroke-width: 0.8; }
 .map circle { fill: var(--spine); stroke: #fff; }
