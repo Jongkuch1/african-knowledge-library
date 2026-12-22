@@ -20,7 +20,7 @@ export default function Privacy() {
       <p>We store the books and pages you save, and what you send in for the library. If an editor publishes it, your name shows on the page. A report you send about a page is stored with your contact details if you choose to give them.</p>
       <p>One cookie keeps you logged in for 30 days. There are no ads, no trackers and no visitor statistics. Our server briefly counts requests from each internet address to stop password guessing.</p>
 
-      <p>Pictures of book covers load straight from Open Library, a project of the Internet Archive, so their servers see that your browser asked for a picture. When you press “Read it here” on a scanned book, its pages come from the Internet Archive too, in a frame on our page. The <a href="https://archive.org/about/terms">Internet Archive explains what it keeps</a>.</p>
+      <p>Pictures of book covers load straight from Open Library, a project of the Internet Archive, so their servers see that your browser asked for a picture. When you press “Read” on a scanned book, its pages come from the Internet Archive too, in a frame on our page. The <a href="https://archive.org/about/terms">Internet Archive explains what it keeps</a>.</p>
 
       <h2 id="where">Where it is kept</h2>
       <p>The site and its database run on <a href="https://render.com/privacy">Render</a>, on servers in Frankfurt, Germany. Render keeps its own technical logs of requests.</p>

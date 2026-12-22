@@ -1,6 +1,6 @@
 import { Router } from 'express';
 import { z } from 'zod';
-import { ACCESS, CATALOGUE_ACCESS, KINDS, REGIONS, type Book, type Chapter, type Country, type Entry, type Home, type SearchHit, type TimelineItem } from '../../../shared/types.ts';
+import { ACCESS, CATALOGUE_ACCESS, KINDS, REGIONS, type Book, type Chapter, type Country, type Entry, type EntryCard, type Home, type SearchHit, type TimelineItem } from '../../../shared/types.ts';
 import { catalogueBook, catalogueNews, catalogueScan, listCatalogue } from '../catalogue.ts';
 import { query } from '../db.ts';
 import { HttpError, notFound, param, parse } from '../http.ts';
@@ -12,13 +12,24 @@ const iso = z.string().regex(/^[A-Z]{2}$/, 'Unknown country.');
 const year = z.coerce.number<string>().int().min(-400000).max(2100);
 
 router.get('/home', async (_req, res) => {
-  const [countries, counts] = await Promise.all([
+  const [countries, african, stories, kingdoms, today, counts] = await Promise.all([
     listCountries(),
+    listCatalogue({ access: 'read', african: true, size: 12 }),
+    listCatalogue({ access: 'read', ts: toTsQuery('folk stories'), size: 12 }),
+    listEntries({ kind: 'state' }),
+    // One person, one kingdom and one practice, different ones every day.
+    query<EntryCard>(
+      `SELECT DISTINCT ON (e.kind) ${ENTRY_COLUMNS} FROM entries e WHERE e.status = 'published' AND e.kind IN ('person', 'state', 'knowledge')
+       ORDER BY e.kind, md5(e.slug || current_date::text)`,
+    ),
     query<Home['counts']>(`SELECT (SELECT count(*) FROM countries) AS countries, (SELECT count(*) FROM books) + (SELECT count(*) FROM catalogue) AS books,
-      (SELECT count(DISTINCT book_id) FROM book_chapters) AS readable,
+      (SELECT count(*) FROM catalogue WHERE access = 'read') AS readable,
       (SELECT count(*) FROM entries WHERE status = 'published') AS entries, (SELECT count(*) FROM country_events) AS events`),
   ]);
-  res.json({ countries, counts: counts[0]! } satisfies Home);
+  // African writers first, starting with one book for each, then folk stories.
+  const first = african.books.filter((b, i, all) => all.findIndex((o) => o.author === b.author) === i);
+  const books = [...new Set([...first, ...african.books, ...stories.books])].slice(0, 12);
+  res.json({ countries, books, kingdoms, today, counts: counts[0]! } satisfies Home);
 });
 
 router.get('/countries', async (_req, res) => {
@@ -38,7 +49,7 @@ router.get('/countries/:slug', async (req, res) => {
     listEntries({ iso: row.iso }),
     listBooks({ iso: row.iso }),
     query<Country['sources'][number]>('SELECT title, publisher, url FROM sources WHERE iso = $1 ORDER BY id', [row.iso]),
-    listCatalogue({ iso: row.iso, size: 12 }),
+    listCatalogue({ iso: row.iso, size: 72 }),
   ]);
   res.json({ ...row, events, entries, books, sources, catalogue, items: events.length + entries.length + books.length } satisfies Country);
 });

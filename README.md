@@ -6,7 +6,7 @@
 
 It runs on Render's free plan, so the first visit after a quiet spell can take about a minute.
 
-![The home page, where each country is a book spine on a shelf](docs/screenshots/home.png)
+![The home page, with a map of Africa and a search box](docs/screenshots/home.png)
 
 ## Contents
 
@@ -40,7 +40,7 @@ It runs on Render's free plan, so the first visit after a quiet spell can take a
 
 - **A catalogue of 176,701 published books** about Africa and its 54 countries, with covers. Search it by title, writer or subject, or filter by country, language and whether you can read the book free online. Every book has its own page on the site, and the free ones open right there in the Internet Archive's reader.
 - **It fetches books by itself.** While the server is awake it asks Open Library one small question every 30 seconds, going through the 54 countries, Africa as a whole and a list of African writers. New books go into the catalogue and show under "Just added".
-- **A shelf of countries.** The home page shows one spine per country. The thicker the spine, the more the library holds on that country, so you can see right away which ones need more work.
+- **A map of Africa on the home page.** Press a country to open it, or search for a book right away. Free books, a person, a kingdom and a practice for the day, and a chart of how long each kingdom lasted are on the same page.
 - **One timeline** from the first modern humans to this decade, with a filter for each region.
 - **A book reader** for 20 books that are out of copyright, by writers such as Olaudah Equiano, Sol Plaatje and W. E. B. Du Bois. Other books link to a legal copy or to a page about them.
 - **Notes on old books.** Some were written by colonial officers and missionaries. Those carry a warning that says who wrote them.
@@ -175,6 +175,7 @@ Country pages cite the CIA World Factbook, BBC country profiles, Countries and T
 
 ## Known limits
 
+- A catalogue book gets a Read button only when the Internet Archive has a free scan with a matching title, and the book is over 95 years old or its publisher gave it an open licence.
 - The catalogue repeats what library records say, so a few books sit under the wrong country and some have no cover.
 - Every country has a page with its history, people, economy and dates. It's still an introduction and not a full history.
 - The site is in English only for now.

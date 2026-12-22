@@ -85,13 +85,16 @@ test('the server adds new books from Open Library by itself, once each', async (
   const openLibrary = async (q: string) => {
     asked.push(q);
     return { n: 4, docs: [
-      { key: '/works/OL1TESTW', title: 'A Brand New Book', author_name: ['Wanjiru, Test'], first_publish_year: 2026, edition_count: 1 },
+      { key: '/works/OL1TESTW', title: 'A Brand New Book', author_name: ['Wanjiru, Test'], first_publish_year: 2026, edition_count: 1, ebook_access: 'public' },
       { key: '/works/OL2TESTW', title: known.title, author_name: known.author.split(', '), edition_count: 1 },
       { key: '/works/OL3TESTW', title: 'No writer named' },
       { key: '/works/OL4TESTW', title: 'Known Book by Someone, Else Paperback', author_name: ['Someone Else'] },
     ] };
   };
-  assert.equal((await fetchBooks(openLibrary)).added, 1);
+  const noScan = async () => new Map<string, string>();
+  assert.equal((await fetchBooks(openLibrary, noScan)).added, 1);
+  const [fresh] = ((await visitor.get('/api/catalogue?added=new').expect(200)).body as CataloguePage).books;
+  assert.equal(fresh!.access, 'borrow', 'a book without pages never says Read');
   assert.equal((await fetchBooks(openLibrary)).added, 0);
   assert.notEqual(asked[0], asked[1], 'each visit asks about another topic');
   const added = (await visitor.get('/api/catalogue?added=new').expect(200)).body as CataloguePage;
@@ -113,7 +116,9 @@ test('every catalogue book has a page, and a free one can be opened on it', asyn
   assert.ok(page.countries.some((c) => c.slug === 'kenya' && c.total > 100));
   assert.ok(page.similar.length > 0 && page.similar.every((b) => b.key !== page.key));
   let looked = 0;
-  const look = async () => { looked++; return 'kenya00leys'; };
+  const look = async ([book]: { key: string }[]) => { looked++; return new Map([[book!.key, 'kenya00leys']]); };
+  assert.match(page.scan!, /^\w/, 'free books in the file know where their pages are');
+  await query('UPDATE catalogue SET scan = NULL WHERE key = $1', [free!.key]);
   assert.equal(await catalogueScan(free!.key, look), 'kenya00leys');
   assert.equal(await catalogueScan(free!.key, look), 'kenya00leys');
   assert.equal(looked, 1, 'the answer is remembered');

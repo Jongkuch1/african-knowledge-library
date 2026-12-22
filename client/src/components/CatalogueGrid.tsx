@@ -1,8 +1,9 @@
 import { useState } from 'react';
 import { Link } from 'react-router';
-import type { CatalogueAccess, CatalogueBook } from '../../../shared/types.ts';
+import type { CatalogueAccess, CatalogueBook, CataloguePage } from '../../../shared/types.ts';
+import { useApi } from '../api.ts';
 
-const HOW: Record<CatalogueAccess, string> = { read: 'Read it here', borrow: 'In copyright, on loan online', find: 'In libraries' };
+const HOW: Record<CatalogueAccess, string> = { read: '', borrow: 'In copyright', find: 'In libraries only' };
 const SPINES = ['north', 'west', 'central', 'east', 'south'];
 
 /** Books without a picture get a plain cloth cover with their title, in one of the shelf colours. */
@@ -25,9 +26,26 @@ export default function CatalogueGrid({ books, heading: Heading = 'h2' }: { book
             <Heading>{b.title}</Heading>
           </Link>
           <p>{b.author}</p>
-          <p className="small">{b.year !== null && `${b.year}. `}{HOW[b.access]}</p>
+          <p className="small">{[b.year, HOW[b.access]].filter(Boolean).join('. ')}</p>
+          {b.access === 'read' && <Link className="button read" to={`/books/catalogue/${b.key}?read=1`} aria-label={`Read ${b.title}`}>Read</Link>}
         </li>
       ))}
     </ul>
+  );
+}
+
+/** The books that open on this site, for the same search or country as the list below it. */
+export function ReadNow({ filters, title, limit = 6 }: { filters: URLSearchParams; title: string; limit?: number }) {
+  const params = new URLSearchParams(filters);
+  params.delete('page');
+  params.set('access', 'read');
+  const found = useApi<CataloguePage>(`/catalogue?${params}`).data;
+  if (!found || found.total === 0) return null;
+  return (
+    <section className="read-now">
+      <h2>{title}</h2>
+      <CatalogueGrid books={found.books.slice(0, limit)} heading="h3" />
+      {found.total > limit && <p className="actions"><Link className="button quiet" to={`/books?${params}`}>See all {found.total.toLocaleString('en')} books you can read here</Link></p>}
+    </section>
   );
 }

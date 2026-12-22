@@ -2,7 +2,7 @@ import { Fragment } from 'react';
 import { Link, useParams } from 'react-router';
 import type { Country as CountryData, CountryCard, Kind } from '../../../shared/types.ts';
 import { useApi } from '../api.ts';
-import CatalogueGrid from '../components/CatalogueGrid.tsx';
+import CatalogueGrid, { ReadNow } from '../components/CatalogueGrid.tsx';
 import AfricaMap from '../components/AfricaMap.tsx';
 import { BookList, EntryList, Load, ReportForm, Sources } from '../components/common.tsx';
 import { formatDate, formatYear, REGION_CLASS } from '../format.ts';
@@ -87,7 +87,8 @@ export default function Country() {
             return entries.length > 0 && <section key={kind} id={kind}><h2>{title}</h2><EntryList entries={entries} heading="h3" /></section>;
           })}
           <section id="books">
-            <h2>Books about {c.name}</h2>
+            <ReadNow filters={new URLSearchParams({ country: c.iso })} title={`Books about ${c.name} you can read here`} />
+            <h2 className="gap-top">More books about {c.name}</h2>
             {c.books.length > 0 && <BookList books={c.books} heading="h3" />}
             {c.catalogue.books.length > 0 && (
               <>

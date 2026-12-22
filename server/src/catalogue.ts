@@ -3,13 +3,13 @@ import { readFile } from 'node:fs/promises';
 import { gunzipSync } from 'node:zlib';
 import type { CatalogueAccess, CatalogueBook, CatalogueBookPage, CatalogueNews, CataloguePage } from '../../shared/types.ts';
 import { query, transaction, type Db, getPool } from './db.ts';
-import { ask, countryQueries, findScan, GENERAL_QUERY, PAGE, SUBJECTS, toRow, writerQuery, WRITERS } from './open-library.ts';
+import { ask, countryQueries, findScans, GENERAL_QUERY, PAGE, SUBJECTS, toRow, writerQuery, WRITERS } from './open-library.ts';
 import { fold, searchSql } from './text.ts';
 
 /** One line of content/catalogue.ndjson.gz, made by scripts/build-catalogue.ts. */
 export type CatalogueRow = [
   key: string, title: string, author: string, year: number | null, cover: number | null,
-  access: CatalogueAccess, african: 0 | 1, about: 0 | 1, editions: number, languages: string[], countries: string[],
+  access: CatalogueAccess, african: 0 | 1, about: 0 | 1, editions: number, languages: string[], countries: string[], scan: string | null, // null: not looked up yet, '': no free copy
 ];
 
 const FILE = new URL('../../content/catalogue.ndjson.gz', import.meta.url);
@@ -23,23 +23,26 @@ const countryNames = async () =>
 /** Add rows, or bring the ones we have up to date. Returns how many books are new. Fetched books are skipped when the same title and writer is here already. */
 async function insertRows(db: Db, rows: CatalogueRow[], names: Map<string, string>, fetched: boolean): Promise<number> {
   if (rows.length === 0) return 0;
-  const records = rows.map(([key, title, author, year, cover, access, african, about, editions, languages, countries]) => ({
-    key, title, author, year, cover, access, african: african === 1, about: about === 1, editions, languages, countries,
+  const records = rows.map(([key, title, author, year, cover, access, african, about, editions, languages, countries, scan]) => ({
+    key, title, author, year, cover, access: scan === '' && access === 'read' ? 'borrow' : access, african: african === 1, about: about === 1, editions, languages, countries, scan,
     st: fold(title), sa: fold(author), sc: fold(countries.map((iso) => names.get(iso) ?? '').join(' ')),
   }));
+  // Open Library keeps calling some books free after we found no free copy. Those stay as they are.
+  const accessSql = "CASE WHEN coalesce(excluded.scan, c.scan) = '' AND excluded.access = 'read' THEN 'borrow' ELSE excluded.access END";
   const saved = await query<{ added: boolean }>(
-    `INSERT INTO catalogue AS c (key, title, author, year, cover, access, african, about, editions, languages, countries, search, added_at)
-     SELECT key, title, author, year, cover, access, african, about, editions, languages, countries, ${searchSql('st', 'sa', 'sc')}, CASE WHEN $2 THEN now() END
+    `INSERT INTO catalogue AS c (key, title, author, year, cover, access, african, about, editions, languages, countries, scan, search, added_at)
+     SELECT key, title, author, year, cover, access, african, about, editions, languages, countries, scan, ${searchSql('st', 'sa', 'sc')}, CASE WHEN $2 THEN now() END
      FROM json_to_recordset($1) AS x(key text, title text, author text, year integer, cover integer, access text, african boolean, about boolean,
-       editions integer, languages text[], countries text[], st text, sa text, sc text)
+       editions integer, languages text[], countries text[], scan text, st text, sa text, sc text)
      WHERE NOT $2 OR NOT EXISTS (SELECT 1 FROM catalogue o WHERE lower(o.title) = lower(x.title) AND lower(o.author) = lower(x.author) AND o.key <> x.key)
-     ON CONFLICT (key) DO UPDATE SET title = excluded.title, author = excluded.author, year = excluded.year, cover = excluded.cover, access = excluded.access,
+     ON CONFLICT (key) DO UPDATE SET title = excluded.title, author = excluded.author, year = excluded.year, cover = excluded.cover, scan = coalesce(excluded.scan, c.scan),
+       access = ${accessSql},
        african = excluded.african, about = c.about OR excluded.about, editions = excluded.editions, languages = excluded.languages,
        countries = ARRAY(SELECT DISTINCT unnest(c.countries || excluded.countries)), 
        search = CASE WHEN c.countries @> excluded.countries THEN c.search ELSE c.search || excluded.search END
      WHERE (c.title, c.author, c.year, c.cover, c.access, c.african, c.editions, c.languages)
-         IS DISTINCT FROM (excluded.title, excluded.author, excluded.year, excluded.cover, excluded.access, excluded.african, excluded.editions, excluded.languages)
-       OR NOT c.countries @> excluded.countries OR (excluded.about AND NOT c.about)
+         IS DISTINCT FROM (excluded.title, excluded.author, excluded.year, excluded.cover, ${accessSql}, excluded.african, excluded.editions, excluded.languages)
+       OR c.scan IS DISTINCT FROM coalesce(excluded.scan, c.scan) OR NOT c.countries @> excluded.countries OR (excluded.about AND NOT c.about)
      RETURNING (xmax = 0) AS added`,
     [JSON.stringify(records), fetched], db,
   );
@@ -71,6 +74,8 @@ export async function seedCatalogue(): Promise<boolean> {
       start = end + 1;
     }
     await insertRows(c, batch, names, false);
+    // Books fetched before the free scans were checked. They get their Read button back when their topic comes round again.
+    await c.query("UPDATE catalogue SET access = 'borrow', scan = NULL WHERE added_at IS NOT NULL AND access = 'read'");
     await c.query('UPDATE seed_state SET catalogue_hash = $1', [hash]);
   });
   await query('ANALYZE catalogue');
@@ -87,11 +92,22 @@ const TOPICS = new Map<string, { q: string; iso: string | null; about: 0 | 1 }>(
   ...WRITERS.filter((w) => !SHARED_NAMES.has(w)).map((w) => [w, { q: writerQuery(w), iso: null, about: 0 }] as const),
 ]);
 
+/** Look up the pages of free books we haven't checked, so a book only says Read when it opens. */
+async function addScans(rows: CatalogueRow[], look: typeof findScans) {
+  const checked = new Set((await query<{ key: string }>('SELECT key FROM catalogue WHERE key = ANY($1) AND scan IS NOT NULL', [rows.map((r) => r[0])])).map((r) => r.key));
+  const free = rows.filter((r) => r[5] === 'read' && !checked.has(r[0]));
+  for (let start = 0; start < free.length; start += 40) {
+    const some = free.slice(start, start + 40);
+    const scans = await look(some.map((r) => ({ key: r[0], title: r[1], year: r[3] })));
+    for (const row of some) row[11] = scans.get(row[0]) ?? '';
+  }
+}
+
 /**
  * Ask Open Library about the topic we haven't asked about for the longest time, and add what's new.
  * Each visit reads one page, newest books first, and the next visit carries on from there.
  */
-export async function fetchBooks(from: typeof ask = ask): Promise<{ topic: string; added: number }> {
+export async function fetchBooks(from: typeof ask = ask, look: typeof findScans = findScans): Promise<{ topic: string; added: number }> {
   await query('INSERT INTO catalogue_topics (name) SELECT unnest($1::text[]) ON CONFLICT DO NOTHING', [[...TOPICS.keys()]]);
   const [next] = await query<{ name: string; page: number }>(
     'SELECT name, next_page AS page FROM catalogue_topics WHERE name = ANY($1) ORDER BY checked_at NULLS FIRST, length(name), name LIMIT 1', [[...TOPICS.keys()]],
@@ -103,6 +119,7 @@ export async function fetchBooks(from: typeof ask = ask): Promise<{ topic: strin
   const { n, docs } = await from(topic.q, page, { sort: 'new' });
   // A search for a writer also brings people with a similar name, so only keep names on our list.
   const rows = docs.map((d) => toRow(d, topic.iso, topic.about)).filter((r) => r !== null && (topic.about === 1 || r[6] === 1)) as CatalogueRow[];
+  await addScans(rows, look);
   const added = await insertRows(getPool(), [...new Map(rows.map((r) => [r[0], r])).values()], await countryNames(), true);
   await query('UPDATE catalogue_topics SET next_page = $2 WHERE name = $1', [name, page * PAGE < n ? page + 1 : 1]);
   return { topic: name, added };
@@ -131,29 +148,29 @@ export async function listCatalogue(f: CatalogueFilter): Promise<CataloguePage> 
 const COLUMNS = 'key, title, author, year, cover, access, languages';
 
 export async function catalogueBook(key: string): Promise<CatalogueBookPage | null> {
-  const [found] = await query<CatalogueBook & { isos: string[] }>(`SELECT ${COLUMNS}, countries AS isos FROM catalogue WHERE key = $1`, [key]);
+  const [found] = await query<CatalogueBook & { isos: string[]; scan: string | null }>(`SELECT ${COLUMNS}, scan, countries AS isos FROM catalogue WHERE key = $1`, [key]);
   if (!found) return null;
   const { isos, ...book } = found;
   const [countries, byWriter, similar] = await Promise.all([
     query<CatalogueBookPage['countries'][number]>(
       'SELECT iso, slug, name, (SELECT count(*) FROM catalogue WHERE countries @> ARRAY[c.iso::text]) AS total FROM countries c WHERE iso = ANY($1) ORDER BY name', [isos],
     ),
-    query<CatalogueBook>(`SELECT ${COLUMNS} FROM catalogue WHERE author = $1 AND key <> $2 ORDER BY (cover IS NULL), editions DESC, id LIMIT 6`, [book.author, key]),
+    query<CatalogueBook>(`SELECT ${COLUMNS} FROM catalogue WHERE author = $1 AND key <> $2 AND ($3::integer IS NULL OR year IS NULL OR abs(year - $3) < 80) ORDER BY (access = 'read') DESC, (cover IS NULL), editions DESC, id LIMIT 6`, [book.author, key, book.year]),
     isos.length === 0 ? [] : query<CatalogueBook>(
-      `SELECT ${COLUMNS} FROM catalogue WHERE countries @> ARRAY[$1] AND author <> $2 AND about ORDER BY abs(coalesce(year, 0) - $3), (cover IS NULL), editions DESC, id LIMIT 6`,
-      [isos[0], book.author, book.year ?? 0],
+      `SELECT ${COLUMNS} FROM catalogue WHERE countries @> ARRAY[$1] AND author <> $2 AND about ORDER BY (access = 'read') DESC, african DESC, (cover IS NULL), editions DESC, id LIMIT 6`,
+      [isos[0], book.author],
     ),
   ]);
   return { ...book, countries, byWriter, similar };
 }
 
 /** Where the pages of a free book are. Asked once, then remembered. */
-export async function catalogueScan(key: string, look: typeof findScan = findScan): Promise<string | null> {
-  const [book] = await query<{ title: string; access: CatalogueAccess; scan: string | null }>('SELECT title, access, scan FROM catalogue WHERE key = $1', [key]);
+export async function catalogueScan(key: string, look: typeof findScans = findScans): Promise<string | null> {
+  const [book] = await query<{ title: string; year: number | null; access: CatalogueAccess; scan: string | null }>('SELECT title, year, access, scan FROM catalogue WHERE key = $1', [key]);
   if (book?.access !== 'read') return null;
   if (book.scan !== null) return book.scan || null;
-  const scan = await look(key, book.title);
-  await query('UPDATE catalogue SET scan = $2 WHERE key = $1', [key, scan ?? '']);
+  const scan = (await look([{ key, title: book.title, year: book.year }])).get(key) ?? null;
+  await query("UPDATE catalogue SET scan = $2, access = CASE WHEN $2 = '' THEN 'borrow' ELSE access END WHERE key = $1", [key, scan ?? '']);
   return scan;
 }
 

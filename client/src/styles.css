@@ -138,46 +138,22 @@ legend { font-weight: 700; padding: 0; }
 .review .sources { margin-top: 1.5rem; }
 .review form { margin-top: 1.5rem; }
 
-/* The shelf */
-.hero p { font-size: 1.2rem; max-width: 40rem; margin-top: 0.75rem; }
-.shelves { --height: 13.5rem; display: flex; flex-wrap: wrap; gap: 2rem 2.5rem; margin-top: 2.25rem; align-items: end; }
-.shelf { margin: 0; min-width: 0; }
-.shelf h2 { font: 700 1rem/1.4 Andika, Verdana, sans-serif; margin-bottom: 0.6rem; }
-.shelf ul {
-  display: flex; flex-wrap: wrap; list-style: none; padding: 0; row-gap: 0.75rem;
-  /* The plank under each row of books */
-  background: repeating-linear-gradient(transparent 0 var(--height), var(--ink) var(--height) calc(var(--height) + 0.35rem), transparent 0 calc(var(--height) + 1.1rem));
-  padding-bottom: 0.35rem;
-}
-.shelf li { height: calc(var(--height) + 0.35rem); }
-.shelf a {
-  --band: rgb(255 255 255 / 0.75);
-  position: relative; display: flex; align-items: center; justify-content: center;
-  height: var(--height); width: calc(1.35rem + min(var(--items), 45) * 0.14rem);
-  color: #fff; text-decoration: none; border-right: 1px solid #fff; transition: transform 0.15s;
-  background:
-    linear-gradient(var(--band), var(--band)) 0 0.7rem / 100% 2px no-repeat,
-    var(--weave) 0 1.05rem / var(--weave-size) no-repeat,
-    linear-gradient(var(--band), var(--band)) 0 1.75rem / 100% 2px no-repeat,
-    linear-gradient(var(--band), var(--band)) 0 calc(100% - 0.9rem) / 100% 2px no-repeat,
-    var(--spine);
-  --weave-size: 100% 0.5rem;
-}
-/* Each region has its own woven band */
-.shelf.north a { --weave: repeating-linear-gradient(90deg, var(--band) 0 2px, transparent 2px 6px); }
-.shelf.west a { --weave: repeating-linear-gradient(45deg, var(--band) 0 3px, transparent 3px 7px); }
-.shelf.central a { --weave: repeating-linear-gradient(90deg, var(--band) 0 5px, transparent 5px 10px); }
-.shelf.east a { --weave: repeating-linear-gradient(-45deg, var(--band) 0 2px, transparent 2px 5px); --band: rgb(27 26 46 / 0.75); color: var(--ink); }
-.shelf.south a { --weave: linear-gradient(var(--band), var(--band)); --weave-size: 100% 0.2rem; }
-.shelf a span { writing-mode: vertical-rl; white-space: nowrap; padding-top: 1.4rem; line-height: 1; font-size: 0.98rem; }
-.shelf a:hover, .shelf a:focus-visible { transform: translateY(-0.6rem); }
-.shelf-note { flex: 1 1 14rem; max-width: 24rem; align-self: center; color: var(--soft); }
-.ways { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 25rem), 1fr)); gap: 2rem 3rem; margin-top: 4.5rem; }
-.ways h2 { margin-bottom: 0.4rem; }
-
-@media (min-width: 78rem) {
-  .shelf a { width: calc(1.55rem + min(var(--items), 45) * 0.165rem); }
-}
+/* Home */
+.home-top .big { margin-top: 1rem; }
+.home-top { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 2rem 4rem; align-items: center; }
+.home-top .lead { max-width: 34rem; }
+.home-country { width: auto; max-width: 20rem; margin-top: 1.25rem; }
+.home-map { aspect-ratio: 1; max-width: 31rem; width: 100%; justify-self: end; }
+.today { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1.75rem 3rem; list-style: none; padding: 0; margin-top: 1.25rem; }
+.today h3 { font-size: 1.45rem; margin-block: 0.15rem 0.35rem; }
+.spans { position: relative; margin-top: 3rem; }
+.span-years span { position: absolute; top: -1.6rem; bottom: 0; padding-left: 0.4rem; border-left: 1px solid var(--line); font-size: 0.85rem; line-height: 1.2; color: var(--soft); white-space: nowrap; }
+.spans ul { position: relative; list-style: none; padding: 0; }
+.spans a { display: block; padding: 0.3rem 0 0.35rem; color: var(--ink); text-decoration: none; }
+.spans a::after { content: ''; display: block; margin-left: var(--start); width: max(var(--width), 0.5rem); height: 0.7rem; margin-top: 0.2rem; background: var(--spine); }
+.span-name { font: 700 1.1rem/1.3 var(--serif); background: #fff; padding-right: 0.3rem; }
+.spans .small { background: #fff; padding-right: 0.3rem; }
+.spans a:hover .span-name { text-decoration: underline; }
 
 /* Countries */
 .countries { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3rem; margin-top: 2rem; align-items: start; }
@@ -199,9 +175,6 @@ legend { font-weight: 700; padding: 0; }
 .spine-title { border-left: 0.6rem solid var(--spine); padding-left: 1rem; margin-top: 0.5rem; }
 
 /* Finding your way */
-.doors { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem; }
-.doors a { padding: 0.6rem 1.1rem; border-radius: 4px; background: #e8ebf7; font-weight: 700; text-decoration: none; }
-.doors a:hover { background: var(--indigo); color: #fff; }
 .contents-row { margin-top: 2.5rem; padding: 1rem 1.25rem; background: var(--wash); border-radius: 4px; }
 .contents-row h2 { font-size: 1.2rem; }
 .contents-row ul { display: flex; flex-wrap: wrap; gap: 0 1.5rem; list-style: none; padding: 0; margin-top: 0.3rem; }
@@ -223,6 +196,14 @@ section[id] { scroll-margin-top: 1rem; }
 .cloth.east { color: var(--ink); }
 .cloth span { font: 700 1.05rem/1.3 var(--serif); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 7; overflow: hidden; align-self: start; }
 .gap-top { margin-top: 2.5rem; }
+/* Which books to show */
+.tabs { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; margin-top: 1.75rem; border-bottom: 1px solid var(--line); }
+.tabs button { padding: 0.6rem 0; margin-bottom: -1px; border: 0; border-bottom: 3px solid transparent; background: none; color: var(--indigo); cursor: pointer; }
+.tabs button[aria-pressed='true'] { border-color: var(--indigo); color: var(--ink); font-weight: 700; }
+.book-grid .read { display: block; margin-top: 0.6rem; text-align: center; color: #fff; }
+.button.big { font-size: 1.15rem; padding: 0.75rem 1.75rem; }
+.notice.slim { margin-top: 1.25rem; }
+
 /* A book's own page */
 .book-top { display: grid; grid-template-columns: 13rem minmax(0, 44rem); gap: 2.5rem; margin-top: 1rem; align-items: start; }
 .book-top h1 { overflow-wrap: anywhere; }
@@ -249,9 +230,6 @@ section[id] { scroll-margin-top: 1rem; }
   .nav a.active { font-weight: 700; border-color: var(--line); }
   .nav-end { flex-direction: column; gap: 0; margin: 0; }
   main.wrap { padding-block: 1.75rem 3.5rem; }
-  .shelves { --height: 11.5rem; gap: 1.75rem; }
-  .shelf a { width: calc(1.45rem + min(var(--items), 45) * 0.11rem); }
-  .shelf a span { font-size: 0.9rem; }
   .rows > li { grid-template-columns: minmax(0, 1fr); }
   .dates > li { grid-template-columns: minmax(0, 1fr); }
   .dates > li > div { border: 0; padding: 0; }
@@ -260,17 +238,17 @@ section[id] { scroll-margin-top: 1rem; }
   .countries, .country-top { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; }
   .map-box { position: static; }
   .country-top .map { max-width: 16rem; }
-  .book-top { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
-  .book-top .cover { width: 9rem; }
+  .book-top { grid-template-columns: 5.5rem minmax(0, 1fr); gap: 1rem; }
+  .book-top h1 { font-size: 1.6rem; }
+  .book-top .cloth { padding: 0.5rem; }
+  .book-top .cloth span { font-size: 0.8rem; }
+  .home-books li:nth-child(n+7) { display: none; }
+  .home-top { grid-template-columns: minmax(0, 1fr); }
+  .home-map { justify-self: center; max-width: 22rem; }
   .filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
   .filters label { min-width: 0; }
-  .doors { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; }
-  .doors a { padding-inline: 0.8rem; }
-  .facts, .fact-group .facts { grid-template-columns: minmax(0, 1fr); gap: 0; }
+      .facts, .fact-group .facts { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .facts dd { margin-bottom: 0.6rem; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .shelf a { transition: none; }
 }
 
 .google { margin: 1.5rem 0; max-width: 320px; }

@@ -35,7 +35,8 @@ export interface Book extends BookCard { id: number; url: string; context: strin
 export const CATALOGUE_ACCESS = ['read', 'borrow', 'find'] as const;
 export type CatalogueAccess = (typeof CATALOGUE_ACCESS)[number];
 export interface CatalogueBook { key: string; title: string; author: string; year: number | null; cover: number | null; access: CatalogueAccess; languages: string[] }
-export interface CatalogueBookPage extends CatalogueBook { countries: (CountryRef & { total: number })[]; byWriter: CatalogueBook[]; similar: CatalogueBook[] }
+/** scan: where the pages are on the Internet Archive. Null when nobody has looked yet. */
+export interface CatalogueBookPage extends CatalogueBook { scan: string | null; countries: (CountryRef & { total: number })[]; byWriter: CatalogueBook[]; similar: CatalogueBook[] }
 /** What the server found on Open Library by itself. */
 export interface CatalogueNews { added: number; checkedAt: string | null }
 export interface CataloguePage { total: number; page: number; pages: number; books: CatalogueBook[] }
@@ -55,4 +56,4 @@ export interface Config { googleClientId: string | null }
 export type Status = 'pending' | 'published' | 'rejected' | 'hidden';
 export interface Contribution extends Entry { status: Status; reviewNote: string | null; createdAt: string; contributorEmail?: string }
 export interface Report { id: number; message: string; contact: string | null; createdAt: string; entry: { slug: string; title: string; status: Status } | null; entryId: number | null; page: string }
-export interface Home { countries: CountryCard[]; counts: { countries: number; entries: number; books: number; events: number; readable: number } }
+export interface Home { countries: CountryCard[]; books: CatalogueBook[]; kingdoms: EntryCard[]; today: EntryCard[]; counts: { countries: number; entries: number; books: number; events: number; readable: number } }

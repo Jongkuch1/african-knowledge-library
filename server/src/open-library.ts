@@ -79,27 +79,71 @@ async function getJson<T>(url: string): Promise<T> {
 
 const longWords = (text: string): string[] => fold(text).toLowerCase().match(/\p{L}{4,}/gu) ?? [];
 
-/** Open Library sometimes points at the wrong scan, or at one that is only lent out. Ask the Internet Archive what it really is. */
-async function isFreeCopy(scan: string, title: string): Promise<boolean> {
-  const { result } = await getJson<{ result?: Record<string, string | string[]> }>(`https://archive.org/metadata/${scan}/metadata`);
-  if (!result || result['access-restricted-item'] === 'true' || result.mediatype !== 'texts') return false;
-  const words = longWords(title);
-  const scanTitle = longWords([result.title ?? ''].flat().join(' '));
-  return words.length === 0 || words.some((w) => scanTitle.includes(w));
+interface ScanDoc { key: string; ia?: string[]; editions?: { docs: { ebook_access?: string; ia?: string[] }[] } }
+interface Item { identifier: string; title?: string | string[]; mediatype?: string; 'access-restricted-item'?: string; year?: string | number; licenseurl?: string; 'possible-copyright-status'?: string }
+
+/** Books printed before this year are out of copyright in the United States, where the Internet Archive is. */
+const OUT_OF_COPYRIGHT = new Date().getFullYear() - 95;
+
+/** Free to open on our pages: old enough, or its publisher gave it an open licence. Some newer books are online there by mistake. */
+function mayShow(item: Item, year: number | null): boolean {
+  if (item.mediatype !== 'texts' || item['access-restricted-item'] === 'true') return false;
+  if ((year !== null && year < OUT_OF_COPYRIGHT) || Number(item.year ?? 9999) < OUT_OF_COPYRIGHT) return true;
+  return /creativecommons\.org\/(licenses|publicdomain)/.test(item.licenseurl ?? '') || item['possible-copyright-status'] === 'NOT_IN_COPYRIGHT';
 }
 
-/** The free scan of a book on the Internet Archive, or null when it has none. */
-export async function findScan(key: string, title: string): Promise<string | null> {
-  const params = new URLSearchParams({
-    q: `key:/works/${key} AND ebook_access:public`, limit: '1', fields: 'key,ia,editions,editions.ebook_access,editions.ia',
+/**
+ * Google's scans are named after the book, without small words and accents: "onveldtinsevent00warrgoog" is On the Veldt in the Seventies.
+ * Some were filed under another book's title, and the name gives those away.
+ */
+function namedAfter(id: string, title: string): boolean {
+  if (!id.endsWith('goog')) return true;
+  const letters = fold(title).toLowerCase().replace(/[^a-z]/g, '').slice(0, 30);
+  let at = 0;
+  for (const letter of /^[a-z]*/.exec(id)![0].slice(0, Math.min(6, letters.length))) {
+    at = letters.indexOf(letter, at) + 1;
+    if (at === 0) return false;
+  }
+  return true;
+}
+
+/**
+ * Find the free scan of each book on the Internet Archive. Open Library sometimes points at the wrong scan, or at one that is only
+ * lent out, so ask the Internet Archive what each one really is. Books without a free scan are not in the answer.
+ */
+export async function findScans(books: { key: string; title: string; year: number | null }[]): Promise<Map<string, string>> {
+  const works = new URLSearchParams({
+    q: `key:(${books.map((b) => `"/works/${b.key}"`).join(' OR ')}) AND ebook_access:public`,
+    limit: String(books.length), fields: 'key,ia,editions,editions.ebook_access,editions.ia',
   });
-  const { docs } = await getJson<{ docs: { ia?: string[]; editions?: { docs: { ebook_access?: string; ia?: string[] }[] } }[] }>(`https://openlibrary.org/search.json?${params}`);
-  const editions = docs[0]?.editions?.docs.filter((e) => e.ebook_access === 'public').flatMap((e) => e.ia ?? []) ?? [];
-  // Newer names with four zeros, "bwb_" or "isbn_" are mostly books on loan, so they come last.
-  const rest = (docs[0]?.ia ?? []).toSorted((a, b) => Number(/0000|^bwb_|^isbn_/.test(a)) - Number(/0000|^bwb_|^isbn_/.test(b)));
-  const candidates = [...new Set([...editions, ...rest])].filter((id) => /^[\w.-]+$/.test(id)).slice(0, 8);
-  const free = await Promise.all(candidates.map((id) => isFreeCopy(id, title)));
-  return candidates.find((_, at) => free[at]) ?? null;
+  const { docs } = await getJson<{ docs: ScanDoc[] }>(`https://openlibrary.org/search.json?${works}`);
+  const candidates = new Map(docs.map((d) => {
+    const editions = d.editions?.docs.filter((e) => e.ebook_access === 'public').flatMap((e) => e.ia ?? []) ?? [];
+    // Newer names with four zeros, "bwb_" or "isbn_" are mostly books on loan, so they come last.
+    const rest = (d.ia ?? []).toSorted((a, b) => Number(/0000|^bwb_|^isbn_/.test(a)) - Number(/0000|^bwb_|^isbn_/.test(b)));
+    return [d.key.replace('/works/', ''), [...new Set([...editions, ...rest])].filter((id) => /^[A-Za-z0-9][\w.-]*$/.test(id)).slice(0, 12)] as const;
+  }));
+  const ids = [...new Set([...candidates.values()].flat())];
+  const items = new Map<string, Item>();
+  for (let start = 0; start < ids.length; start += 40) {
+    const some = ids.slice(start, start + 40);
+    const params = new URLSearchParams({ q: `identifier:(${some.map((id) => `"${id}"`).join(' OR ')})`, rows: '100', output: 'json' });
+    for (const f of ['identifier', 'title', 'mediatype', 'access-restricted-item', 'year', 'licenseurl', 'possible-copyright-status']) params.append('fl[]', f);
+    const found = await getJson<{ response: { docs: Item[] } }>(`https://archive.org/advancedsearch.php?${params}`);
+    for (const item of found.response.docs) items.set(item.identifier, item);
+  }
+  const scans = new Map<string, string>();
+  for (const { key, title, year } of books) {
+    const words = longWords(title);
+    const scan = candidates.get(key)?.find((id) => {
+      const item = items.get(id);
+      if (!item || !mayShow(item, year) || !namedAfter(id, title)) return false;
+      const scanTitle = longWords([item.title ?? ''].flat().join(' '));
+      return words.length === 0 || words.some((w) => scanTitle.includes(w));
+    });
+    if (scan) scans.set(key, scan);
+  }
+  return scans;
 }
 
 const quote = (words: string) => `"${words.replaceAll('"', '')}"`;
@@ -143,6 +187,6 @@ export function toRow(doc: Doc, iso: string | null, about: 0 | 1): CatalogueRow 
   const author = authors.length > 3 ? `${authors.slice(0, 3).join(', ')} and others` : authors.join(', ');
   return [
     doc.key.replace('/works/', ''), doc.title.trim().slice(0, 240), author.slice(0, 200), year, doc.cover_i && doc.cover_i > 0 ? doc.cover_i : null,
-    access, isAfrican(authors) ? 1 : 0, about, doc.edition_count ?? 1, (doc.language ?? []).slice(0, 12), iso ? [iso] : [],
+    access, isAfrican(authors) ? 1 : 0, about, doc.edition_count ?? 1, (doc.language ?? []).slice(0, 12), iso ? [iso] : [], null,
   ];
 }

@@ -4,7 +4,7 @@ import { existsSync } from 'node:fs';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { gzipSync } from 'node:zlib';
 import type { CatalogueRow } from '../server/src/catalogue.ts';
-import { ask, countryQueries, GENERAL_QUERY, PAGE, SUBJECTS, toRow, type Doc } from '../server/src/open-library.ts';
+import { ask, countryQueries, findScans, GENERAL_QUERY, PAGE, SUBJECTS, toRow, type Doc } from '../server/src/open-library.ts';
 import { fold } from '../server/src/text.ts';
 
 const CACHE = new URL('../.cache/open-library/', import.meta.url);
@@ -56,5 +56,28 @@ for (const row of found.values()) {
   unique.set(id, keep);
 }
 const rows = [...unique.values()].sort((a, b) => (a[0] < b[0] ? -1 : 1));
+
+// Look for the free scan of every book marked free. The ones without a free copy are only lent.
+const free = rows.filter((r) => r[5] === 'read');
+async function addScans(start: number) {
+  const some = free.slice(start, start + 40);
+  const file = new URL(`scans-${some[0]![0]}-${some.length}.json`, CACHE);
+  for (let attempt = 1; !existsSync(file); attempt++) {
+    try {
+      await writeFile(file, JSON.stringify([...await findScans(some.map((r) => ({ key: r[0], title: r[1], year: r[3] })))]));
+    } catch (error) {
+      if (attempt === 10) throw error;
+    }
+  }
+  const scans = new Map<string, string>(JSON.parse(await readFile(file, 'utf8')));
+  for (const row of some) {
+    row[11] = scans.get(row[0]) ?? '';
+    if (row[11] === '') row[5] = 'borrow';
+  }
+}
+const starts = Array.from({ length: Math.ceil(free.length / 40) }, (_, i) => i * 40);
+await Promise.all([1, 2, 3].map(async () => {
+  for (let start = starts.shift(); start !== undefined; start = starts.shift()) await addScans(start);
+}));
 await writeFile(new URL('../content/catalogue.ndjson.gz', import.meta.url), gzipSync(rows.map((r) => JSON.stringify(r)).join('\n'), { level: 9 }));
 console.log(`Saved ${rows.length} books. ${rows.filter((r) => r[4]).length} have a cover, ${rows.filter((r) => r[5] === 'read').length} are free to read, ${rows.filter((r) => r[5] === 'borrow').length} can be borrowed online, ${rows.filter((r) => r[6]).length} are by writers on our list.`);
