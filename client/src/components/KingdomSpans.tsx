@@ -4,7 +4,7 @@ import type { CountryCard, EntryCard } from '../../../shared/types.ts';
 import { formatSpan, REGION_CLASS } from '../format.ts';
 
 const FROM = -1100;
-const TO = 2026;
+const TO = new Date().getFullYear();
 const place = (year: number) => ((Math.max(FROM, Math.min(TO, year)) - FROM) / (TO - FROM)) * 100;
 
 /** Each kingdom as a bar on one time line, so you can see which ones stood at the same time. */

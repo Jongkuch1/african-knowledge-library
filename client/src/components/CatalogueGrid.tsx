@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link } from 'react-router';
 import type { CatalogueAccess, CatalogueBook, CataloguePage } from '../../../shared/types.ts';
 import { api, useApi } from '../api.ts';
+import { outOfCopyright } from '../format.ts';
 
 const HOW: Record<CatalogueAccess, string> = { read: '', borrow: 'In copyright', find: 'In libraries only' };
 const SPINES = ['north', 'west', 'central', 'east', 'south'];
@@ -47,7 +48,7 @@ export default function CatalogueGrid({ books, heading: Heading = 'h2' }: { book
             <Heading>{b.title}</Heading>
           </Link>
           <p>{b.author}</p>
-          <p className="small">{[b.year, b.access === 'borrow' && b.year !== null && b.year < 1931 ? 'On loan elsewhere' : HOW[b.access]].filter(Boolean).join('. ')}</p>
+          <p className="small">{[b.year, b.access === 'borrow' && outOfCopyright(b.year) ? 'On loan elsewhere' : HOW[b.access]].filter(Boolean).join('. ')}</p>
           {b.access === 'read' && <Link className="button read" to={`/books/catalogue/${b.key}/read`} aria-label={`Read ${b.title}`}>Read</Link>}
         </li>
       ))}

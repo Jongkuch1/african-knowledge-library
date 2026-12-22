@@ -4,7 +4,7 @@ import type { CatalogueBookPage } from '../../../shared/types.ts';
 import { api, useApi } from '../api.ts';
 import CatalogueGrid, { Cover, usePictures } from '../components/CatalogueGrid.tsx';
 import { Load } from '../components/common.tsx';
-import { LANGUAGES } from '../format.ts';
+import { LANGUAGES, outOfCopyright } from '../format.ts';
 
 function CataloguePage({ book: b }: { book: CatalogueBookPage }) {
   // Ask for the words now, so the server has them ready when the reader presses the button.
@@ -24,7 +24,7 @@ function CataloguePage({ book: b }: { book: CatalogueBookPage }) {
           <p className="lead">{b.author}</p>
           {!b.ours && b.access === 'read' && <p className="actions"><Link className="button big" to={`/books/catalogue/${b.key}/read`}>Read this book</Link></p>}
           {b.ours && <p className="actions"><Link className="button big" to={`/books/${b.ours}/read/1`}>Read this book</Link></p>}
-          {!b.ours && b.access === 'borrow' && <p className="notice slim">{b.year !== null && b.year < 1931 ? "We couldn't find a free copy that opens here." : "You can't read this one here because it's still in copyright."} The Internet Archive may lend it free with an account. <a href={`https://openlibrary.org/works/${b.key}`} rel="noopener">Look there</a></p>}
+          {!b.ours && b.access === 'borrow' && <p className="notice slim">{outOfCopyright(b.year) ? "We couldn't find a free copy that opens here." : "You can't read this one here because it's still in copyright."} The Internet Archive may lend it free with an account. <a href={`https://openlibrary.org/works/${b.key}`} rel="noopener">Look there</a></p>}
           {!b.ours && b.access === 'find' && <p className="notice slim">There's no free copy of this one online. Ask a library or a bookshop for it.</p>}
           <dl className="facts">
             {b.year !== null && <><dt>First published</dt><dd>{b.year}</dd></>}

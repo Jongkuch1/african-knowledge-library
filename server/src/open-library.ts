@@ -83,14 +83,14 @@ const longWords = (text: string): string[] => fold(text).toLowerCase().match(/\p
 interface ScanDoc { key: string; ia?: string[]; editions?: { docs: { ebook_access?: string; ia?: string[] }[] } }
 interface Item { identifier: string; title?: string | string[]; mediatype?: string; 'access-restricted-item'?: string; year?: string | number; licenseurl?: string; 'possible-copyright-status'?: string; format?: string[] }
 
-/** Books printed before this year are out of copyright in the United States, where the Internet Archive is. */
-const OUT_OF_COPYRIGHT = new Date().getFullYear() - 95;
+/** Books are out of copyright in the United States, where the Internet Archive is, after 95 years. Worked out each time, so a new year needs no restart. */
+const outOfCopyright = (year: number) => year < new Date().getFullYear() - 95;
 
 /** Free to open on our pages: old enough, or its publisher gave it an open licence. Some newer books are online there by mistake. */
 function mayShow(item: Item, year: number | null): boolean {
   // Without scan data there are no pictures of the pages, only files to download.
   if (item.mediatype !== 'texts' || !item.format?.some((f) => f.includes('Scandata')) || item['access-restricted-item'] === 'true') return false;
-  if ((year !== null && year < OUT_OF_COPYRIGHT) || Number(item.year ?? 9999) < OUT_OF_COPYRIGHT) return true;
+  if ((year !== null && outOfCopyright(year)) || outOfCopyright(Number(item.year ?? 9999))) return true;
   return /creativecommons\.org\/(licenses|publicdomain)/.test(item.licenseurl ?? '') || item['possible-copyright-status'] === 'NOT_IN_COPYRIGHT';
 }
 

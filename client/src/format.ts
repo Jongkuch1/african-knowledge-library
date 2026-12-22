@@ -13,6 +13,9 @@ export const ACCESS_LABEL: Record<Access, string> = {
   'library-only': 'In copyright, find it in a library or shop',
 };
 
+/** United States copyright on a published book ends after 95 years, so another year of books is freed every 1 January. */
+export const outOfCopyright = (year: number | null): boolean => year !== null && year < new Date().getFullYear() - 95;
+
 export function formatYear(year: number): string {
   if (year <= -10000) return `About ${(-year).toLocaleString('en')} years ago`;
   return year < 0 ? `${-year} BC` : String(year);
