@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { Link, NavLink, Outlet, ScrollRestoration, useLocation, useNavigate } from 'react-router';
+import { api } from '../api.ts';
 import { useUser } from '../user.tsx';
 
 const NAV = [
@@ -28,7 +29,9 @@ function SearchForm() {
 }
 
 export default function Layout() {
-  const { user, ready } = useUser();
+  const { user, ready, setUser } = useUser();
+  const navigate = useNavigate();
+  const [logOutError, setLogOutError] = useState('');
   const { pathname } = useLocation();
   const [open, setOpen] = useState(false);
   const main = useRef<HTMLElement>(null);
@@ -40,6 +43,18 @@ export default function Layout() {
     if (first.current) first.current = false;
     else main.current?.focus({ preventScroll: true });
   }, [pathname]);
+
+  async function logOut() {
+    setLogOutError('');
+    try {
+      await api('/logout', { method: 'POST' });
+      setUser(null);
+      setOpen(false);
+      navigate('/');
+    } catch (e) {
+      setLogOutError((e as Error).message);
+    }
+  }
 
   return (
     <>
@@ -59,8 +74,10 @@ export default function Layout() {
               <NavLink to="/contribute">Contribute</NavLink>
               {user?.role === 'admin' && <NavLink to="/editors">Review</NavLink>}
               <NavLink to="/account">{!ready || user ? 'My library' : 'Log in'}</NavLink>
+              {user && <button type="button" className="nav-button" onClick={logOut}>Log out</button>}
             </span>
           </nav>
+          {logOutError && <p role="alert" className="error">{logOutError}</p>}
         </div>
       </header>
       <main id="main" ref={main} tabIndex={-1} className="wrap">
