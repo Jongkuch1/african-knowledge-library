@@ -34,11 +34,12 @@ It runs on Render's free plan, so the first visit after a quiet spell can take a
 | Community knowledge | 18 |
 | Events that touched many countries | 10 |
 | Books chosen and described by us | 37, of which 20 can be read in full on the site |
-| Book catalogue | 176,703 published books from Open Library |
+| Book catalogue | 176,701 published books from Open Library, and more as the server finds them |
 
 ## Features
 
-- **A catalogue of 176,703 published books** about Africa and its 54 countries, with covers. Search it by title, writer or subject, or filter by country, language and whether you can read the book free online. Each one opens on Open Library.
+- **A catalogue of 176,701 published books** about Africa and its 54 countries, with covers. Search it by title, writer or subject, or filter by country, language and whether you can read the book free online. Each one opens on Open Library.
+- **It fetches books by itself.** While the server is awake it asks Open Library one small question every 30 seconds, going through the 54 countries, Africa as a whole and a list of African writers. New books go into the catalogue and show under "Just added".
 - **A shelf of countries.** The home page shows one spine per country. The thicker the spine, the more the library holds on that country, so you can see right away which ones need more work.
 - **One timeline** from the first modern humans to this decade, with a filter for each region.
 - **A book reader** for 20 books that are out of copyright, by writers such as Olaudah Equiano, Sol Plaatje and W. E. B. Du Bois. Other books link to a legal copy or to a page about them.
@@ -112,6 +113,7 @@ To work on the website with live reload, keep the server running and start `npm 
 | `DATABASE_SSL` | `true` if the database needs an encrypted connection |
 | `DB_SCHEMA` | Keeps the tables in their own schema when apps share a database |
 | `ADMIN_EMAIL`, `ADMIN_PASSWORD` | Creates the first editor at startup |
+| `FETCH_BOOKS` | `false` stops the server from fetching new books |
 | `PORT` | 3000 by default |
 
 ## Tests and checks
@@ -145,6 +147,7 @@ Everything is JSON under `/api`.
 | `GET /timeline?from=&to=&region=` | All dates in order |
 | `GET /books?topic=&access=&country=&origin=`, `GET /books/:slug`, `GET /books/:slug/chapters/:n` | Books and full texts |
 | `GET /catalogue?q=&country=&access=&language=&writer=&page=` | The book catalogue, 24 books a page |
+| `GET /catalogue/news` | How many books the server added by itself, and when it last looked |
 | `GET /search?q=` | Search |
 | `POST /register`, `POST /login`, `POST /logout`, `GET /me`, `DELETE /me` | Accounts |
 | `GET /saved`, `PUT` and `DELETE /saved/:type/:slug` | Saved pages |

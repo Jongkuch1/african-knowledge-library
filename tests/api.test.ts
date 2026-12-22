@@ -2,10 +2,10 @@ import assert from 'node:assert/strict';
 import { after, before, test } from 'node:test';
 import { createLocalJWKSet, exportJWK, generateKeyPair, SignJWT } from 'jose';
 import request from 'supertest';
-import type { CataloguePage, Contribution, Country, EntryCard, Home, Report, SearchHit, TimelineItem } from '../shared/types.ts';
+import type { CatalogueNews, CataloguePage, Contribution, Country, EntryCard, Home, Report, SearchHit, TimelineItem } from '../shared/types.ts';
 import { createApp } from '../server/src/app.ts';
 import { ensureAdmin } from '../server/src/auth.ts';
-import { seedCatalogue } from '../server/src/catalogue.ts';
+import { fetchBooks, seedCatalogue } from '../server/src/catalogue.ts';
 import { closePool, migrate, query } from '../server/src/db.ts';
 import { useKeys } from '../server/src/google.ts';
 import { seed } from '../server/src/seed.ts';
@@ -77,6 +77,33 @@ test('the book catalogue can be searched, filtered and paged', async () => {
   }
   await visitor.get('/api/catalogue?access=stolen').expect(400);
   await visitor.get('/api/catalogue?page=0').expect(400);
+});
+
+test('the server adds new books from Open Library by itself, once each', async () => {
+  const known = ((await visitor.get('/api/catalogue?country=KE').expect(200)).body as CataloguePage).books[0]!;
+  const asked: string[] = [];
+  const openLibrary = async (q: string) => {
+    asked.push(q);
+    return { n: 4, docs: [
+      { key: '/works/OL1TESTW', title: 'A Brand New Book', author_name: ['Wanjiru, Test'], first_publish_year: 2026, edition_count: 1 },
+      { key: '/works/OL2TESTW', title: known.title, author_name: known.author.split(', '), edition_count: 1 },
+      { key: '/works/OL3TESTW', title: 'No writer named' },
+      { key: '/works/OL4TESTW', title: 'Known Book by Someone, Else Paperback', author_name: ['Someone Else'] },
+    ] };
+  };
+  assert.equal((await fetchBooks(openLibrary)).added, 1);
+  assert.equal((await fetchBooks(openLibrary)).added, 0);
+  assert.notEqual(asked[0], asked[1], 'each visit asks about another topic');
+  const added = (await visitor.get('/api/catalogue?added=new').expect(200)).body as CataloguePage;
+  assert.deepEqual(added.books.map((b) => [b.title, b.author]), [['A Brand New Book', 'Test Wanjiru']]);
+  const news = (await visitor.get('/api/catalogue/news').expect(200)).body as CatalogueNews;
+  assert.equal(news.added, 1);
+  assert.ok(news.checkedAt);
+  await assert.rejects(fetchBooks(async () => { throw new Error('offline'); }), /offline/);
+  // Loading the file again keeps what the server found.
+  await query('UPDATE seed_state SET catalogue_hash = NULL');
+  assert.equal(await seedCatalogue(), true);
+  assert.equal(((await visitor.get('/api/catalogue/news').expect(200)).body as CatalogueNews).added, 1);
 });
 
 test('lists filter by kind, region and country', async () => {

@@ -1,6 +1,6 @@
 import type { FormEvent } from 'react';
 import { Link, useSearchParams } from 'react-router';
-import type { CataloguePage, CountryCard } from '../../../shared/types.ts';
+import type { CatalogueNews, CataloguePage, CountryCard } from '../../../shared/types.ts';
 import { useApi } from '../api.ts';
 import CatalogueGrid from '../components/CatalogueGrid.tsx';
 import { Load } from '../components/common.tsx';
@@ -10,13 +10,14 @@ const LANGUAGES = {
   kin: 'Kinyarwanda', mlg: 'Malagasy', sna: 'Shona', som: 'Somali', sot: 'Sotho', tir: 'Tigrinya', tsn: 'Tswana', wol: 'Wolof', xho: 'Xhosa', yor: 'Yoruba', zul: 'Zulu',
   ger: 'German', ita: 'Italian', spa: 'Spanish',
 };
-const FILTERS = ['q', 'country', 'access', 'language', 'writer', 'page'] as const;
+const FILTERS = ['q', 'country', 'access', 'language', 'writer', 'added', 'page'] as const;
 
 export default function Books() {
   const [params, setParams] = useSearchParams();
   const get = (name: (typeof FILTERS)[number]) => params.get(name) ?? '';
   const asked = new URLSearchParams(FILTERS.flatMap((name) => (get(name) ? [[name, get(name)]] : [])));
   const result = useApi<CataloguePage>(`/catalogue?${asked}`);
+  const news = useApi<CatalogueNews>('/catalogue/news').data;
   const countries = useApi<CountryCard[]>('/countries');
   const country = countries.data?.find((c) => c.iso === get('country'));
 
@@ -46,6 +47,7 @@ export default function Books() {
       <p className="jump">
         <Link to="/books/picks?read=here">Read a full book on this site</Link>
         <Link to="/books/picks">Not sure where to start?</Link>
+        {news && news.added > 0 && <Link to="/books?added=new">Just added ({news.added.toLocaleString('en')})</Link>}
         {country && <Link to={`/countries/${country.slug}`}>About {country.name}</Link>}
       </p>
       <form className="book-search" role="search" onSubmit={search}>
@@ -74,6 +76,7 @@ export default function Books() {
           </select>
         </label>
       </div>
+      {news?.checkedAt && <p className="small">Maktaba looks for new books on Open Library by itself. Last check: {new Date(news.checkedAt).toLocaleString('en-GB', { dateStyle: 'long', timeStyle: 'short' })}.</p>}
       <Load from={result}>
         {({ total, page, pages, books }) => (
           <>

@@ -1,7 +1,7 @@
 import { Router } from 'express';
 import { z } from 'zod';
 import { ACCESS, CATALOGUE_ACCESS, KINDS, REGIONS, type Book, type Chapter, type Country, type Entry, type Home, type SearchHit, type TimelineItem } from '../../../shared/types.ts';
-import { listCatalogue } from '../catalogue.ts';
+import { catalogueNews, listCatalogue } from '../catalogue.ts';
 import { query } from '../db.ts';
 import { HttpError, notFound, param, parse } from '../http.ts';
 import { BOOK_COLUMNS, ENTRY_COLUMNS, listBooks, listCountries, listEntries } from '../queries.ts';
@@ -90,12 +90,16 @@ router.get('/books', async (req, res) => {
 router.get('/catalogue', async (req, res) => {
   const f = parse(z.object({
     q: z.string().max(200, 'Use a shorter search.').default(''), country: iso.optional(), access: z.enum(CATALOGUE_ACCESS).optional(),
-    language: z.string().regex(/^[a-z]{3}$/, 'Unknown language.').optional(), writer: z.literal('african').optional(),
+    language: z.string().regex(/^[a-z]{3}$/, 'Unknown language.').optional(), writer: z.literal('african').optional(), added: z.literal('new').optional(),
     page: z.coerce.number<string>().int().min(1).max(5000).default(1),
   }), req.query);
   const ts = toTsQuery(f.q);
   if (f.q.trim() && !ts) throw new HttpError(400, 'Type a word to search for.');
-  res.json(await listCatalogue({ ts, iso: f.country, access: f.access, language: f.language, african: f.writer ? true : undefined, page: f.page }));
+  res.json(await listCatalogue({ ts, iso: f.country, access: f.access, language: f.language, african: f.writer ? true : undefined, added: f.added !== undefined, page: f.page }));
+});
+
+router.get('/catalogue/news', async (_req, res) => {
+  res.json(await catalogueNews());
 });
 
 router.get('/books/:slug', async (req, res) => {
