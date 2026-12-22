@@ -6,45 +6,212 @@
   "region": "Central Africa",
   "capital": "São Tomé",
   "areaKm2": 964,
-  "population": 220372,
-  "populationNote": "2023 estimate",
-  "languages": "Portuguese",
+  "population": 223561,
+  "populationNote": "2024 estimate",
+  "languages": "Portuguese 98.4% (official), Forro 36.2%, Cabo Verdian 8.5%, French 6.8%, Angolar 6.6%, English 4.9%, Lunguie 1%, other (including sign language) 2.4%; other Portuguese-based Creoles are also spoken (2012)",
   "currency": "Dobra",
   "independenceDate": "1975-07-12",
   "independenceFrom": "Portugal",
-  "summary": "Portuguese sailors reached these empty islands around 1470. Enslaved Africans were brought to grow sugar, and later coffee and cocoa. In 1595 a man called Amador led one of the largest slave revolts of its time. The country became a multi-party democracy in 1990.",
+  "summary": "São Tomé and Príncipe is a pair of green volcanic islands in the Gulf of Guinea, the second smallest country in Africa. The islands were empty until the Portuguese brought enslaved people to grow sugar. A century ago they were the world's biggest cocoa producer.",
+  "sections": [
+    {
+      "heading": "Settlement, sugar and slavery",
+      "text": "Portuguese ships found the islands around 1470. Among the first settlers were convicts and about 2,000 Jewish children taken from their parents. Enslaved Africans were brought from the mainland to work the sugar mills. In 1595 thousands of them rose up, burned mills and nearly took the island. Coffee and cocoa came in the 1800s."
+    },
+    {
+      "heading": "Forced labour and independence",
+      "text": "Portugal ended slavery in the 1870s, but workers brought from Angola, Mozambique and Cabo Verde lived in much the same way. British chocolate makers stopped buying the islands' cocoa over it in 1909. In February 1953 colonial forces killed many people in Batepá, and the date is still marked every year. Independence came on 12 July 1975."
+    },
+    {
+      "heading": "Since independence",
+      "text": "Manuel Pinto da Costa led a one-party state. A new constitution in 1990 brought free elections the next year. Presidents and prime ministers from rival parties often have to share power, and there have been short coups that ended without bloodshed. Creditors cancelled about 90 percent of the foreign debt in 2007."
+    },
+    {
+      "heading": "Languages and stage",
+      "text": "Portuguese is spoken by nearly everyone, beside creoles such as Forro and Angolar. People eat calulu, a slow stew of fish or meat with greens and palm oil. In the Tchiloli, whole neighbourhoods put on masks and act out a story about Charlemagne that came from Portugal in the 1500s and has been made their own."
+    }
+  ],
   "events": [
     {
       "year": 1470,
-      "title": "Portuguese arrival",
-      "text": "João de Santarém and Pedro Escobar reach the islands around this date."
+      "title": "The Portuguese find the islands",
+      "text": "Nobody is living there."
+    },
+    {
+      "year": 1493,
+      "title": "First lasting settlement",
+      "text": "Álvaro Caminha brings settlers to São Tomé."
     },
     {
       "year": 1595,
-      "title": "Amador's revolt",
-      "text": "Amador leads thousands of enslaved people against the planters."
+      "title": "A great revolt",
+      "text": "Around 5,000 enslaved people led by Amador attack the plantations."
+    },
+    {
+      "year": 1822,
+      "title": "Cocoa arrives",
+      "text": "It later makes the islands the world's top producer."
+    },
+    {
+      "year": 1909,
+      "title": "Cocoa boycott",
+      "text": "British firms refuse to buy because of forced labour."
     },
     {
       "year": 1953,
       "title": "Batepá massacre",
-      "text": "Colonial troops and landowners kill many Forros who refuse plantation labour."
+      "text": "Colonial forces kill islanders who refuse plantation work."
     },
     {
       "year": 1975,
       "title": "Independence",
-      "text": "The country becomes independent on 12 July 1975."
-    }
-  ],
-  "sources": [
-    {
-      "title": "São Tomé and Príncipe",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/São_Tomé_and_Príncipe"
+      "text": "The islands become independent on 12 July."
     },
     {
-      "title": "History of São Tomé and Príncipe",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_São_Tomé_and_Príncipe"
+      "year": 1991,
+      "title": "First free elections",
+      "text": "Miguel Trovoada becomes president."
+    },
+    {
+      "year": 2003,
+      "title": "A short coup",
+      "text": "Soldiers take over for a week and then hand power back."
+    },
+    {
+      "year": 2026,
+      "title": "MLSTP wins parliament",
+      "text": "It takes 24 of the 55 seats, one more than its rival the ADI, and has no majority."
+    }
+  ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Pico de Sao Tome, 2,024 m"
+        },
+        {
+          "label": "Land",
+          "value": "Volcanic, mountainous"
+        },
+        {
+          "label": "Climate",
+          "value": "Tropical; hot, humid; one rainy season (October to May)"
+        },
+        {
+          "label": "Coast",
+          "value": "209 km"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Fish, hydropower"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Mestico, Angolares (descendants of Angolan slaves), Forros (descendants of freed slaves), Servicais (contract laborers from Angola, Mozambique, and Cabo Verde), Tongas (children of servicais born on the islands), Europeans (primarily Portuguese), Asians (mostly Chinese)"
+        },
+        {
+          "label": "Religions",
+          "value": "Catholic 55.7%, Adventist 4.1%, Assembly of God 3.4%, New Apostolic 2.9%, Mana 2.3%, Universal Kingdom of God 2%, Jehovah's Witness 1.2%, other 6.2%, none 21.2%, unspecified 1% (2012)"
+        },
+        {
+          "label": "Median age",
+          "value": "21.2 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "67.7 years (2024)"
+        },
+        {
+          "label": "People who can read",
+          "value": "87.4% (2019)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "76.4% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Sao Tome (capital) 80,000 (2018)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Plantains, oil palm fruit, taro, bananas, fruits, cocoa beans, yams, coconuts, cassava, vegetables (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Light construction, textiles, soap, beer, fish processing, timber"
+        },
+        {
+          "label": "Main exports",
+          "value": "Crude petroleum, cocoa beans, vehicle parts/accessories, palm oil, aircraft parts (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "78% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "62% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "Sao Tome was named after Saint Thomas the Apostle by the Portuguese who reached the island on 21 December 1470 (or 1471), the saint's feast day; Principe is a shortening of the original Portuguese name of \"Ilha do Principe\" (Isle of the Prince), referring to Prince Alphonso of Portugal"
+        },
+        {
+          "label": "The capital's name",
+          "value": "Named after Saint Thomas the Apostle by the Portuguese, who reached the island on 21 December 1470 (or 1471), the saint's feast day"
+        },
+        {
+          "label": "National day",
+          "value": "Independence Day, 12 July (1975)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"Independencia total\" (Total Independence)"
+        },
+        {
+          "label": "National symbol",
+          "value": "Palm tree"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 0,
+    "sites": []
+  },
+  "sources": [
+    {
+      "title": "São Tomé and Príncipe country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.co.uk/news/world-africa-14093493"
+    },
+    {
+      "title": "São Tomé and Príncipe, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/tp.json"
+    },
+    {
+      "title": "São Tomé e Príncipe: resultados definitivos confirmam MLSTP vencedor",
+      "publisher": "RFI",
+      "url": "https://www.rfi.fr/pt/%C3%A1frica-lus%C3%B3fona/20261006-s%C3%A3o-tom%C3%A9-e-pr%C3%ADncipe-resultados-definitivos-confirmam-mlstp-vencedor"
     }
   ]
 }

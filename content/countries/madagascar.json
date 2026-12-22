@@ -5,46 +5,241 @@
   "officialName": "Republic of Madagascar",
   "region": "Eastern Africa",
   "capital": "Antananarivo",
-  "areaKm2": 592796,
-  "population": 31964956,
-  "populationNote": "2024 estimate",
-  "languages": "Malagasy, French",
+  "areaKm2": 587041,
+  "population": 31345040,
+  "populationNote": "2025 estimate",
+  "languages": "Malagasy (official) 99.9%, French (official) 23.6%, English 8.2%, other 0.6% (2018)",
   "currency": "Ariary",
   "independenceDate": "1960-06-26",
   "independenceFrom": "France",
-  "summary": "Madagascar split from Africa and then from India long before people existed, so more than 90% of its wildlife is found nowhere else. The Malagasy language is related to languages of Southeast Asia. The Merina kingdom united most of the island in the 19th century before France made it a colony in 1896.",
+  "summary": "Madagascar is the fourth largest island in the world. People reached it late, and the first large groups came by sea from what is now Indonesia. Most of its plants and animals live nowhere else.",
+  "sections": [
+    {
+      "heading": "Before colonial rule",
+      "text": "Settlers from Southeast Asia arrived between about AD 350 and 550, and others came later from Africa, Arabia and India. The Malagasy language grew from the speech of those first sailors. The Merina kingdom, founded in the central highlands in the 16th century, had most of the island under its rule in the 19th. Queen Ranavalona I pushed out missionaries and foreign traders to keep it free."
+    },
+    {
+      "heading": "French rule and independence",
+      "text": "France attacked in 1883 and again in 1895, shelling the capital until Queen Ranavalona III gave in. The island was made a colony in 1896 and the royal family was sent away. A rising in 1947 was crushed. Estimates of the Malagasy dead run from 11,000 to 100,000. Independence came on 26 June 1960."
+    },
+    {
+      "heading": "Since independence",
+      "text": "Didier Ratsiraka ran a socialist state from 1975 and led the country for most of the next 26 years. Disputed elections and street protests have brought down several leaders since then. In 2009 the army handed power to Andry Rajoelina, who later won elections in 2018 and 2023. He fled in October 2025 after weeks of protests led by young people, and Colonel Michael Randrianirina took over."
+    },
+    {
+      "heading": "Food and customs",
+      "text": "Rice is the centre of every meal, with a small dish of meat, fish, beans or greens called laoka beside it. Families honour their ancestors above almost everything. In the highlands some hold a famadihana, when the dead are taken from the tomb, wrapped in new silk and danced with before going back. Zafimaniry woodcarving from the eastern forests is on UNESCO's heritage list."
+    }
+  ],
   "events": [
+    {
+      "year": 400,
+      "title": "First large settlements",
+      "text": "People from Southeast Asia arrive between about 350 and 550."
+    },
+    {
+      "year": 1000,
+      "title": "New arrivals from Africa",
+      "text": "Bantu-speaking migrants cross the channel."
+    },
     {
       "year": 1540,
       "title": "Merina kingdom",
-      "text": "The highland kingdom begins around this time."
+      "text": "A state grows in the central highlands."
+    },
+    {
+      "year": 1828,
+      "title": "Ranavalona I becomes queen",
+      "text": "She rules for 33 years and limits foreign influence."
+    },
+    {
+      "year": 1883,
+      "title": "French invasion",
+      "text": "The first war with France begins."
     },
     {
       "year": 1896,
       "title": "French colony",
-      "text": "France annexes the island on 6 August 1896."
+      "text": "The monarchy is ended soon after."
     },
     {
       "year": 1947,
       "title": "Uprising",
-      "text": "Malagasy nationalists revolt against France, and many thousands are killed."
+      "text": "France crushes a revolt, and tens of thousands may have died."
     },
     {
       "year": 1960,
       "title": "Independence",
-      "text": "Madagascar becomes independent on 26 June 1960."
-    }
-  ],
-  "sources": [
-    {
-      "title": "Madagascar",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Madagascar"
+      "text": "Madagascar becomes independent on 26 June."
     },
     {
-      "title": "History of Madagascar",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Madagascar"
+      "year": 1975,
+      "title": "Ratsiraka in power",
+      "text": "A socialist government takes over."
+    },
+    {
+      "year": 2009,
+      "title": "Change by force",
+      "text": "Marc Ravalomanana steps down under pressure from the army."
+    },
+    {
+      "year": 2013,
+      "title": "Elections return",
+      "text": "A vote ends the crisis that began in 2009."
+    },
+    {
+      "year": 2025,
+      "title": "Youth protests and a coup",
+      "text": "Protests over water and power cuts begin in September. In October Rajoelina flees, and Colonel Michael Randrianirina becomes president."
+    }
+  ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Maromokotro, 2,876 m"
+        },
+        {
+          "label": "Land",
+          "value": "Narrow coastal plain, high plateau and mountains in centre"
+        },
+        {
+          "label": "Climate",
+          "value": "Tropical along coast, temperate inland, arid in south"
+        },
+        {
+          "label": "Coast",
+          "value": "4,828 km"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Graphite, chromite, coal, bauxite, rare earth elements, salt, quartz, tar sands, semiprecious stones, mica, fish, hydropower"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Malayo-Indonesian (Merina and related Betsileo), Cotiers (mixed African, Malayo-Indonesian, and Arab ancestry, Betsimisaraka, Tsimihety, Antaisaka, Sakalava), French, Indian, Creole, Comoran"
+        },
+        {
+          "label": "Religions",
+          "value": "Church of Jesus Christ in Madagascar/Malagasy Lutheran Church/Anglican Church 34%, Roman Catholic 32.3%, other Christian 8.1%, traditional/Traditional religions 1.7%, Muslim 1.4%, other 0.6%, none 21.9% (2021)"
+        },
+        {
+          "label": "Median age",
+          "value": "20.5 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "68.8 years (2024)"
+        },
+        {
+          "label": "People who can read",
+          "value": "74.7% (2021)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "40.6% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Antananarivo (capital) 3.872 million (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Rice, sugarcane, cassava, sweet potatoes, milk, bananas, vegetables, mangoes/guavas, maize, potatoes (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Meat processing, seafood, soap, beer, leather, sugar, textiles, glassware, cement, automobile assembly plant, paper, petroleum, tourism, mining"
+        },
+        {
+          "label": "Main exports",
+          "value": "Garments, nickel, vanilla, cloves, gold (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "36.1% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "20% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "A variant of the name was first used by 13th-century Venetian explorer Marco Polo when he confused the island with the Somali port of Mogadishu; the transliteration was later adopted as the official name"
+        },
+        {
+          "label": "The capital's name",
+          "value": "The name means \"City of the Thousand,\" from the Malagasy an, (a prefix denoting a place name), tanana (town), and arivo (thousand); in the 17th century, King Adrianjaka named the original fortress after the 1,000 soldiers stationed there"
+        },
+        {
+          "label": "National day",
+          "value": "Independence Day, 26 June (1960)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"Ry Tanindraza nay malala o\" (O Our Beloved Fatherland)"
+        },
+        {
+          "label": "National symbol",
+          "value": "Traveller's palm (ravenala), zebu"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 3,
+    "sites": [
+      {
+        "name": "Tsingy de Bemaraha Strict Nature Reserve",
+        "kind": "natural"
+      },
+      {
+        "name": "Ambohimanga Royal Hill",
+        "kind": "cultural"
+      },
+      {
+        "name": "Atsinanana Rainforests",
+        "kind": "natural"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Madagascar country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-13861843"
+    },
+    {
+      "title": "Madagascar, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/ma.json"
+    },
+    {
+      "title": "Culture of Madagascar",
+      "publisher": "Countries and Their Cultures",
+      "url": "https://www.everyculture.com/Ja-Ma/Madagascar.html"
+    },
+    {
+      "title": "How Madagascar's Gen Z revolution turned into a military takeover",
+      "publisher": "The Economist",
+      "url": "https://www.economist.com/interactive/1843/2026/01/23/how-madagascars-gen-z-revolution-turned-into-a-military-takeover"
     }
   ]
 }

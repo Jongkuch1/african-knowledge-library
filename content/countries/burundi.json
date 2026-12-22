@@ -5,46 +5,209 @@
   "officialName": "Republic of Burundi",
   "region": "Central Africa",
   "capital": "Gitega",
-  "areaKm2": 27834,
-  "population": 14151540,
+  "areaKm2": 27830,
+  "population": 13590102,
   "populationNote": "2024 estimate",
-  "languages": "Kirundi, French, English",
+  "languages": "Kirundi (official), French (official), English (official, least spoken), Swahili (2008)",
   "currency": "Burundian franc",
   "independenceDate": "1962-07-01",
   "independenceFrom": "Belgium",
-  "summary": "The Twa, Hutu and Tutsi have lived in Burundi for at least 500 years, and for more than 200 of those years it was an independent kingdom. Germany and then Belgium ruled it in the colonial period. Gitega is the political capital, while Bujumbura stays the largest city and economic centre.",
+  "summary": "Burundi is a small, crowded country of hills between Lake Tanganyika and Rwanda. It was a kingdom for centuries before Germany and Belgium ruled it. Killings along ethnic lines, and a civil war from 1993 to 2005, shaped its life after independence.",
+  "sections": [
+    {
+      "heading": "Before colonial rule",
+      "text": "The Twa are thought to be the first people here. Hutu farmers arrived over several centuries, and Tutsi herders later. They came to share one language, Kirundi, and one kingdom, which grew in the 16th and 17th centuries under a king called the mwami. Clan, region and class mattered as much as being Hutu or Tutsi."
+    },
+    {
+      "heading": "Colonial rule and independence",
+      "text": "Burundi became part of German East Africa in 1890. Belgian troops took it in 1916, and from 1922 Belgium governed it together with Rwanda. The Belgians cut the number of chiefs and removed most of the Hutu ones. Prince Louis Rwagasore, who was about to lead the first government, was murdered in 1961. Independence came on 1 July 1962."
+    },
+    {
+      "heading": "Since independence",
+      "text": "The army ended the monarchy in 1966. After a Hutu rising in 1972 it killed between 80,000 and 210,000 people. Melchior Ndadaye won the first free election in 1993 and was assassinated about three months later. The civil war that followed took around 300,000 lives. The Arusha Agreement of 2000 opened the way to peace and to the election of 2005. Évariste Ndayishimiye became president in 2020."
+    },
+    {
+      "heading": "Food, craft and stories",
+      "text": "Beans, maize, sorghum, cassava, sweet potatoes and bananas make up most meals. Banana or sorghum beer is shared through straws at marriage talks and other big occasions, and cattle are treated with great respect. History is kept in stories, riddles, poems and songs, and good storytellers are honoured. Women weave decorated baskets from papyrus and banana leaf."
+    }
+  ],
   "events": [
     {
-      "year": 1680,
+      "year": 1600,
       "title": "Kingdom of Burundi",
-      "text": "The founding of the kingdom is usually dated to about 1680."
+      "text": "The kingdom takes shape and slowly absorbs its smaller neighbours."
     },
     {
       "year": 1890,
       "title": "German East Africa",
-      "text": "Burundi is made part of German East Africa. Belgium takes over in 1916."
+      "text": "Burundi and Rwanda are placed under German rule."
+    },
+    {
+      "year": 1916,
+      "title": "Belgian troops arrive",
+      "text": "Belgium takes over in the First World War and is given a League of Nations mandate in 1922."
+    },
+    {
+      "year": 1961,
+      "title": "Prince Rwagasore murdered",
+      "text": "The king's eldest son is killed shortly before becoming prime minister."
     },
     {
       "year": 1962,
       "title": "Independence",
-      "text": "Burundi becomes independent from Belgium on 1 July 1962. It becomes a republic in 1966."
+      "text": "Burundi becomes independent on 1 July as a kingdom."
+    },
+    {
+      "year": 1966,
+      "title": "End of the monarchy",
+      "text": "Michel Micombero takes power and declares a republic."
+    },
+    {
+      "year": 1972,
+      "title": "Mass killings",
+      "text": "The army answers a Hutu uprising by killing tens of thousands of civilians."
     },
     {
       "year": 1993,
       "title": "Civil war",
-      "text": "A war begins on 21 October 1993 and lasts until 2005."
-    }
-  ],
-  "sources": [
-    {
-      "title": "Burundi",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Burundi"
+      "text": "President Melchior Ndadaye is assassinated, and war breaks out."
     },
     {
-      "title": "History of Burundi",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Burundi"
+      "year": 2000,
+      "title": "Arusha Agreement",
+      "text": "A peace deal is signed in Tanzania. Fighting goes on for some years."
+    },
+    {
+      "year": 2005,
+      "title": "War ends",
+      "text": "Elections are held and Pierre Nkurunziza becomes president."
+    }
+  ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Unnamed elevation on Mukike Range, 2,685 m"
+        },
+        {
+          "label": "Land",
+          "value": "Hilly and mountainous, dropping to a plateau in east, some plains"
+        },
+        {
+          "label": "Climate",
+          "value": "Equatorial; high plateau with considerable altitude variation (772 m to 2,670 m above sea level); average annual temperature varies with altitude from 23 to 17 degrees Celsius but is generally moderate; average annual rainfall is about 150 cm with two wet seasons (February to May and September to November) and two dry seasons (June to August and December to January)"
+        },
+        {
+          "label": "Coast",
+          "value": "None. The country is landlocked"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Nickel, uranium, rare earth oxides, peat, cobalt, copper, platinum, vanadium, arable land, hydropower, niobium, tantalum, gold, tin, tungsten, kaolin, limestone"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Hutu, Tutsi, Twa, South Asian"
+        },
+        {
+          "label": "Religions",
+          "value": "Christian 93.9% (Roman Catholic 58.6%, Protestant 35.3% [includes Adventist 2.7% and other Protestant religions 32.6%]), Muslim 3.4%, other 1.3%, none 1.3% (2016-17)"
+        },
+        {
+          "label": "Median age",
+          "value": "17.6 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "68.1 years (2024)"
+        },
+        {
+          "label": "People who can read",
+          "value": "71.4% (2020)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "14.8% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Bujumbura (commercial capital) 1.207 million (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Cassava, bananas, sweet potatoes, beans, maize, vegetables, potatoes, rice, sugarcane, fruits (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Light consumer goods (sugar, shoes, soap, beer); cement, assembly of imported components; public works construction; food processing (fruits)"
+        },
+        {
+          "label": "Main exports",
+          "value": "Gold, coffee, tea, tin ores, iron bars (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "10.3% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "11% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "Name dates from 1966 and is derived from the name of the local Bantu people, the Rundi or Barundi; ba, is the prefix for the people, and bu, is the prefix for the country; the former name, Urundi, is the Swahili version"
+        },
+        {
+          "label": "National day",
+          "value": "Independence Day, 1 July (1962)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"Burundi Bwacu\" (Our Beloved Burundi)"
+        },
+        {
+          "label": "National symbol",
+          "value": "Lion"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 0,
+    "sites": []
+  },
+  "sources": [
+    {
+      "title": "Burundi country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-13085064"
+    },
+    {
+      "title": "Burundi, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/by.json"
+    },
+    {
+      "title": "Culture of Burundi",
+      "publisher": "Countries and Their Cultures",
+      "url": "https://www.everyculture.com/Bo-Co/Burundi.html"
     }
   ]
 }

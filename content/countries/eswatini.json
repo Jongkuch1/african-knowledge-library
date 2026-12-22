@@ -6,45 +6,207 @@
   "region": "Southern Africa",
   "capital": "Mbabane",
   "areaKm2": 17364,
-  "population": 1236126,
-  "populationNote": "2023 estimate",
-  "languages": "Siswati, English",
+  "population": 1137268,
+  "populationNote": "2025 estimate",
+  "languages": "English (official, used for government business), siSwati (official)",
   "currency": "Lilangeni",
   "independenceDate": "1968-09-06",
   "independenceFrom": "United Kingdom",
-  "summary": "The Swazi set up their kingdom in the mid-18th century under Ngwane III. The country takes its name from Mswati II, the 19th-century king who enlarged and united it. It remains a monarchy, with the king and the queen mother both holding a role. Mbabane is the executive capital and Lobamba the royal and legislative one.",
+  "summary": "Eswatini, called Swaziland until 2018, is a small kingdom between South Africa and Mozambique. It is one of the last countries in the world where the king holds full power. Most people live in the countryside, and royal ceremonies bring the nation together every year.",
+  "sections": [
+    {
+      "heading": "Before colonial rule",
+      "text": "The ruling Dlamini clan and the people who followed it came into the area through southern Mozambique. A kingdom formed in the mid-18th century. Sobhuza I kept it together through the wars set off by the growth of the Zulu state, and Mswati II, who ruled in the 19th century, gave the nation its name."
+    },
+    {
+      "heading": "Colonial rule and independence",
+      "text": "Britain recognised Swazi independence in 1881, but the kingdom was put under the South African Republic in 1894. After the South African War it became a British High Commission Territory. Sobhuza II came to the throne in 1921 and reigned for 61 years. Independence came on 6 September 1968."
+    },
+    {
+      "heading": "Since independence",
+      "text": "Sobhuza II set aside the constitution in 1973 and banned political parties. Mswati III was crowned in 1986 at the age of 18. HIV has touched almost every family, since the country had the highest rate in the world, though new infections have fallen a great deal. Protests for democracy in 2021 were put down by force."
+    },
+    {
+      "heading": "Food and ceremony",
+      "text": "Maize and millet were always the main foods, and soured milk was kept for children. Cattle were mostly killed for rituals. Reed dances for young women and the first-fruits ceremony around the king are the great events of the year. Stories, praise poems and songs in siSwati are still very much alive."
+    }
+  ],
   "events": [
     {
-      "year": 1745,
-      "title": "Kingdom under Ngwane III",
-      "text": "Ngwane III begins his reign, which lasts until 1780. The Swazi kingdom takes shape under him."
+      "year": 1750,
+      "title": "A Swazi kingdom",
+      "text": "The kingdom forms in the mid-18th century."
+    },
+    {
+      "year": 1881,
+      "title": "Independence recognised",
+      "text": "Britain and the Boer republic accept the kingdom, on paper."
+    },
+    {
+      "year": 1903,
+      "title": "British rule",
+      "text": "Swaziland becomes a High Commission Territory in the years after the South African War."
+    },
+    {
+      "year": 1921,
+      "title": "Sobhuza II becomes king",
+      "text": "He reigns until 1982."
     },
     {
       "year": 1968,
       "title": "Independence",
-      "text": "Swaziland becomes independent on 6 September 1968."
+      "text": "The kingdom becomes independent on 6 September."
+    },
+    {
+      "year": 1973,
+      "title": "Parties banned",
+      "text": "The king suspends the constitution."
+    },
+    {
+      "year": 1986,
+      "title": "Mswati III is crowned",
+      "text": "He is still king today."
     },
     {
       "year": 2018,
-      "title": "Swaziland becomes Eswatini",
-      "text": "King Mswati III announces the change of name on 19 April 2018."
+      "title": "Eswatini",
+      "text": "The king changes the country's name to the one used in siSwati."
+    },
+    {
+      "year": 2021,
+      "title": "Protests",
+      "text": "Demands for democracy are met with force."
     }
   ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Emlembe, 1,862 m"
+        },
+        {
+          "label": "Land",
+          "value": "Mostly mountains and hills; some moderately sloping plains"
+        },
+        {
+          "label": "Climate",
+          "value": "Varies from tropical to near temperate"
+        },
+        {
+          "label": "Coast",
+          "value": "None. The country is landlocked"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Asbestos, coal, clay, cassiterite, hydropower, forests, small gold and diamond deposits, quarry stone, and talc"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Predominantly Swazi; smaller populations of other African ethnic groups, including the Zulu, as well as people of European ancestry"
+        },
+        {
+          "label": "Religions",
+          "value": "Christian 90% (Zionist, a blend of Christianity and traditional African religions, 40%, Roman Catholic 20%, other Christian 30%, includes Anglican, Methodist, Church of Jesus Christ, Jehovah's Witness), Muslim 2%, other 8% (includes Baha'i, Buddhist, Hindu, indigenous, Jewish) (2015)"
+        },
+        {
+          "label": "Median age",
+          "value": "24.8 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "60.7 years (2024)"
+        },
+        {
+          "label": "People who can read",
+          "value": "90.8% (2022)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "24.8% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Mbabane (capital) 68,000 (2018)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Sugarcane, maize, root vegetables, grapefruits, oranges, milk, pineapples, bananas, beef, sweet potatoes (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Soft drink concentrates, coal, forestry, sugar processing, textiles, and apparel"
+        },
+        {
+          "label": "Main exports",
+          "value": "Scented mixtures, raw sugar, industrial acids/oils/alcohols, garments, wood (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "82.3% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "58% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "The country name derives from 19th century King Mswati II, under whose rule Swati territory was expanded and unified"
+        },
+        {
+          "label": "The capital's name",
+          "value": "The origin of the name is unclear; it may come from the Mbabane River next to the city, whose name is said to derive from the word lubabe, a type of shrub; another theory cites a local chief, Mbabane Kunene, as the source of the name"
+        },
+        {
+          "label": "National day",
+          "value": "Independence Day (Somhlolo Day), 6 September (1968)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"Nkulunkulu Mnikati wetibusiso temaSwati\" (O God, Bestower of the Blessings of the Swazi)"
+        },
+        {
+          "label": "National symbol",
+          "value": "Lion, elephant"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 0,
+    "sites": []
+  },
   "sources": [
     {
-      "title": "Eswatini",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Eswatini"
+      "title": "Eswatini country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-14095303"
     },
     {
-      "title": "History of Eswatini",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Eswatini"
+      "title": "Eswatini, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/wz.json"
     },
     {
-      "publisher": "Wikipedia",
-      "title": "Ngwane III",
-      "url": "https://en.wikipedia.org/wiki/Ngwane_III"
+      "title": "Culture of Eswatini",
+      "publisher": "Countries and Their Cultures",
+      "url": "https://www.everyculture.com/Sa-Th/Swaziland.html"
     }
   ]
 }

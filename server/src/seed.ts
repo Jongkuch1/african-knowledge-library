@@ -5,7 +5,7 @@ import { query, transaction } from './db.ts';
 import { fold, searchSql } from './text.ts';
 
 /** Bump when the way content is stored changes, so existing databases are seeded again. */
-const SEED_VERSION = 1;
+const SEED_VERSION = 2;
 
 async function linkCountries(c: pg.PoolClient, table: 'entry_countries' | 'book_countries', id: number, isos: string[]) {
   const column = table === 'entry_countries' ? 'entry_id' : 'book_id';
@@ -17,14 +17,16 @@ async function write(c: pg.PoolClient, content: Content): Promise<void> {
   for (const x of content.countries) {
     await c.query(
       `INSERT INTO countries (iso, slug, name, official_name, region, capital, area_km2, population, population_note, languages, currency,
-         independence_date, independence_from, summary, search)
-       VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14, ${searchSql('$15', '$16', '$17')})
+         independence_date, independence_from, summary, sections, facts, heritage, search)
+       VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15,$16,$17, ${searchSql('$18', '$19', '$20')})
        ON CONFLICT (iso) DO UPDATE SET slug = excluded.slug, name = excluded.name, official_name = excluded.official_name, region = excluded.region,
          capital = excluded.capital, area_km2 = excluded.area_km2, population = excluded.population, population_note = excluded.population_note,
          languages = excluded.languages, currency = excluded.currency, independence_date = excluded.independence_date,
-         independence_from = excluded.independence_from, summary = excluded.summary, search = excluded.search`,
+         independence_from = excluded.independence_from, summary = excluded.summary, sections = excluded.sections, facts = excluded.facts,
+         heritage = excluded.heritage, search = excluded.search`,
       [x.iso, x.slug, x.name, x.officialName, x.region, x.capital, x.areaKm2, x.population, x.populationNote, x.languages, x.currency,
-        x.independenceDate, x.independenceFrom, x.summary, fold(`${x.name} ${x.officialName}`), fold(`${x.capital} ${x.region}`), fold(`${x.summary} ${x.languages}`)],
+        x.independenceDate, x.independenceFrom, x.summary,
+        JSON.stringify(x.sections), JSON.stringify(x.facts), JSON.stringify(x.heritage), fold(`${x.name} ${x.officialName}`), fold(`${x.capital} ${x.region}`), fold([x.summary, x.languages, ...x.sections.flatMap((s) => [s.heading, s.text]), ...x.heritage.sites.map((s) => s.name)].join(' '))],
     );
     await c.query('DELETE FROM country_events WHERE iso = $1', [x.iso]);
     for (const e of x.events) {

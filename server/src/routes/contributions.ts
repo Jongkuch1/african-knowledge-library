@@ -2,7 +2,7 @@ import { randomBytes } from 'node:crypto';
 import { Router } from 'express';
 import { rateLimit } from 'express-rate-limit';
 import { z } from 'zod';
-import type { Contribution, Report } from '../../../shared/types.ts';
+import { isOpenWiki, type Contribution, type Report } from '../../../shared/types.ts';
 import { requireAdmin, requireUser } from '../auth.ts';
 import { query, transaction } from '../db.ts';
 import { HttpError, idParam, notFound, parse } from '../http.ts';
@@ -34,7 +34,8 @@ const contribution = z.object({
   sources: z.array(z.object({
     title: text('Source title', 2, 200),
     publisher: text('Who published or told it', 2, 160),
-    url: z.string().trim().max(500).nullish().transform((v) => v || null).refine((v) => v === null || /^https?:\/\/\S+$/.test(v), 'A source link must start with http:// or https://'),
+    url: z.string().trim().max(500).nullish().transform((v) => v || null).refine((v) => v === null || /^https?:\/\/\S+$/.test(v), 'A source link must start with http:// or https://')
+      .refine((v) => v === null || !isOpenWiki(v), "A page that anyone can edit can't be a source. Link to a book, a museum, a university or a news site."),
   })).min(1, 'Add at least one source.').max(10),
 }).superRefine((v, ctx) => {
   if (v.startYear !== null && v.endYear !== null && v.endYear < v.startYear) ctx.addIssue({ code: 'custom', message: 'The end year is before the start year.' });

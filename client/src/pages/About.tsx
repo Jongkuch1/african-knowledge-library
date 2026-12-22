@@ -5,10 +5,10 @@ export default function About() {
     <article className="reading prose">
       <title>About and sources | Maktaba</title>
       <h1>About this library</h1>
-      <p>Maktaba puts African history, books and community knowledge in one place that's free to read. It starts small. Every country has a page, but a thin one, and it grows when people who know more add to it.</p>
+      <p>Maktaba puts African history, books and community knowledge in one place that's free to read. Every country has its own page, and the library grows when people who know more add to it.</p>
 
       <h2 id="sources">Where the facts come from</h2>
-      <p>Each page lists its sources at the bottom. Country facts mostly come from Wikipedia, which is a good place to start and a weak place to stop, so follow the links before you quote anything in school or at work. Community knowledge pages use UNESCO and FAO records where those exist. The map outlines come from Natural Earth.</p>
+      <p>Each page lists its sources at the bottom. Country pages use the CIA World Factbook, BBC country profiles, the encyclopedia Countries and Their Cultures, and news reports for recent years. Biographies, kingdoms and history come from Britannica, South African History Online, BlackPast, World History Encyclopedia, museums, universities and the Nobel Prize. Community knowledge pages use UNESCO and FAO records. We wrote the text in our own words, so open the source before you quote anything in school or at work. The map outlines come from Natural Earth.</p>
       <p>Found a mistake? Every page has a report form at the bottom, and you don't need an account to use it.</p>
 
       <h2 id="books">Books and copyright</h2>

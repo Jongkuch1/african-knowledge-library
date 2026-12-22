@@ -5,41 +5,231 @@
   "officialName": "Republic of Benin",
   "region": "Western Africa",
   "capital": "Porto-Novo",
-  "areaKm2": 114763,
-  "population": 15170420,
-  "populationNote": "2026 estimate",
-  "languages": "French",
+  "areaKm2": 112622,
+  "population": 15186090,
+  "populationNote": "2025 estimate",
+  "languages": "55 languages; French (official); Fon (a Gbe language), Yom (a Gur language) and Yoruba are the most important indigenous languages in the south; half a dozen regionally important languages in the north, including Bariba and Fulfulde",
   "currency": "West African CFA franc",
   "independenceDate": "1960-08-01",
   "independenceFrom": "France",
-  "summary": "The Kingdom of Dahomey, the city-state of Porto-Novo and several northern states shared this territory between the 17th and 19th centuries. France took it over in 1894. The country was called Dahomey until 1975. It has no direct link to the older Kingdom of Benin, which was in today's Nigeria.",
+  "summary": "Benin is a narrow country running north from the Atlantic, home to about 42 ethnic groups. The kingdom of Dahomey grew powerful here in the 18th century. Vodun, which enslaved people carried across the ocean, is still practised and celebrated every year.",
+  "sections": [
+    {
+      "heading": "Before colonial rule",
+      "text": "Yoruba people moved into the south-east from today's Nigeria in the 12th century, and the Dendi came from Mali in the 16th. On the Abomey plateau the Fon built the kingdom of Dahomey during the 1600s. It took the port of Whydah in 1727, was famous for its women soldiers, and grew rich as a major supplier of captives to the Atlantic slave trade."
+    },
+    {
+      "heading": "French rule and independence",
+      "text": "France moved in from the coast, and two wars between 1890 and 1894 ended Dahomey's independence. The colony of French Dahomey became an independent state on 1 August 1960. In its first twelve years it went through one coup after another."
+    },
+    {
+      "heading": "Since independence",
+      "text": "Mathieu Kérékou seized power in 1972, chose Marxism, and renamed the country Benin in 1975. Strikes and bank failures in 1989 made him give up the one-party state. He lost the election of 1991 to Nicéphore Soglo and accepted the result, the first time an African dictatorship passed power on peacefully at the ballot box. Patrice Talon, a cotton businessman, was elected in 2016 and again in 2021. Talon stepped down in 2026, and his finance minister Romuald Wadagni won the election with 94 percent of the vote after the main opposition party was unable to stand."
+    },
+    {
+      "heading": "Food, craft and writing",
+      "text": "Most meals are a thick starch, made from maize, yam or cassava, eaten with a sauce of vegetables and sometimes meat or fish. Families save for a sheep at Tobaski. Abomey is known for its appliqué cloth banners, and for fine work in brass and iron. Paul Hazoumé wrote history and novels, and Paulin Hountondji was one of Africa's leading philosophers."
+    }
+  ],
   "events": [
     {
+      "year": 1600,
+      "title": "Kingdom of Dahomey",
+      "text": "The Fon kingdom takes shape on the Abomey plateau during the 1600s."
+    },
+    {
+      "year": 1727,
+      "title": "Dahomey takes Whydah",
+      "text": "The kingdom now controls one of the busiest slave ports on the coast."
+    },
+    {
       "year": 1894,
-      "title": "French takeover",
-      "text": "France absorbs the territory, which becomes French Dahomey."
+      "title": "French conquest",
+      "text": "Two wars end with Dahomey under French rule."
     },
     {
       "year": 1960,
       "title": "Independence",
-      "text": "Dahomey becomes independent on 1 August 1960."
+      "text": "Dahomey leaves French rule on 1 August. Hubert Maga is its first president."
+    },
+    {
+      "year": 1972,
+      "title": "Kérékou takes power",
+      "text": "After years of coups, Major Mathieu Kérékou begins a long period in office."
     },
     {
       "year": 1975,
-      "title": "A new name",
-      "text": "The country changes its name from Dahomey to Benin."
-    }
-  ],
-  "sources": [
-    {
-      "title": "Benin",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Benin"
+      "title": "Renamed Benin",
+      "text": "Dahomey becomes the People's Republic of Benin, a Marxist one-party state."
     },
     {
-      "title": "History of Benin",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Benin"
+      "year": 1990,
+      "title": "Return to elections",
+      "text": "A national meeting agrees a new constitution and drops the word People's from the name."
+    },
+    {
+      "year": 1991,
+      "title": "A peaceful handover",
+      "text": "Kérékou loses to Nicéphore Soglo and leaves office."
+    },
+    {
+      "year": 2005,
+      "title": "River islands settled",
+      "text": "The International Court of Justice awards most of the disputed islands on the Niger border to Niger."
+    },
+    {
+      "year": 2026,
+      "title": "Romuald Wadagni elected",
+      "text": "The former finance minister wins in April and takes over from Patrice Talon. The main opposition party couldn't stand."
+    }
+  ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Unnamed elevation 675 m; located 2.5 km southeast of the town of Kotopounga"
+        },
+        {
+          "label": "Land",
+          "value": "Mostly flat to undulating plain; some hills and low mountains"
+        },
+        {
+          "label": "Climate",
+          "value": "Tropical; hot, humid in south; semiarid in north"
+        },
+        {
+          "label": "Coast",
+          "value": "121 km"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Small offshore oil deposits, limestone, marble, timber"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Fon and related 38.4%, Adja and related 15.1%, Yoruba and related 12%, Bariba and related 9.6%, Fulani and related 8.6%, Ottamari and related 6.1%, Yoa-Lokpa and related 4.3%, Dendi and related 2.9%, other 0.9%, foreigner 1.9% (2013)"
+        },
+        {
+          "label": "Religions",
+          "value": "Muslim 27.7%, Roman Catholic 25.5%, Protestant 13.5% (Celestial 6.7%, Methodist 3.4%, other Protestant 3.4%), Vodoun 11.6%, other Christian 9.5%, other traditional religions 2.6%, other 2.6%, none 5.8% (2013)"
+        },
+        {
+          "label": "Median age",
+          "value": "17.2 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "63 years (2024)"
+        },
+        {
+          "label": "People who can read",
+          "value": "51.4% (2022)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "50.1% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Abomey-Calavi 1.253 million, Cotonou (seat of government) 722,000, Porto-Novo (capital) 285,000 (2018 and 2022)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Cassava, yams, maize, oil palm fruit, cotton, soybeans, rice, pineapples, tomatoes, chillies/peppers (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Textiles, food processing, construction materials, cement"
+        },
+        {
+          "label": "Main exports",
+          "value": "Gold, cotton, coconuts/brazil nuts/cashews, soybeans, wood (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "56.5% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "32% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "The current name comes from a local ethnic group, the Bini, whose name may be related to the Arabic word bani, meaning \"sons;\" the former name, Dahomey, comes from a previous kingdom in the area called Dan Homé"
+        },
+        {
+          "label": "The capital's name",
+          "value": "The name Porto-Novo is Portuguese for \"new port\"; Cotonou means \"mouth of the river of death\" in the native Fon language"
+        },
+        {
+          "label": "National day",
+          "value": "Independence Day, 1 August (1960)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"L'Aube Nouvelle\" (The Dawn of a New Day)"
+        },
+        {
+          "label": "National symbol",
+          "value": "Leopard"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 3,
+    "sites": [
+      {
+        "name": "Royal Palaces of Abomey",
+        "kind": "cultural"
+      },
+      {
+        "name": "W-Arly-Pendjari Complex",
+        "kind": "natural"
+      },
+      {
+        "name": "Koutammakou, the Land of the Batammariba",
+        "kind": "cultural"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Benin country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.co.uk/news/world-africa-13037572"
+    },
+    {
+      "title": "Benin, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/bn.json"
+    },
+    {
+      "title": "Culture of Benin",
+      "publisher": "Countries and Their Cultures",
+      "url": "https://www.everyculture.com/A-Bo/Benin.html"
+    },
+    {
+      "title": "Elections in Africa, January to June 2026",
+      "publisher": "Amani Africa",
+      "url": "https://amaniafrica-et.org/consideration-of-the-half-year-report-of-the-chairperson-of-the-au-commission-on-elections-in-africa-for-the-period-january-june-2026/"
     }
   ]
 }

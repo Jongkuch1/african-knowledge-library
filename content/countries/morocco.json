@@ -6,45 +6,265 @@
   "region": "Northern Africa",
   "capital": "Rabat",
   "areaKm2": 446550,
-  "population": 37254695,
-  "populationNote": "2026 estimate",
-  "languages": "Arabic, Tamazight",
+  "population": 37387585,
+  "populationNote": "2024 estimate",
+  "languages": "Arabic (official), Tamazight languages (Tamazight (official), Tachelhit, Tarifit), French (often the language of business, government, and diplomacy)",
   "currency": "Moroccan dirham",
   "independenceDate": "1956-03-02",
   "independenceFrom": "France and Spain",
-  "summary": "The Idrisids founded the first Moroccan state in 788. Amazigh dynasties followed, and the Almoravids and Almohads ruled lands on both sides of the Mediterranean. The Alawi family has ruled since 1631. Morocco has held most of neighbouring Western Sahara since 1975, and the status of that territory is disputed.",
+  "summary": "Morocco has coasts on both the Atlantic and the Mediterranean, with the Atlas mountains between them and the Sahara. Muslim dynasties have ruled it since 788, and the present royal family came to power in the 17th century. It was never part of the Ottoman Empire.",
+  "sections": [
+    {
+      "heading": "The dynasties",
+      "text": "Amazigh peoples traded with Phoenicians and later lived beside a Roman province whose city of Volubilis still stands in ruins. Idris I founded the first Muslim dynasty in 788, and Fez grew up under his family. The Almoravids and then the Almohads ruled from Marrakesh over the Maghreb and much of Spain. In 1578 the Saadians destroyed a Portuguese army, and Ahmad al-Mansur's troops crossed the Sahara to defeat Songhai. The Alaouites followed in the 1660s."
+    },
+    {
+      "heading": "Protectorate and independence",
+      "text": "In 1912 France imposed a protectorate, with Spain holding the north. Abd el-Krim's fighters in the Rif mountains beat a Spanish army in 1921 and were defeated only when France joined in. France sent Sultan Mohammed V into exile in 1953, which made him a hero. He came back, and Morocco became independent on 2 March 1956."
+    },
+    {
+      "heading": "Since independence",
+      "text": "Hassan II ruled with a hard hand from 1961 to 1999. In 1975 he sent 350,000 civilians into Spanish Sahara in the Green March. The Polisario Front fought for independence there until a ceasefire in 1991, and the question is still open. Mohammed VI approved a new constitution after protests in 2011. An earthquake in the High Atlas killed nearly 3,000 people in September 2023. In September 2026 Fatima Ezzahra El Mansouri became the first woman to head the government."
+    },
+    {
+      "heading": "Food, craft and stories",
+      "text": "Couscous with meat and vegetables is the Friday meal, and harira soup breaks the fast in Ramadan. Pastilla, a thin pastry with pigeon, eggs and nuts, is made for weddings and guests. Letting a visitor leave hungry is a disgrace. Fez is known for leather and tilework. Children still hear about Aisha Qandisha, a beautiful spirit with the feet of a goat."
+    }
+  ],
   "events": [
     {
       "year": 788,
-      "title": "Idrisid dynasty",
-      "text": "Idris I starts a state in northern Morocco."
+      "title": "Idris I",
+      "text": "He founds the first Muslim dynasty in Morocco."
     },
     {
       "year": 859,
-      "title": "Al-Qarawiyyin",
-      "text": "The mosque and later university of al-Qarawiyyin is founded in Fez. Tradition credits Fatima al-Fihri."
+      "title": "A mosque and school in Fez",
+      "text": "Al-Qarawiyyin is founded. It becomes one of the world's oldest universities."
+    },
+    {
+      "year": 1070,
+      "title": "Marrakesh",
+      "text": "The Almoravids build their capital, which later serves the Almohads."
+    },
+    {
+      "year": 1578,
+      "title": "Battle of the Three Kings",
+      "text": "Moroccan forces destroy an invading Portuguese army."
+    },
+    {
+      "year": 1666,
+      "title": "The Alaouites",
+      "text": "The dynasty that still reigns takes power."
     },
     {
       "year": 1912,
-      "title": "Treaty of Fez",
-      "text": "Morocco becomes a French protectorate, with a Spanish zone."
+      "title": "French protectorate",
+      "text": "The Treaty of Fez hands control to France, and Spain takes the north."
+    },
+    {
+      "year": 1921,
+      "title": "Rif war",
+      "text": "Abd el-Krim defeats Spain at Annual. The war lasts until 1926."
     },
     {
       "year": 1956,
       "title": "Independence",
-      "text": "The protectorate ends."
-    }
-  ],
-  "sources": [
-    {
-      "title": "Morocco",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Morocco"
+      "text": "Morocco becomes independent on 2 March."
     },
     {
-      "title": "History of Morocco",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Morocco"
+      "year": 1975,
+      "title": "The Green March",
+      "text": "Civilians walk into Spanish Sahara, and Morocco takes control of most of it."
+    },
+    {
+      "year": 1991,
+      "title": "Ceasefire in Western Sahara",
+      "text": "The United Nations sends observers."
+    },
+    {
+      "year": 2011,
+      "title": "New constitution",
+      "text": "Voters approve changes after protests."
+    },
+    {
+      "year": 2023,
+      "title": "Earthquake",
+      "text": "Nearly 3,000 people are killed in the High Atlas."
+    },
+    {
+      "year": 2026,
+      "title": "First woman to lead the government",
+      "text": "Fatima Ezzahra El Mansouri is appointed after her party comes first in the September election."
+    }
+  ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Jebel Toubkal, 4,165 m"
+        },
+        {
+          "label": "Land",
+          "value": "Mountainous northern coast (Rif Mountains) and interior (Atlas Mountains) bordered by large plateaus with intermontane valleys, and fertile coastal plains; the south is mostly low, flat desert with large areas of rocky or sandy surfaces"
+        },
+        {
+          "label": "Climate",
+          "value": "Mediterranean in the north, becoming more extreme in the interior; in the south, hot, dry desert; rain is rare; cold offshore air currents produce fog and heavy dew"
+        },
+        {
+          "label": "Coast",
+          "value": "2,945 km"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Phosphates, iron ore, manganese, lead, zinc, fish, salt"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Arab-Amazigh 99%, other 1%"
+        },
+        {
+          "label": "Religions",
+          "value": "Muslim 99% (official; virtually all Sunni, <0.1% Shia), other 1% (includes Christian, Jewish, and Baha'i)"
+        },
+        {
+          "label": "Median age",
+          "value": "30.9 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "74.2 years (2024)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "65.1% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Casablanca 3.893 million, Rabat (capital) 1.959 million, Fes 1.290 million, Tangier 1.314 million, Marrakech 1.050 million, Agadir 979,000 (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Wheat, milk, potatoes, sugar beets, tomatoes, barley, olives, apples, tangerines/mandarins, onions (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Automotive parts, phosphate mining and processing, aerospace, food processing, leather goods, textiles, construction, energy, tourism"
+        },
+        {
+          "label": "Main exports",
+          "value": "Fertilizers, cars, garments, insulated wire, tomatoes (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "100% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "91% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "The English name of Morocco derives from, respectively, the Spanish and Portuguese names Marruecos and Marrocos, which stem from Marrakesh, the Latin name for the former capital of ancient Morocco; the Arabic name, Al Maghrib, translates as \"The West\""
+        },
+        {
+          "label": "The capital's name",
+          "value": "Derives from the Arabic name Ribat el-Fath, from the words ribat (fortified monastery) and fath (conquest); the third Almohad sultan, Abu Yusuf Yaqub al-Manṣur, gave the name to a fort on the site in the 12th century"
+        },
+        {
+          "label": "National day",
+          "value": "Throne Day (accession of King Mohammed VI to the throne), 30 July (1999)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"Hymne Cherifien\" (Hymn of the Sharif)"
+        },
+        {
+          "label": "National symbol",
+          "value": "Pentacle symbol, lion"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 9,
+    "sites": [
+      {
+        "name": "Medina of Fez",
+        "kind": "cultural"
+      },
+      {
+        "name": "Medina of Marrakesh",
+        "kind": "cultural"
+      },
+      {
+        "name": "Ksar of Ait-Ben-Haddou",
+        "kind": "cultural"
+      },
+      {
+        "name": "Historic City of Meknes",
+        "kind": "cultural"
+      },
+      {
+        "name": "Archaeological Site of Volubilis",
+        "kind": "cultural"
+      },
+      {
+        "name": "Medina of Tétouan (formerly known as Titawin)",
+        "kind": "cultural"
+      },
+      {
+        "name": "Medina of Essaouira (formerly Mogador)",
+        "kind": "cultural"
+      },
+      {
+        "name": "Portuguese City of Mazagan (El Jadida)",
+        "kind": "cultural"
+      },
+      {
+        "name": "Historic and Modern Rabat",
+        "kind": "cultural"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Morocco country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-14121438"
+    },
+    {
+      "title": "Morocco, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/mo.json"
+    },
+    {
+      "title": "Culture of Morocco",
+      "publisher": "Countries and Their Cultures",
+      "url": "https://www.everyculture.com/Ma-Ni/The-United-Kingdom-of-Morocco.html"
+    },
+    {
+      "title": "Afrique : grandes recompositions politiques de 2026",
+      "publisher": "African Press Agency",
+      "url": "https://fr.apanews.net/ouest/afrique-les-grandes-recompositions-politiques-de-2026/"
     }
   ]
 }

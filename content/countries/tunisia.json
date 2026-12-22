@@ -6,50 +6,259 @@
   "region": "Northern Africa",
   "capital": "Tunis",
   "areaKm2": 163610,
-  "population": 11972169,
-  "populationNote": "2024 census",
-  "languages": "Arabic",
+  "population": 11962995,
+  "populationNote": "2025 estimate",
+  "languages": "Arabic (official, one of the languages of commerce), French (commerce), Tamazight",
   "currency": "Tunisian dinar",
   "independenceDate": "1956-03-20",
   "independenceFrom": "France",
-  "summary": "Carthage, founded near today's Tunis in 814 BC by tradition, controlled much of the western Mediterranean until Rome destroyed it. Kairouan became a great centre of Islamic learning. The historian Ibn Khaldun was born in Tunis in 1332. The protests that started here in 2010 set off uprisings across the Arab world.",
+  "summary": "Tunisia is the most northern country in Africa, only about 150 km from Sicily. Carthage, the old rival of Rome, stood beside today's capital. The protests that began here in December 2010 set off uprisings in many Arab countries.",
+  "sections": [
+    {
+      "heading": "Before colonial rule",
+      "text": "Amazigh people were the first known inhabitants. Phoenician sailors from what is now Lebanon founded Carthage, by tradition in 814 BC, and its general Hannibal nearly defeated Rome. Rome destroyed the city in 146 BC and later rebuilt it. Arab armies founded Kairouan in 670, and it became one of the great centres of Islamic learning. The Hafsids ruled from Tunis from the 13th century until the Ottomans took over in 1574."
+    },
+    {
+      "heading": "Colonial rule and independence",
+      "text": "France invaded in 1881 and made Tunisia a protectorate. Tunisia had already abolished slavery in 1846, before France did, and written a constitution in 1861. Habib Bourguiba founded the Neo Destour party in 1934 to push for freedom, and spent years in French prisons. Independence came on 20 March 1956."
+    },
+    {
+      "heading": "Since independence",
+      "text": "Bourguiba ruled for 31 years under one party. A law of 1956 banned polygamy and gave women the right to divorce in court. Zine El Abidine Ben Ali replaced him in 1987. In December 2010 a street seller, Mohamed Bouazizi, set himself on fire after officials took his goods, and a month of protest drove Ben Ali out. Four civic groups that saved the move to democracy won the Nobel Peace Prize in 2015. Kais Saied suspended parliament in 2021 and has gathered power in his own hands."
+    },
+    {
+      "heading": "Food, music and craft",
+      "text": "Couscous with meat and vegetables is the national dish, and harissa, a hot pepper paste, goes with nearly everything. Olives have been grown here since ancient times. Malouf music came with Muslims and Jews who had left Spain. In Sejnane women shape and fire pottery by hand without a wheel, a skill that is on UNESCO's heritage list. Tunis has some of the finest Roman mosaics anywhere, in the Bardo Museum."
+    }
+  ],
   "events": [
     {
       "year": -814,
       "title": "Carthage",
-      "text": "The traditional date for the founding of the city by Phoenicians from Tyre."
+      "text": "Phoenician settlers found the city, by tradition in this year."
     },
     {
       "year": -146,
-      "title": "Fall of Carthage",
-      "text": "Rome destroys the city at the end of the Third Punic War."
+      "title": "Rome destroys Carthage",
+      "text": "The city is burned after a three-year siege."
     },
     {
       "year": 670,
       "title": "Kairouan",
-      "text": "Uqba ibn Nafi founds the city."
+      "text": "Arab armies found the city, which becomes a centre of learning."
+    },
+    {
+      "year": 1574,
+      "title": "Ottoman rule",
+      "text": "The Ottomans take Tunis from Spain."
+    },
+    {
+      "year": 1846,
+      "title": "Slavery abolished",
+      "text": "Ahmad Bey ends slavery in Tunisia."
+    },
+    {
+      "year": 1881,
+      "title": "French invasion",
+      "text": "Tunisia becomes a protectorate."
+    },
+    {
+      "year": 1934,
+      "title": "Neo Destour",
+      "text": "Habib Bourguiba's party leads the fight for freedom."
     },
     {
       "year": 1956,
       "title": "Independence",
-      "text": "Tunisia becomes independent on 20 March 1956 and a republic in 1957."
+      "text": "France recognises Tunisia as independent on 20 March."
+    },
+    {
+      "year": 1987,
+      "title": "Ben Ali takes over",
+      "text": "Bourguiba is declared unfit to rule."
     },
     {
       "year": 2011,
       "title": "Revolution",
-      "text": "President Ben Ali leaves the country on 14 January 2011."
-    }
-  ],
-  "sources": [
-    {
-      "title": "Tunisia",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Tunisia"
+      "text": "Ben Ali leaves the country on 14 January."
     },
     {
-      "title": "History of Tunisia",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Tunisia"
+      "year": 2014,
+      "title": "New constitution",
+      "text": "An elected assembly passes it after two years of work."
+    },
+    {
+      "year": 2021,
+      "title": "Parliament suspended",
+      "text": "President Kais Saied takes on wide powers."
+    }
+  ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Jebel ech Chambi, 1,544 m"
+        },
+        {
+          "label": "Land",
+          "value": "Mountains in north; hot, dry central plain; semiarid south merges into the Sahara"
+        },
+        {
+          "label": "Climate",
+          "value": "Temperate in north with mild, rainy winters and hot, dry summers; desert in south"
+        },
+        {
+          "label": "Coast",
+          "value": "1,148 km"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Petroleum, phosphates, iron ore, lead, zinc, salt"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Arab 98%, European 1%, Jewish and other 1%"
+        },
+        {
+          "label": "Religions",
+          "value": "Muslim (official; Sunni) 99%, other (includes Christian, Jewish, Shia Muslim, and Baha'i) <1%"
+        },
+        {
+          "label": "Median age",
+          "value": "34.1 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "77.3 years (2024)"
+        },
+        {
+          "label": "People who can read",
+          "value": "86.2% (2023)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "70.5% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Tunis (capital) 2.475 million (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Milk, tomatoes, olives, onions, chillies/peppers, watermelons, potatoes, wheat, dates, oranges (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Petroleum, mining (particularly phosphate, iron ore), tourism, textiles, footwear, agribusiness, beverages"
+        },
+        {
+          "label": "Main exports",
+          "value": "Garments, insulated wire, olive oil, refined petroleum, crude petroleum (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "100% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "72% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "The country name derives from the capital city of Tunis"
+        },
+        {
+          "label": "The capital's name",
+          "value": "The origin of the ancient name is unclear; it is sometimes associated with the name of the Phoenician goddess Tanith"
+        },
+        {
+          "label": "National day",
+          "value": "Independence Day, 20 March (1956); Revolution and Youth Day, 14 January (2011)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"Humat Al Hima\" (Defenders of the Homeland)"
+        },
+        {
+          "label": "National symbol",
+          "value": "Red crescent moon and five-pointed star in a white circle"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 9,
+    "sites": [
+      {
+        "name": "Amphitheatre of El Jem",
+        "kind": "cultural"
+      },
+      {
+        "name": "Archaeological Site of Carthage",
+        "kind": "cultural"
+      },
+      {
+        "name": "Medina of Tunis",
+        "kind": "cultural"
+      },
+      {
+        "name": "Ichkeul National Park",
+        "kind": "natural"
+      },
+      {
+        "name": "Punic Town of Kerkuane",
+        "kind": "cultural"
+      },
+      {
+        "name": "Kairouan",
+        "kind": "cultural"
+      },
+      {
+        "name": "Medina of Sousse",
+        "kind": "cultural"
+      },
+      {
+        "name": "Dougga / Thugga",
+        "kind": "cultural"
+      },
+      {
+        "name": "Djerba: Testimony to a settlement pattern in an island territory",
+        "kind": "cultural"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Tunisia country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-14107241"
+    },
+    {
+      "title": "Tunisia, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/ts.json"
+    },
+    {
+      "title": "Culture of Tunisia",
+      "publisher": "Countries and Their Cultures",
+      "url": "https://www.everyculture.com/To-Z/Tunisia.html"
     }
   ]
 }

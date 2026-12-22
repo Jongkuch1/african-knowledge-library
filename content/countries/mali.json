@@ -6,50 +6,249 @@
   "region": "Western Africa",
   "capital": "Bamako",
   "areaKm2": 1240192,
-  "population": 22395489,
-  "populationNote": "2022 census",
-  "languages": "13 national languages including Bambara, Fula, Soninke, Songhay and Tamasheq",
+  "population": 22634423,
+  "populationNote": "2025 estimate",
+  "languages": "Bambara (official), French 17.2%, Peuhl/Foulfoulbe/Fulani 9.4%, Dogon 7.2%, Maraka/Soninke 6.4%, Malinke 5.6%, Sonrhai/Djerma 5.6%, Minianka 4.3%, Tamacheq 3.5%, Senoufo 2.6%, Bobo 2.1%, other 6.3%, unspecified 0.7% (2009)",
   "currency": "West African CFA franc",
   "independenceDate": "1960-09-22",
   "independenceFrom": "France",
-  "summary": "Three great empires, Ghana, Mali and Songhai, covered parts of this land. They controlled gold and salt trade across the Sahara, and Timbuktu became known for its scholars and manuscripts. France conquered the area in the late 19th century. French stopped being an official language in 2023.",
+  "summary": "Mali takes its name from the empire that Sunjata founded in the 13th century. Timbuktu, Djenné and Gao were centres of trade and Islamic learning, and thousands of old manuscripts survive. Since 2012 the north and centre have been torn by an armed insurgency.",
+  "sections": [
+    {
+      "heading": "The great empires",
+      "text": "Three empires controlled the gold and salt routes here in turn. Ghana came first. Sunjata's victory over the Sosso at Kirina, around 1235, opened the way for Mali, which by the 14th century was the largest and richest state in West Africa. Mansa Musa's pilgrimage to Mecca in 1324 made it famous. Songhai took over in the 15th century, until a Moroccan army with guns beat it at Tondibi in 1591."
+    },
+    {
+      "heading": "French rule and independence",
+      "text": "Smaller states such as Ségou followed, and then the Muslim empire of Umar Tall. France finished its conquest in 1898 and called the land French Sudan. It joined with Senegal in the Mali Federation, which became independent in June 1960 and broke apart in August. Mali declared itself a republic on 22 September."
+    },
+    {
+      "heading": "Since independence",
+      "text": "Modibo Keïta's socialist government fell to a coup in 1968. Moussa Traoré ruled until protests and the army removed him in 1991, and twenty years of elected government followed. In 2012 a Tuareg rebellion and a coup let jihadist groups take the north. French troops drove them from the towns the next year. The army seized power again in 2020 and 2021, and the French left in 2022. In April 2026 jihadists and Tuareg rebels attacked seven cities on the same day and killed the defence minister."
+    },
+    {
+      "heading": "Music, cloth and writing",
+      "text": "Griots, called jeliw, still recite the epic of Sunjata, and Malian musicians are known across the world. Bogolanfini cloth is dyed with leaves and painted with mud. People eat rice in the cities and millet in the villages, and riz au gras is the dish for parties. Every year the people of Djenné gather to replaster their great mud-brick mosque."
+    }
+  ],
   "events": [
     {
+      "year": 300,
+      "title": "Ghana Empire",
+      "text": "Ghana controls much of the region's gold and salt trade."
+    },
+    {
       "year": 1235,
-      "title": "Sundiata founds the Mali Empire",
-      "text": "His victory over the Sosso opens the way for a new empire."
+      "title": "Sunjata and the Mali Empire",
+      "text": "His victory at Kirina leads to a new empire."
     },
     {
       "year": 1324,
       "title": "Mansa Musa's pilgrimage",
-      "text": "The emperor travels to Mecca with so much gold that chroniclers write about it for years."
+      "text": "His visit to Cairo and Mecca spreads the fame of Mali's gold."
+    },
+    {
+      "year": 1464,
+      "title": "Songhai rises",
+      "text": "Sunni Ali starts to build an empire from Gao."
+    },
+    {
+      "year": 1591,
+      "title": "Battle of Tondibi",
+      "text": "A Moroccan army defeats Songhai."
+    },
+    {
+      "year": 1898,
+      "title": "French conquest",
+      "text": "The area becomes French Sudan."
     },
     {
       "year": 1960,
       "title": "Independence",
-      "text": "Mali is proclaimed a republic on 22 September 1960, after its federation with Senegal breaks up."
+      "text": "Mali becomes a republic on 22 September after its union with Senegal breaks up."
+    },
+    {
+      "year": 1968,
+      "title": "Military coup",
+      "text": "Moussa Traoré overthrows Modibo Keïta."
+    },
+    {
+      "year": 1991,
+      "title": "Dictatorship ends",
+      "text": "Protests and the army bring Traoré down."
+    },
+    {
+      "year": 2012,
+      "title": "The north is lost",
+      "text": "Rebels and jihadists take Timbuktu, Gao and Kidal."
+    },
+    {
+      "year": 2013,
+      "title": "French intervention",
+      "text": "Troops retake the northern towns."
     },
     {
       "year": 2020,
       "title": "Coup",
-      "text": "The army takes power in August 2020 and again in May 2021."
+      "text": "Soldiers remove President Ibrahim Boubacar Keïta. A second coup follows in 2021."
+    },
+    {
+      "year": 2026,
+      "title": "Attacks on seven cities",
+      "text": "Jihadists and Tuareg separatists strike together on 25 April. The defence minister is killed, and Kidal is lost for some months."
     }
   ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Hombori Tondo, 1,155 m"
+        },
+        {
+          "label": "Land",
+          "value": "Mostly flat to rolling northern plains covered by sand; savanna in south, rugged hills in northeast"
+        },
+        {
+          "label": "Climate",
+          "value": "Subtropical to arid; hot and dry (February to June); rainy, humid, and mild (June to November); cool and dry (November to February)"
+        },
+        {
+          "label": "Coast",
+          "value": "None. The country is landlocked"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Gold, phosphates, kaolin, salt, limestone, uranium, gypsum, granite, hydropower"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Bambara 33.3%, Fulani (Peuhl) 13.3%, Sarakole/Soninke/Marka 9.8%, Senufo/Manianka 9.6%, Malinke 8.8%, Dogon 8.7%, Sonrai 5.9%, Bobo 2.1%, Tuareg/Bella 1.7%, other Malian 6%, from members of Economic Community of West Africa 0.4%, other 0.3% (2018)"
+        },
+        {
+          "label": "Religions",
+          "value": "Muslim 93.9%, Christian 2.8%, traditional religions 0.7%, none 2.5% (2018)"
+        },
+        {
+          "label": "Median age",
+          "value": "16.5 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "63.2 years (2024)"
+        },
+        {
+          "label": "People who can read",
+          "value": "35.5% (2018)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "46.2% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Bamako (capital) 2.929 million (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Maize, rice, millet, sorghum, onions, okra, sugarcane, cotton, mangoes/guavas, sweet potatoes (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Food processing; construction; phosphate and gold mining"
+        },
+        {
+          "label": "Main exports",
+          "value": "Gold, cotton, oil seeds, fertilizers, gum resins (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "53% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "35% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "Name derives from the Mali Empire of the 13th to 16th centuries A.D.; the Mali name may come from a local ethnic group, the Malinke, whose name is derived from the words ma, meaning \"mother,\" and dink, meaning \"child\", a reference to the matrilinear descent of Malinke families"
+        },
+        {
+          "label": "The capital's name",
+          "value": "The origin of the name is unclear, but it comes from the Bambara language and can refer either to a crocodile or to a person's name"
+        },
+        {
+          "label": "National day",
+          "value": "Independence Day, 22 September (1960)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"Le Mali\" (Mali)"
+        },
+        {
+          "label": "National symbol",
+          "value": "Great Mosque of Djenne"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 4,
+    "sites": [
+      {
+        "name": "Old Towns of Djenné",
+        "kind": "cultural"
+      },
+      {
+        "name": "Timbuktu",
+        "kind": "cultural"
+      },
+      {
+        "name": "Cliff of Bandiagara (Land of the Dogons)",
+        "kind": "mixed"
+      },
+      {
+        "name": "Tomb of Askia",
+        "kind": "cultural"
+      }
+    ]
+  },
   "sources": [
     {
-      "title": "Mali",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Mali"
+      "title": "Mali country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-13881370"
     },
     {
-      "title": "History of Mali",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Mali"
+      "title": "Mali, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/ml.json"
     },
     {
-      "publisher": "Wikipedia",
-      "title": "Mansa Musa",
-      "url": "https://en.wikipedia.org/wiki/Mansa_Musa"
+      "title": "Culture of Mali",
+      "publisher": "Countries and Their Cultures",
+      "url": "https://www.everyculture.com/Ja-Ma/Mali.html"
+    },
+    {
+      "title": "Handling JNIM's Threat to the Sahel's Urban Heartlands",
+      "publisher": "International Crisis Group",
+      "url": "https://www.crisisgroup.org/brf/africa/burkina-faso-mali-niger/b213-handling-jnims-threat-sahels-urban-heartlands"
     }
   ]
 }

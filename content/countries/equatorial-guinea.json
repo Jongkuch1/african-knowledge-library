@@ -5,46 +5,204 @@
   "officialName": "Republic of Equatorial Guinea",
   "region": "Central Africa",
   "capital": "Ciudad de la Paz",
-  "areaKm2": 28050,
+  "areaKm2": 28051,
   "population": 1795834,
-  "populationNote": "2025 estimate",
-  "languages": "Spanish, French, Portuguese",
+  "populationNote": "2024 estimate",
+  "languages": "Spanish (official) 67.6%, other (includes Fang, Bubi, Portuguese (official), French (official), Fa d'Ambo spoken in Annobon) 32.4% (1994)",
   "currency": "Central African CFA franc",
   "independenceDate": "1968-10-12",
   "independenceFrom": "Spain",
-  "summary": "This is the only African country where Spanish is the main official language. It has a mainland part, Río Muni, and several islands including Bioko, home of the Bubi people. Most of the population is Fang. The capital moved from Malabo to Ciudad de la Paz in January 2026.",
+  "summary": "Equatorial Guinea is made up of a square of rainforest on the mainland and several islands, with Malabo, its capital, on Bioko. It is the only country in Africa where Spanish is the main official language. Oil brought great wealth from the 1990s, but most people have seen little of it.",
+  "sections": [
+    {
+      "heading": "Before colonial rule",
+      "text": "Forest peoples lived on the mainland before Bantu-speaking groups arrived in about the second millennium BC. Bioko has had people since at least 1000 BC. Portuguese sailors sighted the island in the early 1470s, and Portugal soon claimed it."
+    },
+    {
+      "heading": "Spanish rule and independence",
+      "text": "Portugal passed the territory to Spain in 1778 in exchange for land in South America. Between 1827 and 1843 the British navy used Malabo as a base against slave ships. In 1900 a treaty with France left Spain with Bioko and the small mainland area of Río Muni. Independence came on 12 October 1968."
+    },
+    {
+      "heading": "Since independence",
+      "text": "The first president, Francisco Macías Nguema, ruled by terror. By some estimates a third of the people were killed or fled. His nephew, Teodoro Obiang Nguema Mbasogo, overthrew him in 1979 and has been in power ever since, longer than almost any other president in the world. Large oil and gas finds were announced in the mid-1990s. Production peaked in 2004."
+    },
+    {
+      "heading": "Languages and peoples",
+      "text": "Spanish is used in schools and government, and French and Portuguese are official too. Fang is the largest community and lives mostly on the mainland. The Bubi are the first people of Bioko, and the island of Annobón has its own Portuguese-based creole."
+    }
+  ],
   "events": [
     {
+      "year": 1471,
+      "title": "Portuguese ships reach Bioko",
+      "text": "The island is named Fernando Po after the navigator."
+    },
+    {
       "year": 1778,
-      "title": "Spain gains the territory",
-      "text": "Portugal hands Bioko, Annobón and rights on the mainland to Spain."
+      "title": "Spain takes over",
+      "text": "Portugal gives up the islands and trading rights on the coast."
+    },
+    {
+      "year": 1827,
+      "title": "British naval base",
+      "text": "Britain leases Malabo to fight the slave trade, and stays until 1843."
+    },
+    {
+      "year": 1900,
+      "title": "Borders agreed",
+      "text": "A treaty with France leaves Spain with Río Muni on the mainland."
     },
     {
       "year": 1968,
       "title": "Independence",
-      "text": "The country becomes independent from Spain on 12 October 1968."
+      "text": "The country leaves Spanish rule on 12 October."
     },
     {
       "year": 1979,
-      "title": "Coup",
-      "text": "Teodoro Obiang takes power on 3 August 1979."
+      "title": "Obiang takes power",
+      "text": "He overthrows his uncle, Francisco Macías Nguema."
+    },
+    {
+      "year": 1996,
+      "title": "Large oil finds",
+      "text": "New offshore reserves change the economy."
+    },
+    {
+      "year": 2004,
+      "title": "Coup plot",
+      "text": "Foreign mercenaries are arrested over a plan to seize power."
     },
     {
       "year": 2026,
-      "title": "A new capital",
-      "text": "Ciudad de la Paz replaces Malabo as the capital in January 2026."
+      "title": "New capital",
+      "text": "A decree on 2 January moves the capital from Malabo to Ciudad de la Paz on the mainland."
     }
   ],
-  "sources": [
+  "facts": [
     {
-      "title": "Equatorial Guinea",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Equatorial_Guinea"
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Pico Basile, 3,008 m"
+        },
+        {
+          "label": "Land",
+          "value": "Coastal plains rise to interior hills; islands are volcanic"
+        },
+        {
+          "label": "Climate",
+          "value": "Tropical; always hot, humid"
+        },
+        {
+          "label": "Coast",
+          "value": "296 km"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Petroleum, natural gas, timber, gold, bauxite, diamonds, tantalum, sand and gravel, clay"
+        }
+      ]
     },
     {
-      "title": "History of Equatorial Guinea",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Equatorial_Guinea"
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Fang 78.1%, Bubi 9.4%, Ndowe 2.8%, Nanguedambo 2.7%, Bisio 0.9%, foreigner 5.3%, other 0.7%, unspecified 0.2% (2011)"
+        },
+        {
+          "label": "Religions",
+          "value": "Roman Catholic 88%, Protestant 5%, Muslim 2%, other 5% (traditional religions, Baha'i, Jewish) (2015)"
+        },
+        {
+          "label": "Median age",
+          "value": "22.3 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "63.9 years (2024)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "74.4% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Malabo (capital until January 2026) 297,000 (2018)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Sweet potatoes, cassava, plantains, oil palm fruit, root vegetables, bananas, coconuts, coffee, cocoa beans, chicken (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Petroleum, natural gas, sawmilling"
+        },
+        {
+          "label": "Main exports",
+          "value": "Crude petroleum, natural gas, alcohols, wood, scrap iron (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "67% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "60% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "The country is named for the Guinea region of West Africa that lies along the Gulf of Guinea and stretches north to the Sahel; the \"equatorial\" refers to the fact that the country lies just north of the Equator"
+        },
+        {
+          "label": "The capital's name",
+          "value": "Ciudad de la Paz is Spanish for \"city of peace\". It took over from Malabo in January 2026"
+        },
+        {
+          "label": "National day",
+          "value": "Independence Day, 12 October (1968)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"Caminemos pisando la senda\" (Let Us Tread the Path)"
+        },
+        {
+          "label": "National symbol",
+          "value": "Silk cotton tree"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 0,
+    "sites": []
+  },
+  "sources": [
+    {
+      "title": "Equatorial Guinea country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-13317174"
+    },
+    {
+      "title": "Equatorial Guinea, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/ek.json"
+    },
+    {
+      "title": "Decreto Ley por el que se declara la Ciudad de la Paz capital",
+      "publisher": "Government of Equatorial Guinea",
+      "url": "https://www.guineaecuatorialpress.com/index.php/noticias/decreto_ley_por_el_que_se_declara_la_ciudad_de_la_paz_djibloho_capital_de_la_republica_de_guinea_ecuatorial"
     }
   ]
 }

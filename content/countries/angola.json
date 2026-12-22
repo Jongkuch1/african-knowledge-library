@@ -6,45 +6,217 @@
   "region": "Southern Africa",
   "capital": "Luanda",
   "areaKm2": 1246700,
-  "population": 36604681,
-  "populationNote": "2024 census",
-  "languages": "Portuguese",
+  "population": 38984796,
+  "populationNote": "2025 estimate",
+  "languages": "Portuguese 71.2% (official), Umbundu 23%, Kikongo 8.2%, Kimbundu 7.8%, Chokwe 6.5%, Nhaneca 3.4%, Nganguela 3.1%, Fiote 2.4%, Kwanhama 2.3%, Muhumbi 2.1%, Luvale 1%, other 3.6% (2014)",
   "currency": "Angolan kwanza",
   "independenceDate": "1975-11-11",
   "independenceFrom": "Portugal",
-  "summary": "States had formed in the region by the 13th century. The Kingdom of Kongo grew strong in the north from the 14th century, with Ndongo and Matamba to its south. Portugal made contact with Kongo in 1483 and began colonising the coast in the 16th century, though the colony only reached its present borders in the early 20th.",
-  "events": [
+  "summary": "Angola sits on the Atlantic coast of southern Africa and is one of the continent's big oil producers. The kingdoms of Kongo and Ndongo grew here long before the Portuguese came. Independence in 1975 was followed by a civil war that lasted 27 years.",
+  "sections": [
     {
-      "year": 1483,
-      "title": "Portuguese ships reach Kongo",
-      "text": "Portuguese explorers open relations with the Kingdom of Kongo."
+      "heading": "Before colonial rule",
+      "text": "Bantu-speaking farmers settled the area from about the 6th century, and by the 10th century they had formed several kingdoms. Kongo, in the north, became the strongest and was well established by the 1300s. Ndongo lay to its south. Its best-known ruler, Nzinga Mbande, was a diplomat and then a queen who held the Portuguese back through a reign of nearly 40 years in the 17th century."
     },
     {
-      "year": 1624,
-      "title": "Nzinga takes power in Ndongo",
-      "text": "Queen Nzinga begins a reign spent resisting Portuguese expansion. She later rules Matamba too."
+      "heading": "Slave trade and Portuguese rule",
+      "text": "Portuguese ships arrived in 1483, and Luanda was founded in 1575. Between 1580 and 1680 more than a million people were taken from here to Brazil, and the whole trade may have cost the area as many as four million. The borders were drawn at the Berlin Conference of 1884-85. Forced labour lasted until 1961, when revolts on the coffee plantations were put down with great loss of life."
+    },
+    {
+      "heading": "War and peace",
+      "text": "Three movements fought the Portuguese: the MPLA, UNITA and the FNLA. When Portugal left in 1975 it handed power to none of them, and they turned on each other. Cuban troops backed the MPLA and South Africa backed UNITA. The war ended in 2002 after UNITA's leader, Jonas Savimbi, was killed. José Eduardo dos Santos led the country for 38 years until João Lourenço took over in 2017."
+    },
+    {
+      "heading": "Food, craft and writing",
+      "text": "Coastal cooking uses plenty of seafood, while herding families in the south-west depend on milk. Political poetry is a strong tradition, and the first president, Agostinho Neto, was himself a poet. Oral stories include Ovimbundu trickster tales and the mermaids of Luanda. In the east, Chokwe storytellers draw sona figures in the sand as they speak. Angolan music shares deep roots with the music of Brazil."
+    }
+  ],
+  "events": [
+    {
+      "year": 1300,
+      "title": "Kingdom of Kongo",
+      "text": "Kongo grows strong in the north during the 1300s and stretches into today's two Congo republics."
+    },
+    {
+      "year": 1483,
+      "title": "The Portuguese arrive",
+      "text": "Trade, missionaries and then the slave trade follow."
+    },
+    {
+      "year": 1575,
+      "title": "Luanda is founded",
+      "text": "The Portuguese make it their main base on the coast."
+    },
+    {
+      "year": 1836,
+      "title": "Slave trade abolished in law",
+      "text": "Portugal officially bans the trade."
+    },
+    {
+      "year": 1885,
+      "title": "Borders set in Berlin",
+      "text": "European powers agree on Angola's outline. Portugal doesn't control much of the land inside it until about 1930."
+    },
+    {
+      "year": 1961,
+      "title": "The war against Portugal begins",
+      "text": "Revolts on coffee plantations end forced labour, and the armed struggle starts."
     },
     {
       "year": 1975,
-      "title": "Independence",
-      "text": "Angola becomes independent from Portugal on 11 November 1975."
+      "title": "Independence and civil war",
+      "text": "Portugal leaves on 11 November. The MPLA holds Luanda while UNITA and the FNLA set up a rival government in Huambo."
+    },
+    {
+      "year": 1988,
+      "title": "Foreign troops agree to leave",
+      "text": "South Africa accepts Namibia's independence in exchange for Cuban troops leaving Angola."
+    },
+    {
+      "year": 2002,
+      "title": "Peace",
+      "text": "Jonas Savimbi is killed and UNITA signs a ceasefire with the government."
+    },
+    {
+      "year": 2017,
+      "title": "A new president",
+      "text": "João Lourenço replaces José Eduardo dos Santos after 38 years."
     }
   ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Moco, 2,620 m"
+        },
+        {
+          "label": "Land",
+          "value": "Narrow coastal plain rises abruptly to vast interior plateau"
+        },
+        {
+          "label": "Climate",
+          "value": "Semiarid in south and along coast to Luanda; north has cool, dry season (May to October) and hot, rainy season (November to April)"
+        },
+        {
+          "label": "Coast",
+          "value": "1,600 km"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Petroleum, diamonds, iron ore, phosphates, copper, feldspar, gold, bauxite, uranium"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Ovimbundu 37%, Kimbundu 25%, Bakongo 13%, Mestico (mixed European and native African) 2%, European 1%, other 22%"
+        },
+        {
+          "label": "Religions",
+          "value": "Roman Catholic 41.1%, Protestant 38.1%, other 8.6%, none 12.3% (2014)"
+        },
+        {
+          "label": "Median age",
+          "value": "16.6 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "62.9 years (2024)"
+        },
+        {
+          "label": "People who can read",
+          "value": "66.2% (2015)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "68.7% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Luanda (capital) 9.292 million, Lubango 959,000, Cabinda 905,000, Benguela 809,000, Malanje 783,000 (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Cassava, bananas, maize, sweet potatoes, sugarcane, tomatoes, pineapples, onions, potatoes, citrus fruits (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Petroleum; diamonds, iron ore, phosphates, feldspar, bauxite, uranium, and gold; cement; basic metal products; fish processing; food processing, brewing, tobacco products, sugar; textiles; ship repair"
+        },
+        {
+          "label": "Main exports",
+          "value": "Crude petroleum, diamonds, natural gas, ships, refined petroleum (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "48.5% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "45% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "In the 15th century, Portuguese explorers derived the name from the title \"N'gola,\" which was held by kings of the Ndongo"
+        },
+        {
+          "label": "The capital's name",
+          "value": "The Portuguese named the city São Paulo da Assunção de Loanda (Saint Paul of the Assumption of Loanda); over time, it was shortened to \"Luanda,\" which may derive from a Bantu word meaning \"tax\" or \"duty,\" in reference to local people paying their dues to the king of the Congo"
+        },
+        {
+          "label": "National day",
+          "value": "Independence Day, 11 November (1975)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"Angola Avante\" (Forward Angola)"
+        },
+        {
+          "label": "National symbol",
+          "value": "Giant black sable antelope (Palanca negra gigante)"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 1,
+    "sites": [
+      {
+        "name": "Mbanza-Kongo",
+        "kind": "cultural"
+      }
+    ]
+  },
   "sources": [
     {
-      "title": "Angola",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Angola"
+      "title": "Angola country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-13036732"
     },
     {
-      "title": "History of Angola",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Angola"
+      "title": "Angola, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/ao.json"
     },
     {
-      "publisher": "Wikipedia",
-      "title": "Nzinga of Ndongo and Matamba",
-      "url": "https://en.wikipedia.org/wiki/Nzinga_of_Ndongo_and_Matamba"
+      "title": "Culture of Angola",
+      "publisher": "Countries and Their Cultures",
+      "url": "https://www.everyculture.com/A-Bo/Angola.html"
     }
   ]
 }

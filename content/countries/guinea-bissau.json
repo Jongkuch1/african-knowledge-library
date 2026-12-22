@@ -6,50 +6,232 @@
   "region": "Western Africa",
   "capital": "Bissau",
   "areaKm2": 36125,
-  "population": 2080000,
-  "populationNote": "2023 estimate",
-  "languages": "Portuguese",
+  "population": 2132325,
+  "populationNote": "2024 estimate",
+  "languages": "Portuguese-based Creole, Portuguese (official; largely used as a second or third language), Pular (a Fula language), Mandingo",
   "currency": "West African CFA franc",
   "independenceDate": "1973-09-24",
   "independenceFrom": "Portugal",
-  "summary": "This land belonged to the kingdom of Kaabu, which grew out of the Mali Empire. Portugal claimed the coast from the 16th century. The PAIGC, led by Amílcar Cabral, fought a war of independence from 1963. Cabral was killed months before independence was declared.",
+  "summary": "Guinea-Bissau is a low, wet country of rivers and mangroves, with the Bijagós islands off its coast. It won independence from Portugal by war. Cashew nuts bring in most of its foreign money, and coups have interrupted nearly every government.",
+  "sections": [
+    {
+      "heading": "Before colonial rule",
+      "text": "The area belonged to the world of the Mali Empire, through a tributary kingdom called Kaabu that later stood on its own. Coastal peoples such as the Papel, Manjaco and Bijagós farmed rice, fished and traded. Portuguese ships came in the 1440s and turned the rivers into a centre of the slave trade."
+    },
+    {
+      "heading": "Portuguese rule and the war",
+      "text": "For centuries Portugal held little more than a few forts, and it didn't control the interior until about 1915. Amílcar Cabral founded the PAIGC in 1956 and led an armed struggle from 1963. He was assassinated in January 1973. His party declared independence that September, and Portugal accepted it in 1974 after its own revolution."
+    },
+    {
+      "heading": "Since independence",
+      "text": "Luís Cabral, Amílcar's half-brother, was the first president. João Bernardo Vieira overthrew him in 1980. Years of mutinies and coups followed, and Vieira was assassinated in 2009. José Mário Vaz, elected in 2014, was the first president to finish a full term. Umaro Sissoco Embaló took office in 2020. Soldiers overthrew him in November 2025, just before election results were due, and have put off a new vote until 2028."
+    },
+    {
+      "heading": "Food, writing and ceremony",
+      "text": "Coastal people eat rice, and inland people eat millet, with sauces of palm oil or peanut, tomato, onion and fish. Funerals and other life ceremonies bring whole communities together and usually call for the killing of livestock. Amílcar Cabral's speeches are still read around the world. Newer writers publish in Crioulo as well as Portuguese."
+    }
+  ],
   "events": [
     {
-      "year": 1537,
+      "year": 1250,
       "title": "Kaabu",
-      "text": "Kaabu becomes independent of Mali and lasts until 1867."
+      "text": "A kingdom tied to the Mali Empire rules the interior."
+    },
+    {
+      "year": 1446,
+      "title": "The Portuguese arrive",
+      "text": "The coast is run from Cabo Verde and becomes part of the slave trade."
+    },
+    {
+      "year": 1879,
+      "title": "A separate colony",
+      "text": "Portuguese Guinea gets its own government."
+    },
+    {
+      "year": 1915,
+      "title": "The interior falls",
+      "text": "Military campaigns give Portugal control of the mainland."
+    },
+    {
+      "year": 1956,
+      "title": "PAIGC founded",
+      "text": "Amílcar Cabral and others form the independence party."
     },
     {
       "year": 1963,
       "title": "War of independence",
-      "text": "The PAIGC starts its armed struggle against Portuguese rule."
+      "text": "The PAIGC takes up arms against Portugal."
     },
     {
       "year": 1973,
-      "title": "Independence declared",
-      "text": "Independence is declared on 24 September 1973. Portugal recognises it on 10 September 1974."
+      "title": "Cabral is assassinated",
+      "text": "The party declares independence later in the year, on 24 September."
+    },
+    {
+      "year": 1974,
+      "title": "Portugal recognises independence",
+      "text": "This comes after the revolution in Lisbon."
+    },
+    {
+      "year": 1980,
+      "title": "Coup",
+      "text": "João Bernardo Vieira takes power, and the plan to unite with Cabo Verde ends."
+    },
+    {
+      "year": 1998,
+      "title": "Civil war",
+      "text": "An army mutiny leads to Vieira's fall the next year."
+    },
+    {
+      "year": 2014,
+      "title": "Return to elections",
+      "text": "José Mário Vaz is elected and serves a full term."
     },
     {
       "year": 2025,
-      "title": "Coup",
-      "text": "The army takes power on 26 November 2025."
+      "title": "Another coup",
+      "text": "Soldiers take power in November, three days after an election. The vote to replace them has been put off to 2028."
     }
   ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Dongol Ronde, 277 m"
+        },
+        {
+          "label": "Land",
+          "value": "Mostly low-lying coastal plain with a deeply indented estuarine coastline rising to savanna in east; numerous off-shore islands including the Arquipelago Dos Bijagos consisting of 18 main islands and many small islets"
+        },
+        {
+          "label": "Climate",
+          "value": "Tropical; generally hot and humid; monsoonal-type rainy season (June to November) with southwesterly winds; dry season (December to May) with northeasterly harmattan winds"
+        },
+        {
+          "label": "Coast",
+          "value": "350 km"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Fish, timber, phosphates, bauxite, clay, granite, limestone, unexploited deposits of petroleum"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Balanta 30%, Fulani 30%, Manjaco 14%, Mandinga 13%, Papel 7%, unspecified smaller ethnic groups 6% (2015)"
+        },
+        {
+          "label": "Religions",
+          "value": "Muslim 46.1%, folk religions 30.6%, Christian 18.9%, other or unaffiliated 4.4% (2020)"
+        },
+        {
+          "label": "Median age",
+          "value": "18.5 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "64.5 years (2024)"
+        },
+        {
+          "label": "People who can read",
+          "value": "63.9% (2022)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "45.5% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Bissau (capital) 664,000 (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Rice, groundnuts, cashews, root vegetables, oil palm fruit, plantains, cassava, coconuts, vegetables, sweet potatoes (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Agricultural products processing, beer, soft drinks"
+        },
+        {
+          "label": "Main exports",
+          "value": "Coconuts/brazil nuts/cashews, fish, fish oil, processed crustaceans, malt extract (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "37.4% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "33% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "The country is partly named after the Guinea region of West Africa that lies along the Gulf of Guinea; the name itself is derived from the Tuareg word aginaw, meaning \"black people;\" Bissau, the name of the capital city, distinguishes the country from neighboring Guinea and is derived from the local Bijuga people"
+        },
+        {
+          "label": "The capital's name",
+          "value": "The name is derived from the local Bijuga people and is used to distinguish the country from neighboring Guinea"
+        },
+        {
+          "label": "National day",
+          "value": "Independence Day, 24 September (1973)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"Esta e a Nossa Patria Bem Amada\" (This is Our Beloved Country)"
+        },
+        {
+          "label": "National symbol",
+          "value": "Black star"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 1,
+    "sites": [
+      {
+        "name": "Coastal and Marine Ecosystems of the Bijagós Archipelago - Omatí Minhô",
+        "kind": "natural"
+      }
+    ]
+  },
   "sources": [
     {
-      "title": "Guinea-Bissau",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Guinea-Bissau"
+      "title": "Guinea-Bissau country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.co.uk/news/world-africa-13443186"
     },
     {
-      "title": "History of Guinea-Bissau",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Guinea-Bissau"
+      "title": "Guinea-Bissau, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/pu.json"
     },
     {
-      "publisher": "Wikipedia",
-      "title": "Kaabu",
-      "url": "https://en.wikipedia.org/wiki/Kaabu"
+      "title": "Culture of Guinea-Bissau",
+      "publisher": "Countries and Their Cultures",
+      "url": "https://www.everyculture.com/Ge-It/Guinea-Bissau.html"
+    },
+    {
+      "title": "Guinea-Bissau's military leaders delay return to civilian rule until 2028",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm879e5yxjq5o"
     }
   ]
 }

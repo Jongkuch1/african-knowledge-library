@@ -158,13 +158,13 @@ Everything is JSON under `/api`.
 
 ## Where the facts come from
 
-Country facts and dates mostly cite Wikipedia. Community knowledge cites UNESCO and FAO where they have a record. Full book texts come from the public domain books on Project Gutenberg, with its name and licence text taken out as its terms ask. Map outlines are from Natural Earth.
+Country pages cite the CIA World Factbook, BBC country profiles, Countries and Their Cultures, and news reports for recent years. Biographies, kingdoms and history cite Britannica, South African History Online, BlackPast, World History Encyclopedia, museums, universities and the Nobel Prize. Community knowledge cites UNESCO and FAO. Open wikis are not accepted as sources, and `npm run check:content` refuses them. Full book texts come from the public domain books on Project Gutenberg, with its name and licence text taken out as its terms ask. Map outlines are from Natural Earth.
 
 `npm run check:sources` looks for each year in the pages it cites. That catches a wrong date. It can't tell if the sentence around the date is right, so mistakes are still possible, and each page has a form to report them.
 
 ## Known limits
 
-- Every country has a page, but most are short. This is a start and not a full history.
+- Every country has a page with its history, people, economy and dates. It's still an introduction and not a full history.
 - The site is in English only for now.
 - Editors have to look at the Review page. The app doesn't send email, so a reader who forgets their password can't reset it yet.
 - Books built around pictures link to the original, since the reader shows text only.

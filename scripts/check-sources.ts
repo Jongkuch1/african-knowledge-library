@@ -11,7 +11,7 @@ async function pageText(source: Source): Promise<string> {
   const cached = cache.get(source.url);
   if (cached !== undefined) return cached;
   const get = () => fetch(source.url!, { headers: { 'User-Agent': 'library-source-check/1.0' }, signal: AbortSignal.timeout(30_000) }).catch(() => null);
-  await wait(1500); // Wikipedia turns fast visitors away
+  await wait(1500); // some sites turn fast visitors away
   let res = await get();
   if (res?.status === 429) {
     await wait(Math.min(Number(res.headers.get('retry-after')) || 10, 60) * 1000);

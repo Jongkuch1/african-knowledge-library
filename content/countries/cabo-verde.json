@@ -6,40 +6,221 @@
   "region": "Western Africa",
   "capital": "Praia",
   "areaKm2": 4033,
-  "population": 491233,
-  "populationNote": "2021 census",
-  "languages": "Portuguese, Cape Verdean Creole (national)",
+  "population": 611014,
+  "populationNote": "2024 estimate",
+  "languages": "Portuguese (official), Crioulo (a Portuguese-based creole language with two main dialects)",
   "currency": "Cape Verdean escudo",
   "independenceDate": "1975-07-05",
   "independenceFrom": "Portugal",
-  "summary": "Nobody lived on these ten volcanic islands until Portuguese settlers arrived in the 15th century. The islands became a stop in the transatlantic slave trade in the 16th and 17th centuries. Drought and the end of that trade pushed many people to emigrate. The country has been a stable democracy since the early 1990s.",
+  "summary": "Cabo Verde is a group of islands off West Africa that had no people before the Portuguese landed in the 15th century. Its Crioulo language and its music grew from African and Portuguese roots. More Cabo Verdeans live abroad than at home.",
+  "sections": [
+    {
+      "heading": "Settlement and the slave trade",
+      "text": "Portuguese settlers landed on Santiago in 1462. Most of the first permanent inhabitants were enslaved West Africans, with a small number of Portuguese and fewer Italians and Spaniards. The islands became a depot of the Atlantic slave trade, and later a stop where whalers and steamships took on coal and supplies. Ribeira Grande, the first town, is a World Heritage site today."
+    },
+    {
+      "heading": "The road to independence",
+      "text": "Amílcar Cabral, whose family came from the islands, helped found the independence party PAIGC in 1956. Many Cabo Verdeans fought in its war on the mainland, in Guinea-Bissau. Independence came on 5 July 1975 with a plan to unite the two countries. A coup in Guinea-Bissau in 1980 ended that idea."
+    },
+    {
+      "heading": "Since independence",
+      "text": "One party ran the country until 1990. Since then power has changed hands peacefully through elections, and Cabo Verde is counted among Africa's most stable democracies. Its currency is tied to the euro. Drought has always been the great danger. Bad years in the 20th century pushed many families to leave, above all for Boston and Western Europe."
+    },
+    {
+      "heading": "Language, food and cloth",
+      "text": "People speak Crioulo at home and use Portuguese in school and government. A traditional breakfast is cuscus, a steamed cornbread, with honey and milk or coffee. Rice, beans, fish, potatoes and manioc fill out the day. Weavers make pano, a cotton cloth with West African patterns that was once used as money in trade."
+    }
+  ],
   "events": [
     {
       "year": 1462,
-      "title": "Settlement begins",
-      "text": "The Portuguese found Ribeira Grande, today Cidade Velha, on Santiago."
+      "title": "Settlers land on Santiago",
+      "text": "The islands were empty until then."
+    },
+    {
+      "year": 1495,
+      "title": "Portuguese crown colony",
+      "text": "The king takes direct control."
     },
     {
       "year": 1956,
       "title": "PAIGC founded",
-      "text": "Amílcar Cabral and others start the movement that leads the independence struggle for Cape Verde and Guinea-Bissau."
+      "text": "Amílcar Cabral and others start the party that will fight for independence."
     },
     {
       "year": 1975,
       "title": "Independence",
-      "text": "Cape Verde becomes independent on 5 July 1975."
-    }
-  ],
-  "sources": [
-    {
-      "title": "Cape Verde",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Cape_Verde"
+      "text": "Cabo Verde becomes independent on 5 July."
     },
     {
-      "title": "History of Cape Verde",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Cape_Verde"
+      "year": 1980,
+      "title": "Plan for union dropped",
+      "text": "A coup in Guinea-Bissau ends the idea of one country."
+    },
+    {
+      "year": 1990,
+      "title": "Many parties allowed",
+      "text": "One-party rule ends, and multi-party elections follow."
+    },
+    {
+      "year": 1992,
+      "title": "New constitution",
+      "text": "It writes the multi-party system into law."
+    },
+    {
+      "year": 2013,
+      "title": "Cabo Verde, not Cape Verde",
+      "text": "The government asks other countries to use the Portuguese name."
+    },
+    {
+      "year": 2026,
+      "title": "Two elections in one year",
+      "text": "The PAICV wins parliament in May, and President José Maria Neves is elected again in November."
+    }
+  ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Mt. Fogo (a volcano on Fogo Island), 2,829 m"
+        },
+        {
+          "label": "Land",
+          "value": "Steep, rugged, rocky, volcanic"
+        },
+        {
+          "label": "Climate",
+          "value": "Temperate; warm, dry summer; precipitation meager and erratic"
+        },
+        {
+          "label": "Coast",
+          "value": "965 km"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Salt, basalt rock, limestone, kaolin, fish, clay, gypsum"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Creole (Mulatto) 71%, African 28%, European 1%"
+        },
+        {
+          "label": "Religions",
+          "value": "Roman Catholic 72.5%, Protestant 4% (includes Adventist 1.9%, Nazarene 1.8%, Assembly of God 0.2%, God is Love 0.1%), Christian Rationalism 1.7%, Muslim 1.3%, Jehovah's Witness 1.2%, Church of Jesus Christ 1%, other Christian 1.3%, other 1.2%, none 15.6%, no response 0.4% (2021)"
+        },
+        {
+          "label": "Median age",
+          "value": "29.3 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "74.3 years (2024)"
+        },
+        {
+          "label": "People who can read",
+          "value": "88.5% (2024)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "68% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Praia (capital) 168,000 (2018)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Sugarcane, tomatoes, coconuts, pulses, goat milk, milk, vegetables, bananas, cabbages, onions (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Food and beverages, fish processing, shoes and garments, salt mining, ship repair"
+        },
+        {
+          "label": "Main exports",
+          "value": "Fish, refined petroleum, railway cargo containers, shellfish, garments (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "97.1% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "74% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "The name derives from the Cape Verde (Green Cape) peninsula on the Senegalese coast, the westernmost point of Africa and the nearest mainland to the islands"
+        },
+        {
+          "label": "The capital's name",
+          "value": "The earlier Portuguese name was Villa de Praia (\"Village of the Beach\"); it was shortened to Praia in 1974"
+        },
+        {
+          "label": "National day",
+          "value": "Independence Day, 5 July (1975)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"Cantico da Liberdade\" (Song of Freedom)"
+        },
+        {
+          "label": "National symbol",
+          "value": "Ten five-pointed yellow stars"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 1,
+    "sites": [
+      {
+        "name": "Cidade Velha",
+        "kind": "cultural"
+      },
+      {
+        "name": "Historic Center of Ribeira Grande",
+        "kind": "cultural"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Cabo Verde country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-13148486"
+    },
+    {
+      "title": "Cabo Verde, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/cv.json"
+    },
+    {
+      "title": "Culture of Cabo Verde",
+      "publisher": "Countries and Their Cultures",
+      "url": "https://www.everyculture.com/Bo-Co/Cape-Verde.html"
+    },
+    {
+      "title": "Afrique : grandes recompositions politiques de 2026",
+      "publisher": "African Press Agency",
+      "url": "https://fr.apanews.net/ouest/afrique-les-grandes-recompositions-politiques-de-2026/"
     }
   ]
 }

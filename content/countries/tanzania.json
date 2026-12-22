@@ -5,51 +5,267 @@
   "officialName": "United Republic of Tanzania",
   "region": "Eastern Africa",
   "capital": "Dodoma",
-  "areaKm2": 947303,
-  "population": 67462121,
-  "populationNote": "2024 estimate",
-  "languages": "Swahili, English",
+  "areaKm2": 947300,
+  "population": 69145464,
+  "populationNote": "2025 estimate",
+  "languages": "Kiswahili or Swahili (official), Kiunguja (name for Swahili in Zanzibar), English (official, primary language of commerce, administration, and higher education), Arabic, many local languages",
   "currency": "Tanzanian shilling",
   "independenceDate": "1961-12-09",
   "independenceFrom": "United Kingdom",
-  "summary": "Olduvai Gorge and Laetoli in Tanzania hold some of the most important evidence about early humans. Kilwa and Zanzibar became rich in Indian Ocean trade. Germany took the mainland in the 1880s and Britain followed after the First World War. Tanganyika and Zanzibar joined in 1964. Julius Nyerere made Swahili the language that connects its many peoples.",
+  "summary": "Tanzania joins the mainland, once called Tanganyika, with the islands of Zanzibar. It has Kilimanjaro, the Serengeti and Olduvai Gorge, where some of the earliest human remains were found. Swahili brings together more than 120 ethnic groups.",
+  "sections": [
+    {
+      "heading": "Before colonial rule",
+      "text": "Tools and bones at Olduvai Gorge go back almost two million years. Farmers and herders came in waves over several thousand years. From about the 8th century, Swahili towns such as Kilwa and Zanzibar traded gold, ivory and cloth across the Indian Ocean. Portugal took much of the coast after 1498, and Oman pushed it out by 1699. Zanzibar became a centre for cloves and for the slave trade."
+    },
+    {
+      "heading": "Colonial rule and independence",
+      "text": "Germany took the mainland in the 1880s, and Britain made Zanzibar a protectorate in 1890. From 1905 people across the south rose against forced cotton growing in the Maji Maji war, and German forces starved the area into defeat. Perhaps 200,000 people or more died. Britain governed Tanganyika after the First World War. Julius Nyerere led it to independence on 9 December 1961."
+    },
+    {
+      "heading": "Since independence",
+      "text": "Zanzibar became independent in December 1963, and a revolution a month later overthrew the sultan. The two joined as Tanzania on 26 April 1964. Nyerere's ujamaa policy put millions of farmers into shared villages. It did much for schools and unity and little for the economy. He stepped down in 1985. Samia Suluhu Hassan became the first woman president in 2021. The election of October 2025 was followed by deadly unrest."
+    },
+    {
+      "heading": "Food, music and language",
+      "text": "No meal is complete without a staple, which may be ugali, rice, cassava or plantain depending on the region. The coast cooks with coconut and spices. Taarab music from Zanzibar mixes Arab, Indian and African sounds. Tingatinga painting began in Dar es Salaam in the 1960s. Abdulrazak Gurnah, born in Zanzibar, won the Nobel Prize in Literature in 2021."
+    }
+  ],
   "events": [
     {
-      "year": 1330,
-      "title": "Ibn Battuta visits Kilwa",
-      "text": "He calls it one of the most beautiful towns in the world."
+      "year": -1900000,
+      "title": "Olduvai Gorge",
+      "text": "Early human relatives leave tools and bones in the north."
+    },
+    {
+      "year": 800,
+      "title": "Swahili coast",
+      "text": "Muslim traders settle, and port towns grow."
+    },
+    {
+      "year": 1331,
+      "title": "Kilwa at its height",
+      "text": "Ibn Battuta visits and praises the city."
+    },
+    {
+      "year": 1498,
+      "title": "The Portuguese arrive",
+      "text": "They control much of the coast for two centuries."
+    },
+    {
+      "year": 1699,
+      "title": "Oman takes Zanzibar",
+      "text": "The islands grow into a centre of trade."
+    },
+    {
+      "year": 1885,
+      "title": "German East Africa",
+      "text": "Germany claims the mainland."
     },
     {
       "year": 1905,
       "title": "Maji Maji war",
-      "text": "People across the south rise against German rule. The war lasts until 1907."
+      "text": "People of the south rise against German rule."
     },
     {
       "year": 1961,
-      "title": "Independence of Tanganyika",
-      "text": "Tanganyika is independent from 9 December 1961. Zanzibar follows in December 1963."
+      "title": "Independence",
+      "text": "Tanganyika becomes independent on 9 December."
     },
     {
       "year": 1964,
-      "title": "Tanzania is formed",
-      "text": "Tanganyika and Zanzibar unite on 26 April 1964."
+      "title": "Tanzania",
+      "text": "Zanzibar's revolution is followed by union with the mainland."
+    },
+    {
+      "year": 1967,
+      "title": "Arusha Declaration",
+      "text": "Nyerere sets out his plan for African socialism."
+    },
+    {
+      "year": 1979,
+      "title": "War with Uganda",
+      "text": "Tanzanian troops help remove Idi Amin."
+    },
+    {
+      "year": 1995,
+      "title": "Multi-party election",
+      "text": "The ruling party wins and has won every one since."
+    },
+    {
+      "year": 2021,
+      "title": "Samia Suluhu Hassan",
+      "text": "She becomes president after John Magufuli dies."
+    },
+    {
+      "year": 2025,
+      "title": "Deadly election",
+      "text": "Opposition leaders are kept from standing. An official inquiry later counts at least 518 people killed."
     }
   ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Kilimanjaro (highest point in Africa), 5,895 m"
+        },
+        {
+          "label": "Land",
+          "value": "Plains along coast; central plateau; highlands in north, south"
+        },
+        {
+          "label": "Climate",
+          "value": "Varies from tropical along coast to temperate in highlands"
+        },
+        {
+          "label": "Coast",
+          "value": "1,424 km"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Hydropower, tin, phosphates, iron ore, coal, diamonds, gemstones (including tanzanite, found only in Tanzania), gold, natural gas, nickel"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Mainland, African 99% (of which 95% are Bantu consisting of more than 130 peoples), other 1% (consisting of Asian, European, and Arab); Zanzibar, Arab, African, mixed Arab and African"
+        },
+        {
+          "label": "Religions",
+          "value": "Christian 63.1%, Muslim 34.1%, folk religion 1.1%, Buddhist <1%, Hindu <1%, Jewish <1%, other <1%, unspecified 1.6% (2020)"
+        },
+        {
+          "label": "Median age",
+          "value": "18.8 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "70.8 years (2024)"
+        },
+        {
+          "label": "People who can read",
+          "value": "78.2% (2022)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "37.4% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Dar es Salaam 7.776 million, Mwanza 1.311 million, Zanzibar 800,000 (2023), Dodoma (capital) 262,000 (2018)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Maize, cassava, sweet potatoes, bananas, milk, sugarcane, rice, vegetables, beans, sunflower seeds (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Agricultural processing (sugar, beer, cigarettes, sisal twine); mining (diamonds, gold, and iron), salt, soda ash; cement, oil refining, shoes, apparel, wood products, fertilizer"
+        },
+        {
+          "label": "Main exports",
+          "value": "Gold, refined petroleum, dried legumes, refined copper, coal (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "45.8% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "29% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "The country's name is a combination of the first letters of Tanganyika and Zanzibar, the two states that merged to form Tanzania in 1964"
+        },
+        {
+          "label": "The capital's name",
+          "value": "The name comes from the name of a nearby mountain; the origin of the mountain's name is unclear"
+        },
+        {
+          "label": "National day",
+          "value": "Union Day (Tanganyika and Zanzibar), 26 April (1964)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"Mungu ibariki Afrika\" (God Bless Africa)"
+        },
+        {
+          "label": "National symbol",
+          "value": "Uhuru (freedom) torch, giraffe"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 7,
+    "sites": [
+      {
+        "name": "Ngorongoro Conservation Area",
+        "kind": "mixed"
+      },
+      {
+        "name": "Ruins of Kilwa Kisiwani and Songo Mnara",
+        "kind": "cultural"
+      },
+      {
+        "name": "Serengeti National Park",
+        "kind": "natural"
+      },
+      {
+        "name": "Selous Game Reserve",
+        "kind": "natural"
+      },
+      {
+        "name": "Kilimanjaro National Park",
+        "kind": "natural"
+      },
+      {
+        "name": "Stone Town of Zanzibar",
+        "kind": "cultural"
+      },
+      {
+        "name": "Kondoa Rock-Art Sites",
+        "kind": "cultural"
+      }
+    ]
+  },
   "sources": [
     {
-      "title": "Tanzania",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Tanzania"
+      "title": "Tanzania country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-14095776"
     },
     {
-      "title": "History of Tanzania",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Tanzania"
+      "title": "Tanzania, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/tz.json"
     },
     {
-      "publisher": "Wikipedia",
-      "title": "Ibn Battuta",
-      "url": "https://en.wikipedia.org/wiki/Ibn_Battuta"
+      "title": "Culture of Tanzania",
+      "publisher": "Countries and Their Cultures",
+      "url": "https://www.everyculture.com/Sa-Th/Tanzania.html"
+    },
+    {
+      "title": "Tanzania inquiry says over 500 killed in last year's election violence",
+      "publisher": "Reuters",
+      "url": "https://www.reuters.com/world/africa/tanzania-inquiry-says-over-500-killed-last-years-election-violence-2026-04-23/"
     }
   ]
 }

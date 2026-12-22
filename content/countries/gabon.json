@@ -5,46 +5,232 @@
   "officialName": "Gabonese Republic",
   "region": "Central Africa",
   "capital": "Libreville",
-  "areaKm2": 267668,
-  "population": 2647400,
-  "populationNote": "2026 estimate",
-  "languages": "French",
+  "areaKm2": 267667,
+  "population": 2513738,
+  "populationNote": "2025 estimate",
+  "languages": "French (official), Fang, Myene, Nzebi, Bapounou/Eschira, Bandjabi",
   "currency": "Central African CFA franc",
   "independenceDate": "1960-08-17",
   "independenceFrom": "France",
-  "summary": "Forest peoples were the first inhabitants, and Bantu-speaking communities settled among them later. The Kingdom of Orungu was set up around 1700. Libreville, whose name means free town, was founded in 1849 for people released from a slave ship. France colonised the region in the 19th century.",
-  "events": [
+  "summary": "Gabon is mostly rainforest, with few people and a lot of oil. About 40 ethnic groups live here, the largest being the Fang in the north. The Bongo family held the presidency from 1967 until soldiers removed them in 2023.",
+  "sections": [
     {
-      "year": 1700,
-      "title": "Kingdom of Orungu",
-      "text": "A trading kingdom forms near the mouth of the Ogooué river."
+      "heading": "Before colonial rule",
+      "text": "The Myene were fishing along the coast by the 13th century, and kingdoms such as Loango and Orungu grew up from the early 1300s. The languages weren't written down, so much of this history has been lost. Portuguese traders came in the 1400s for ivory and wood. From the 1760s, for about a century, the main trade was in enslaved people. The Fang were known for keeping out of it."
     },
     {
-      "year": 1849,
-      "title": "Libreville is founded",
-      "text": "People freed from a slave ship settle there."
+      "heading": "French rule and independence",
+      "text": "Coastal chiefs signed treaties with France from 1839, and by 1887 the French had pushed into the interior. Gabon joined French Equatorial Africa in 1910. It became independent on 17 August 1960 with Léon M'ba as president."
+    },
+    {
+      "heading": "Since independence",
+      "text": "Omar Bongo took over when M'ba died in 1967 and ruled until his own death in 2009. He made Gabon a one-party state in 1968 and brought back other parties in the 1990s. His son Ali Bongo followed him. In August 2023, days after Ali Bongo was declared the winner of another disputed election, the army deposed him. General Brice Oligui Nguema took charge. General Brice Oligui Nguema, who led the coup, was elected president in April 2025."
+    },
+    {
+      "heading": "Food, art and ceremony",
+      "text": "Plantain, cassava, peanuts, sugarcane and forest fruits such as bush butter grow well, and people eat much the same foods across the country. Fang carvers are famous for white-faced masks and for the guardian figures that watched over the remains of ancestors. Palm wine is drunk at ceremonies for healing, death and initiation, some of which go on all night."
+    }
+  ],
+  "events": [
+    {
+      "year": 1300,
+      "title": "Coastal kingdoms",
+      "text": "Loango, Orungu and other kingdoms start to grow in the area."
+    },
+    {
+      "year": 1470,
+      "title": "Portuguese traders",
+      "text": "They give the Gabon estuary its name."
+    },
+    {
+      "year": 1760,
+      "title": "The slave trade grows",
+      "text": "It is the main business on the coast for about a century."
+    },
+    {
+      "year": 1839,
+      "title": "First French treaties",
+      "text": "Mpongwe leaders on the coast sign agreements with France."
+    },
+    {
+      "year": 1910,
+      "title": "French Equatorial Africa",
+      "text": "Gabon becomes one of its four territories."
     },
     {
       "year": 1960,
       "title": "Independence",
-      "text": "Gabon becomes independent on 17 August 1960."
+      "text": "Gabon becomes independent on 17 August."
+    },
+    {
+      "year": 1967,
+      "title": "Omar Bongo becomes president",
+      "text": "He rules for 41 years."
+    },
+    {
+      "year": 1990,
+      "title": "Other parties return",
+      "text": "Protests lead to a multi-party system."
+    },
+    {
+      "year": 2009,
+      "title": "Ali Bongo follows his father",
+      "text": "He wins the election held after Omar Bongo's death."
     },
     {
       "year": 2023,
-      "title": "Coup",
-      "text": "The army removes President Ali Bongo on 30 August 2023."
-    }
-  ],
-  "sources": [
-    {
-      "title": "Gabon",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Gabon"
+      "title": "Military coup",
+      "text": "Soldiers remove Ali Bongo in August."
     },
     {
-      "title": "History of Gabon",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Gabon"
+      "year": 2025,
+      "title": "Oligui Nguema elected",
+      "text": "The leader of the coup wins the April election with 94.85 percent."
+    }
+  ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Mont Bengoue, 1,050 m"
+        },
+        {
+          "label": "Land",
+          "value": "Narrow coastal plain; hilly interior; savanna in east and south"
+        },
+        {
+          "label": "Climate",
+          "value": "Tropical; always hot, humid"
+        },
+        {
+          "label": "Coast",
+          "value": "885 km"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Petroleum, natural gas, diamond, niobium, manganese, uranium, gold, timber, iron ore, hydropower"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Fang 23.5%, Shira-Punu'Vii 20.6%, Nzabi-Duma 11.2%, Mbede-Teke 5.6%, Myene 4.4%, Kota-Kele 4.3%, Okande-Tsogho 1.6%, other 12.6%, foreigner 16.2% (2021)"
+        },
+        {
+          "label": "Religions",
+          "value": "Protestant 46.4% (Revival Church 37%, other Protestant 9.4%), Roman Catholic 29.8%, other Christian 4%, Muslim 10.8%, traditional/traditional religions 1.1%, other 0.9%, none 7% (2019-21)"
+        },
+        {
+          "label": "Median age",
+          "value": "22.3 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "70.4 years (2024)"
+        },
+        {
+          "label": "People who can read",
+          "value": "88.9% (2021)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "91% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Libreville (capital) 870,000 (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Oil palm fruit, plantains, cassava, sugarcane, yams, taro, vegetables, maize, groundnuts, game meat (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Petroleum extraction and refining; manganese, gold; chemicals, ship repair, food and beverages, textiles, lumbering and plywood, cement"
+        },
+        {
+          "label": "Main exports",
+          "value": "Crude petroleum, ships, manganese ore, refined petroleum, wood (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "93.5% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "72% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "Name originates from the Portuguese word gabão, meaning \"cloak,\" possibly used by early explorers to describe the shape of the Komo River estuary"
+        },
+        {
+          "label": "The capital's name",
+          "value": "The city was founded in 1849 by freed slaves, and the name means \"free town\" in French"
+        },
+        {
+          "label": "National day",
+          "value": "Independence Day, 17 August (1960)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"La Concorde\" (The Concorde)"
+        },
+        {
+          "label": "National symbol",
+          "value": "Black panther"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 2,
+    "sites": [
+      {
+        "name": "Ecosystem and Relict Cultural Landscape of Lopé-Okanda",
+        "kind": "mixed"
+      },
+      {
+        "name": "Ivindo National Park",
+        "kind": "natural"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Gabon country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-13376333"
+    },
+    {
+      "title": "Gabon, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/gb.json"
+    },
+    {
+      "title": "Culture of Gabon",
+      "publisher": "Countries and Their Cultures",
+      "url": "https://www.everyculture.com/Cr-Ga/Gabon.html"
+    },
+    {
+      "title": "2025 Elections Monitoring",
+      "publisher": "MEWC",
+      "url": "https://www.mewc.org/index.php/tools/political-participation-a-election-monitroing/2025-elections-monitoring"
     }
   ]
 }

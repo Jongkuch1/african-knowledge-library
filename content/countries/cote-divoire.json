@@ -5,41 +5,239 @@
   "officialName": "Republic of Côte d'Ivoire",
   "region": "Western Africa",
   "capital": "Yamoussoukro",
-  "areaKm2": 322462,
-  "population": 33293101,
-  "populationNote": "2026 estimate",
-  "languages": "French",
+  "areaKm2": 322463,
+  "population": 31855971,
+  "populationNote": "2025 estimate",
+  "languages": "French (official), about 60 local languages, of which Dioula is the most widely spoken",
   "currency": "West African CFA franc",
   "independenceDate": "1960-08-07",
   "independenceFrom": "France",
-  "summary": "Several states existed here before colonial rule, among them Gyaaman, the Kong Empire and Baoulé kingdoms. About 78 languages are spoken. Yamoussoukro is the capital, but Abidjan is the largest city and the centre of business. The country is also known in English as Ivory Coast.",
+  "summary": "Côte d'Ivoire grows more cocoa than any other country. Akan, Mandé, Senufo and other peoples built kingdoms here before France took the coast in the 19th century. It was known for calm and growth until a coup in 1999 and two civil wars.",
+  "sections": [
+    {
+      "heading": "Before colonial rule",
+      "text": "Several states grew up between the 15th and 19th centuries. Akan groups leaving the Asante founded the Gyaman, Baoulé and Sanwi kingdoms. Dyula Muslims built the Kong empire in the north in the 18th century, and its scholars drew students from across West Africa. In the late 1800s Samori Touré's empire reached into the north and held off the French for years."
+    },
+    {
+      "heading": "French rule and independence",
+      "text": "France declared a protectorate on the coast in the 1840s and a colony in 1893. Félix Houphouët-Boigny started a union of African farmers in 1944, which grew into a political movement across French West Africa. He became the first president at independence on 7 August 1960 and stayed until his death in 1993."
+    },
+    {
+      "heading": "Since independence",
+      "text": "Cocoa and coffee made the country one of the richest in the region. A coup in 1999 ended the calm. War in 2002 split it between a rebel north and a government south. After the election of 2010 Laurent Gbagbo refused to give way to Alassane Ouattara, and about 3,000 people died before he was removed in 2011. Forest loss, mostly to cocoa farms, has been severe since 1970. Ouattara won a fourth term in October 2025."
+    },
+    {
+      "heading": "Food and festivals",
+      "text": "Rice, maize, millet, yams and cassava make up most meals, with a sauce and some fish or meat. Women do much of the grinding and pounding. For Akan families the yam festival is the big thanksgiving of the year. Attiéké, grated and steamed cassava, is on UNESCO's list of living heritage."
+    }
+  ],
   "events": [
+    {
+      "year": 1700,
+      "title": "Akan kingdoms and Kong",
+      "text": "New states rise in the 17th and 18th centuries, from the Baoulé and Sanwi in the south to Kong in the north."
+    },
     {
       "year": 1893,
       "title": "French colony",
-      "text": "France makes the territory a colony."
+      "text": "France formally creates the colony of Côte d'Ivoire."
+    },
+    {
+      "year": 1898,
+      "title": "Samori Touré is captured",
+      "text": "His long war against France comes to an end."
+    },
+    {
+      "year": 1944,
+      "title": "A farmers' union",
+      "text": "Félix Houphouët-Boigny organises African planters."
     },
     {
       "year": 1960,
       "title": "Independence",
-      "text": "The country becomes independent on 7 August 1960, led by Félix Houphouët-Boigny."
+      "text": "The country becomes independent on 7 August."
     },
     {
-      "year": 1983,
-      "title": "A new capital",
-      "text": "Yamoussoukro is named the capital in place of Abidjan."
+      "year": 1993,
+      "title": "Houphouët-Boigny dies",
+      "text": "He had led the country for 33 years."
+    },
+    {
+      "year": 1999,
+      "title": "Military coup",
+      "text": "President Henri Konan Bédié is overthrown."
+    },
+    {
+      "year": 2002,
+      "title": "Civil war",
+      "text": "A failed coup splits the country between north and south."
+    },
+    {
+      "year": 2011,
+      "title": "Second conflict ends",
+      "text": "Laurent Gbagbo is arrested, and Alassane Ouattara takes office."
+    },
+    {
+      "year": 2025,
+      "title": "Ouattara's fourth term",
+      "text": "He wins the October election with 89.77 percent."
     }
   ],
-  "sources": [
+  "facts": [
     {
-      "title": "Ivory Coast",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Ivory_Coast"
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Monts Nimba, 1,752 m"
+        },
+        {
+          "label": "Land",
+          "value": "Mostly flat to undulating plains; mountains in northwest"
+        },
+        {
+          "label": "Climate",
+          "value": "Tropical along coast, semiarid in far north; three seasons, warm and dry (November to March), hot and dry (March to May), hot and wet (June to October)"
+        },
+        {
+          "label": "Coast",
+          "value": "515 km"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Petroleum, natural gas, diamonds, manganese, iron ore, cobalt, bauxite, copper, gold, nickel, tantalum, silica sand, clay, cocoa beans, coffee, palm oil, hydropower"
+        }
+      ]
     },
     {
-      "title": "History of Ivory Coast",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Ivory_Coast"
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Akan 38%, Voltaique or Gur 22%, Northern Mande 22%, Kru 9.1%, Southern Mande 8.6%, other 0.3% (2021)"
+        },
+        {
+          "label": "Religions",
+          "value": "Muslim 42.9%, Catholic 17.2%, Evangelical 11.8%, Methodist 1.7%, other Christian 3.2%, traditional religions 3.6%, other religion 0.5%, none 19.1% (2014)"
+        },
+        {
+          "label": "Median age",
+          "value": "20 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "63.2 years (2024)"
+        },
+        {
+          "label": "People who can read",
+          "value": "50% (2021)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "53.1% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Abidjan (seat of government) 5.686 million (2023), Yamoussoukro (capital) 231,000 (2018)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Yams, cassava, oil palm fruit, cocoa beans, sugarcane, plantains, rice, rubber, maize, cashews (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Foodstuffs, beverages; wood products, oil refining, gold mining, truck and bus assembly, textiles, fertilizer, building materials, electricity"
+        },
+        {
+          "label": "Main exports",
+          "value": "Gold, cocoa beans, rubber, refined petroleum, coconuts/brazil nuts/cashews (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "70.4% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "41% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "Name, which means \"Ivory Coast\" in French, reflects the ivory trade in the region from the 15th to 17th centuries; the French version of the name has been used internationally since 1986, at the country's request"
+        },
+        {
+          "label": "The capital's name",
+          "value": "Formerly a village named N'Gokro, Yamoussoukro is named after Queen Yamoussou, who ruled during the early 20th century; Abidjan's name may have come from a misunderstanding when a French explorer asked a group of women the name of the village, thinking it was a question about what they were doing, they replied \"t'chan m’bi djan,\" which in the Ebrie language means \"I return from cutting leaves,\" so the explorer recorded the name of the locale as Abidjan"
+        },
+        {
+          "label": "National day",
+          "value": "Independence Day, 7 August (1960)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"L'Abidjanaise\" (Song of Abidjan)"
+        },
+        {
+          "label": "National symbol",
+          "value": "Elephant"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 5,
+    "sites": [
+      {
+        "name": "Comoé National Park",
+        "kind": "natural"
+      },
+      {
+        "name": "Historic Grand-Bassam",
+        "kind": "cultural"
+      },
+      {
+        "name": "Mount Nimba Strict Nature Reserve",
+        "kind": "natural"
+      },
+      {
+        "name": "Sudanese-style Mosques",
+        "kind": "cultural"
+      },
+      {
+        "name": "Taï National Park",
+        "kind": "natural"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Côte d'Ivoire country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-13287216"
+    },
+    {
+      "title": "Côte d'Ivoire, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/iv.json"
+    },
+    {
+      "title": "Culture of Côte d'Ivoire",
+      "publisher": "Countries and Their Cultures",
+      "url": "https://www.everyculture.com/Bo-Co/C-te-d-Ivoire.html"
+    },
+    {
+      "title": "Report on Elections in Africa, July to December 2025",
+      "publisher": "African Union Peace and Security Council",
+      "url": "https://amaniafrica-et.org/wp-content/uploads/1327-Rev1-Report-to-the-PSC-on-Elections-in-Africa-EN.pdf"
     }
   ]
 }

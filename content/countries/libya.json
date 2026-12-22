@@ -5,46 +5,241 @@
   "officialName": "State of Libya",
   "region": "Northern Africa",
   "capital": "Tripoli",
-  "areaKm2": 1759541,
+  "areaKm2": 1759540,
   "population": 7361263,
   "populationNote": "2024 estimate",
-  "languages": "Arabic",
+  "languages": "Arabic (official), Italian, English (all widely understood in the major cities); Tamazight (Nafusi, Ghadamis, Suknah, Awjilah, Tamasheq)",
   "currency": "Libyan dinar",
   "independenceDate": "1951-12-24",
   "independenceFrom": "United Kingdom and France (UN trusteeship)",
-  "summary": "Amazigh peoples lived here before Phoenicians, Greeks and Romans built cities on the coast. Tripolitania came under Ottoman rule in 1551. Italy invaded in 1911 and met long resistance, with Omar al-Mukhtar as its best-known leader. Britain and France ran the country after the Second World War.",
+  "summary": "Libya is nearly all desert, with its people gathered along the Mediterranean coast. It has great Greek and Roman ruins and some of Africa's largest oil reserves. Since the fall of Muammar Gaddafi in 2011, rival governments have fought over it.",
+  "sections": [
+    {
+      "heading": "Before colonial rule",
+      "text": "Amazigh peoples have lived here since ancient times. Phoenicians founded the cities of Tripolitania and Greeks founded Cyrene, and under Rome the port of Leptis Magna became one of the grandest cities in Africa. Arab armies brought Islam in 643. The Ottomans took over in the 16th century and joined Tripolitania, Cyrenaica and Fezzan under one governor. Rock art in the Acacus mountains is thousands of years older than any of this."
+    },
+    {
+      "heading": "Italian rule and independence",
+      "text": "Italy invaded in 1911. Libyans in the east held out for years under Omar al-Mukhtar, until Italy put much of the population into concentration camps and broke the resistance in 1931. The Allies drove the Italians and Germans out during the Second World War. Libya became independent on 24 December 1951 as a kingdom under Idris."
+    },
+    {
+      "heading": "Since independence",
+      "text": "Oil was developed from the late 1950s. Muammar Gaddafi overthrew the king in 1969 and ruled for 42 years, paying for armed groups abroad and bringing sanctions on the country. An uprising in 2011, helped by NATO aircraft, ended with his death. From 2014 the country split between east and west. A ceasefire has held since 2020. In September 2023 a storm burst two dams above Derna, and thousands of people died."
+    },
+    {
+      "heading": "Food and customs",
+      "text": "Most main dishes are cooked in a single pot. Couscous comes in a spicy sauce with hot peppers, tomatoes and chickpeas. Women of the house prepare a guest's meal and the young men serve it on a low table. Arabic is spoken almost everywhere, with Tamazight in the Nafusa mountains and Tuareg and Tubu communities in the south."
+    }
+  ],
   "events": [
+    {
+      "year": -631,
+      "title": "Cyrene is founded",
+      "text": "Greek settlers build a city in the east."
+    },
+    {
+      "year": 193,
+      "title": "Leptis Magna's emperor",
+      "text": "Septimius Severus, born in Leptis Magna, becomes emperor of Rome."
+    },
+    {
+      "year": 643,
+      "title": "Arab conquest",
+      "text": "Islam spreads through the region."
+    },
+    {
+      "year": 1551,
+      "title": "Ottoman rule",
+      "text": "The Ottomans take Tripoli."
+    },
     {
       "year": 1911,
       "title": "Italian invasion",
-      "text": "Italy attacks Ottoman Libya. Libyan resistance goes on for decades."
+      "text": "Italy seizes the coast from the Ottomans."
+    },
+    {
+      "year": 1931,
+      "title": "Resistance broken",
+      "text": "Italy captures and hangs Omar al-Mukhtar."
     },
     {
       "year": 1951,
       "title": "Independence",
-      "text": "The Kingdom of Libya is independent from 24 December 1951."
+      "text": "Libya becomes a kingdom on 24 December."
     },
     {
       "year": 1969,
-      "title": "Gaddafi takes power",
-      "text": "A coup on 1 September 1969 ends the monarchy."
+      "title": "Gaddafi's coup",
+      "text": "Army officers depose King Idris."
+    },
+    {
+      "year": 1992,
+      "title": "UN sanctions",
+      "text": "They follow the bombing of an airliner over Lockerbie, Scotland, in 1988."
     },
     {
       "year": 2011,
-      "title": "Uprising and civil war",
-      "text": "A revolt starts on 17 February 2011 and Gaddafi is killed in October."
-    }
-  ],
-  "sources": [
-    {
-      "title": "Libya",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Libya"
+      "title": "Uprising and war",
+      "text": "Gaddafi is overthrown and killed."
     },
     {
-      "title": "History of Libya",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Libya"
+      "year": 2014,
+      "title": "Two governments",
+      "text": "Fighting splits the country between east and west."
+    },
+    {
+      "year": 2020,
+      "title": "Ceasefire",
+      "text": "The two sides stop fighting, though the split remains."
+    },
+    {
+      "year": 2023,
+      "title": "Flood in Derna",
+      "text": "A storm breaks two dams and destroys much of the city."
+    }
+  ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Bikku Bitti, 2,267 m"
+        },
+        {
+          "label": "Land",
+          "value": "Mostly barren, flat to undulating plains, plateaus, depressions"
+        },
+        {
+          "label": "Climate",
+          "value": "Mediterranean along coast; dry, extreme desert interior"
+        },
+        {
+          "label": "Coast",
+          "value": "1,770 km"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Petroleum, natural gas, gypsum"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Amazigh and Arab 97%, other 3% (includes Egyptian, Greek, Indian, Italian, Maltese, Pakistani, Tunisian, and Turkish)"
+        },
+        {
+          "label": "Religions",
+          "value": "Muslim (official; virtually all Sunni) 96.6%, Christian 2.7%, Buddhist <1%, Hindu <1%, Jewish <1%, folk religion <1%, other <1%, unaffiliated <1% (2020)"
+        },
+        {
+          "label": "Median age",
+          "value": "26.4 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "77.7 years (2024)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "81.6% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Tripoli (capital) 1.183 million, Misratah 984,000, Benghazi 859,000 (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Potatoes, onions, watermelons, tomatoes, dates, olives, milk, chicken, wheat, vegetables (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Petroleum, petrochemicals, aluminum, iron and steel, food processing, textiles, handicrafts, cement"
+        },
+        {
+          "label": "Main exports",
+          "value": "Crude petroleum, natural gas, refined petroleum, gold, scrap iron (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "70% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "89% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "The name probably derives from the Libu, a North African people first mentioned in texts from the 13th century B.C.; the ancient Greeks and Romans used the name for the entire North African coast west of Egypt"
+        },
+        {
+          "label": "The capital's name",
+          "value": "The name derives from the Greek words tri and polis, meaning \"three cities;\" the modern-day city was founded in the 14th century to replace the three ancient cities of Pallantium, Tegea, and Mantineia"
+        },
+        {
+          "label": "National day",
+          "value": "Liberation Day, 23 October (2011)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"Libya, Libya, Libya\""
+        },
+        {
+          "label": "National symbol",
+          "value": "Star and crescent, hawk"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 5,
+    "sites": [
+      {
+        "name": "Archaeological Site of Cyrene",
+        "kind": "cultural"
+      },
+      {
+        "name": "Archaeological Site of Leptis Magna, Archaeological Site of Sabratha",
+        "kind": "cultural"
+      },
+      {
+        "name": "Rock-Art Sites of Tadrart Acacus",
+        "kind": "cultural"
+      },
+      {
+        "name": "Old Town of Ghadamès",
+        "kind": "cultural"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Libya country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-13754897"
+    },
+    {
+      "title": "Libya, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/ly.json"
+    },
+    {
+      "title": "Culture of Libya",
+      "publisher": "Countries and Their Cultures",
+      "url": "https://www.everyculture.com/Ja-Ma/Libya.html"
     }
   ]
 }

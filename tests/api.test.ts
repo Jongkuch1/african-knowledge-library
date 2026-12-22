@@ -104,7 +104,7 @@ test('saved items belong to one reader', async () => {
 
 test('a contribution needs a login, a source, a community and consent', async () => {
   await visitor.post('/api/contributions').send(knowledge).expect(401);
-  for (const change of [{ sources: [] }, { community: '' }, { consent: false }, { countries: [] }, { countries: ['XX'] }, { sources: [{ ...knowledge.sources[0], url: 'javascript:alert(1)' }] }]) {
+  for (const change of [{ sources: [] }, { community: '' }, { consent: false }, { countries: [] }, { countries: ['XX'] }, { sources: [{ ...knowledge.sources[0], url: 'javascript:alert(1)' }] }, { sources: [{ ...knowledge.sources[0], url: 'https://wiki.example.org/Kush' }] }]) {
     await member.post('/api/contributions').send({ ...knowledge, ...change }).expect(400);
   }
 });

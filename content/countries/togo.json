@@ -6,40 +6,226 @@
   "region": "Western Africa",
   "capital": "Lomé",
   "areaKm2": 56785,
-  "population": 8095498,
-  "populationNote": "2022 census",
-  "languages": "French, with Ewe and Kabiye as national languages",
+  "population": 9143439,
+  "populationNote": "2025 estimate",
+  "languages": "French (official, language of commerce), Ewe and Mina (in the south), Kabye (sometimes spelled Kabiye) and Dagomba (in the north)",
   "currency": "West African CFA franc",
   "independenceDate": "1960-04-27",
   "independenceFrom": "France",
-  "summary": "Different peoples settled in Togo between the 11th and 16th centuries. From the 16th century the coast was a centre of European slave trading. Germany declared Togoland a protectorate in 1884. After the First World War it was divided, and the British part later joined Ghana.",
+  "summary": "Togo is a thin country that runs from a short stretch of coast to the dry north. The Ewe live mostly in the south and the Kabye in the north. One family has held power since 1967, first Gnassingbé Eyadéma and then his son Faure.",
+  "sections": [
+    {
+      "heading": "Before colonial rule",
+      "text": "Different peoples settled the area between the 11th and 16th centuries. The Ewe came from the east, from what is now Nigeria and Benin, and the Mina from the west. From the 1500s this shore was part of what Europeans called the Slave Coast. In the north the Batammariba built tall mud tower-houses. Their land, Koutammakou, is a World Heritage site."
+    },
+    {
+      "heading": "Colonial rule and independence",
+      "text": "Germany declared a protectorate in 1884. British and French troops took it at the start of the First World War, and the two countries split it. The British part voted to join Ghana in 1956. The French part became independent on 27 April 1960 under Sylvanus Olympio."
+    },
+    {
+      "heading": "Since independence",
+      "text": "Olympio was shot dead in January 1963, in one of the first military coups in independent Africa. Eyadéma took power in 1967 and stayed for 38 years. When he died in 2005 the army put his son in his place, and hundreds were killed in protests over the election that followed. In 2024 parliament passed a constitution that gives most power to a prime minister chosen by the assembly, with no limit on how long they can serve."
+    },
+    {
+      "heading": "Food and belief",
+      "text": "Meals are built on maize, cassava, yam or rice, with a hot sauce of fish, goat, beans or beef cooked in palm oil or peanut paste. Fufu is made by pounding yam. Vodun is still practised widely in the south, beside Christianity and Islam. In the Kabye area young men wrestle in the evala contests every July as they enter adulthood."
+    }
+  ],
   "events": [
     {
+      "year": 1500,
+      "title": "The Slave Coast",
+      "text": "European ships begin to buy captives along this shore."
+    },
+    {
       "year": 1884,
-      "title": "Togoland",
-      "text": "Germany signs a treaty at Togoville and declares a protectorate."
+      "title": "German Togoland",
+      "text": "Germany signs a treaty with a local chief."
+    },
+    {
+      "year": 1914,
+      "title": "Britain and France invade",
+      "text": "The German colony falls in a few weeks."
+    },
+    {
+      "year": 1922,
+      "title": "Two mandates",
+      "text": "The League of Nations confirms the split between Britain and France."
+    },
+    {
+      "year": 1956,
+      "title": "The west votes for Ghana",
+      "text": "British Togoland joins the Gold Coast."
     },
     {
       "year": 1960,
       "title": "Independence",
-      "text": "French Togoland becomes independent on 27 April 1960."
+      "text": "Togo becomes independent on 27 April."
     },
     {
       "year": 1963,
-      "title": "Olympio assassinated",
-      "text": "President Sylvanus Olympio is killed on 13 January 1963, in one of the first coups of independent Africa."
-    }
-  ],
-  "sources": [
-    {
-      "title": "Togo",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Togo"
+      "title": "Olympio is assassinated",
+      "text": "Soldiers kill the first president."
     },
     {
-      "title": "History of Togo",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Togo"
+      "year": 1967,
+      "title": "Eyadéma takes power",
+      "text": "He rules until his death."
+    },
+    {
+      "year": 1991,
+      "title": "Pressure for change",
+      "text": "Protests force the government to allow other parties."
+    },
+    {
+      "year": 2005,
+      "title": "Faure Gnassingbé follows his father",
+      "text": "Violence follows a disputed election."
+    },
+    {
+      "year": 2024,
+      "title": "New constitution",
+      "text": "Power moves from the president to the head of the government."
+    }
+  ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Mont Agou, 986 m"
+        },
+        {
+          "label": "Land",
+          "value": "Gently rolling savanna in north; central hills; southern plateau; low coastal plain with extensive lagoons and marshes"
+        },
+        {
+          "label": "Climate",
+          "value": "Tropical; hot, humid in south; semiarid in north"
+        },
+        {
+          "label": "Coast",
+          "value": "56 km"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Phosphates, limestone, marble, arable land"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Adja-Ewe/Mina 42.4%, Kabye/Tem 25.9%, Para-Gourma/Akan 17.1%, Akposso/Akebu 4.1%, Ana-Ife 3.2%, other Togolese 1.7%, foreigners 5.2%, no response 0.4% (2013-14)"
+        },
+        {
+          "label": "Religions",
+          "value": "Christian 42.3%, folk religion 36.9%, Muslim 14%, Hindu <1%, Buddhist <1%, Jewish <1%, other <1%, none 6.2% (2020)"
+        },
+        {
+          "label": "Median age",
+          "value": "20.9 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "72.1 years (2024)"
+        },
+        {
+          "label": "People who can read",
+          "value": "72.6% (2022)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "44.5% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Lome (capital) 1.982 million (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Cassava, maize, yams, sorghum, soybeans, beans, rice, vegetables, oil palm fruit, cotton (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Phosphate mining, agricultural processing, cement, handicrafts, textiles, beverages"
+        },
+        {
+          "label": "Main exports",
+          "value": "Gold, refined petroleum, soybeans, phosphates, coconuts/brazil nuts/cashews (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "57.2% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "37% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "The name derives from the town of Togodo (now Togoville) on the northern shore of Lake Togo; the town's name probably comes from the lake's name, which is composed of the Ewe words to (\"water\") and go (\"shore\")"
+        },
+        {
+          "label": "The capital's name",
+          "value": "The name comes from a local word meaning \"little market\""
+        },
+        {
+          "label": "National day",
+          "value": "Independence Day, 27 April (1960)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"Salut à toi, pays de nos aieux\" (Hail to Thee, Land of Our Forefathers)"
+        },
+        {
+          "label": "National symbol",
+          "value": "Lion"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 1,
+    "sites": [
+      {
+        "name": "Koutammakou",
+        "kind": "cultural"
+      },
+      {
+        "name": "the Land of the Batammariba",
+        "kind": "cultural"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Togo country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-14106781"
+    },
+    {
+      "title": "Togo, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/to.json"
+    },
+    {
+      "title": "Culture of Togo",
+      "publisher": "Countries and Their Cultures",
+      "url": "https://www.everyculture.com/To-Z/Togo.html"
     }
   ]
 }

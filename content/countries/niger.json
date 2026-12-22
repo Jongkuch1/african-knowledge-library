@@ -6,45 +6,240 @@
   "region": "Western Africa",
   "capital": "Niamey",
   "areaKm2": 1267000,
-  "population": 28814878,
-  "populationNote": "2026 estimate",
-  "languages": "Hausa",
+  "population": 27322555,
+  "populationNote": "2025 estimate",
+  "languages": "Hausa, Zarma, French (official), Fufulde, Tamashek, Kanuri, Gurmancema, Tagdal",
   "currency": "West African CFA franc",
   "independenceDate": "1960-08-03",
   "independenceFrom": "France",
-  "summary": "Over 80% of Niger lies in the Sahara. The Kanem-Bornu, Mali and Songhai empires all reached into its territory, and the Sultanate of Agadez controlled desert trade. It became a separate French colony in 1922. A charter adopted in March 2025 made Hausa the national language.",
+  "summary": "Niger is a huge, dry country between the Sahara and the Niger river that gave it its name. Agadez was a great stop on the desert caravan routes. It has large uranium mines and some of the world's youngest and poorest people.",
+  "sections": [
+    {
+      "heading": "Before colonial rule",
+      "text": "The Tuareg kingdom of Takedda was a big trading centre in the 14th century, and Agadez later became the seat of a sultan. Songhai ruled in the west, Hausa states in the centre and Kanem-Bornu in the east. Farmers in the south and herders in the north traded grain, salt and animals. The old mud-brick town of Agadez is a World Heritage site."
+    },
+    {
+      "heading": "French rule and independence",
+      "text": "France started its conquest in the 1890s, and one French column killed so many villagers on its march that it became a scandal in Paris. Tuareg fighters besieged Agadez in 1916. Niger became a colony in 1922 and an independent country on 3 August 1960."
+    },
+    {
+      "heading": "Since independence",
+      "text": "Drought and hunger helped bring on a coup in 1974. Soldiers and elected leaders have taken turns since, and Tuareg groups rebelled in the 1990s and again in 2007. Mohamed Bazoum's election in 2021 was the first time one elected president followed another. The head of his own guard, General Abdourahamane Tiani, deposed him in July 2023. French and American troops then had to leave."
+    },
+    {
+      "heading": "Food and customs",
+      "text": "Millet is eaten nearly every day, as porridge, as a thick paste with sauce, or mixed with milk. Rice grows along the river. At Muslim festivals families kill a sheep and share the meat. Tuareg smiths make silver crosses, a different one for each town. In the dry season Wodaabe and Tuareg herders gather for the Cure Salée, when animals feed on salty grass and young people meet."
+    }
+  ],
   "events": [
     {
-      "year": 1449,
-      "title": "Sultanate of Agadez",
-      "text": "The Tuareg sultanate starts around the middle of the 15th century."
+      "year": 1350,
+      "title": "Takedda",
+      "text": "A Tuareg kingdom trades copper and other goods across the desert."
+    },
+    {
+      "year": 1450,
+      "title": "Agadez",
+      "text": "A sultanate grows up in the Aïr mountains."
+    },
+    {
+      "year": 1591,
+      "title": "Songhai falls",
+      "text": "Power in the west breaks up after the Moroccan invasion."
+    },
+    {
+      "year": 1899,
+      "title": "French conquest",
+      "text": "A French expedition burns villages on its way east."
+    },
+    {
+      "year": 1916,
+      "title": "Siege of Agadez",
+      "text": "Tuareg fighters led by Kaocen rise against France."
     },
     {
       "year": 1922,
       "title": "French colony",
-      "text": "Niger becomes a separate colony in French West Africa."
+      "text": "Niger becomes part of French West Africa."
     },
     {
       "year": 1960,
       "title": "Independence",
-      "text": "Niger becomes independent on 3 August 1960."
+      "text": "Niger becomes independent on 3 August."
+    },
+    {
+      "year": 1974,
+      "title": "Military coup",
+      "text": "The army takes over after years of drought."
+    },
+    {
+      "year": 1990,
+      "title": "Tuareg rebellion",
+      "text": "Fighting in the north lasts until 1995."
+    },
+    {
+      "year": 2011,
+      "title": "Civilian rule",
+      "text": "Mahamadou Issoufou is elected president."
     },
     {
       "year": 2023,
       "title": "Coup",
-      "text": "The army removes President Mohamed Bazoum on 26 July 2023."
-    }
-  ],
-  "sources": [
-    {
-      "title": "Niger",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Niger"
+      "text": "Soldiers depose President Mohamed Bazoum."
     },
     {
-      "title": "History of Niger",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Niger"
+      "year": 2025,
+      "title": "Three countries leave ECOWAS",
+      "text": "Niger, Mali and Burkina Faso formally quit the West African bloc in January and work together as the Alliance of Sahel States."
+    }
+  ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Idoukal-n-Taghes, 2,022 m"
+        },
+        {
+          "label": "Land",
+          "value": "Predominately desert plains and sand dunes; flat to rolling plains in south; hills in north"
+        },
+        {
+          "label": "Climate",
+          "value": "Desert; mostly hot, dry, dusty; tropical in extreme south"
+        },
+        {
+          "label": "Coast",
+          "value": "None. The country is landlocked"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Uranium, coal, iron ore, tin, phosphates, gold, molybdenum, gypsum, salt, petroleum"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Hausa 53.1%, Zarma/Songhai 21.2%, Tuareg 11%, Fulani (Peuhl) 6.5%, Kanuri 5.9%, Gurma 0.8%, Arab 0.4%, Tubu 0.4%, other/unavailable 0.9% (2006)"
+        },
+        {
+          "label": "Religions",
+          "value": "Muslim 95.5%, ethnic religionist 4.1%, Christian 0.3%, agnostics and other 0.1% (2020)"
+        },
+        {
+          "label": "Median age",
+          "value": "15.3 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "60.9 years (2024)"
+        },
+        {
+          "label": "People who can read",
+          "value": "35.6% (2022)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "17.1% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Niamey (capital) 1.437 million (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Millet, cowpeas, sorghum, onions, milk, sugarcane, cabbages, cassava, groundnuts, tomatoes (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Uranium mining, petroleum, cement, brick, soap, textiles, food processing, chemicals, slaughterhouses"
+        },
+        {
+          "label": "Main exports",
+          "value": "Gold, oil seeds, uranium and thorium ore, radioactive chemicals, refined petroleum (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "19.5% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "23% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "Named for the Niger River that passes through the southwest of the country; the name of the river probably comes from the local Tuareg name, egereou n-igereouen (big rivers)"
+        },
+        {
+          "label": "The capital's name",
+          "value": "The origin of the name is unclear; one of many stories says that an African chief told his seven slaves \" Wa niammane,\" meaning \"stay here,\" and the name was later shortened to its present form"
+        },
+        {
+          "label": "National day",
+          "value": "Republic Day, 18 December (1958)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"L'Honneur de la Patrie\" (The Honour of the Fatherland)"
+        },
+        {
+          "label": "National symbol",
+          "value": "Zebu"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 3,
+    "sites": [
+      {
+        "name": "Air and Ténéré Natural Reserves",
+        "kind": "natural"
+      },
+      {
+        "name": "W-Arly-Pendjari Complex",
+        "kind": "natural"
+      },
+      {
+        "name": "Historic Agadez",
+        "kind": "cultural"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Niger country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-13943662"
+    },
+    {
+      "title": "Niger, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/ng.json"
+    },
+    {
+      "title": "Culture of Niger",
+      "publisher": "Countries and Their Cultures",
+      "url": "https://www.everyculture.com/Ma-Ni/Niger.html"
+    },
+    {
+      "title": "West African leaders agree to normalize ties with army-led Sahel states",
+      "publisher": "Africanews with AFP",
+      "url": "https://www.africanews.com/2026/12/14/west-african-leaders-agree-to-normalize-ties-with-army-led-sahel-states/"
     }
   ]
 }

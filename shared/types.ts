@@ -7,9 +7,15 @@ export type Kind = (typeof KINDS)[number];
 export const ACCESS = ['public-domain', 'open-licence', 'free-online', 'library-only'] as const;
 export type Access = (typeof ACCESS)[number];
 
+/** Pages anyone can edit don't count as a source here. */
+export const isOpenWiki = (url: string): boolean => /^https?:\/\/([^/]*\.)?wiki/i.test(url);
+
 export interface Source { title: string; publisher: string; url: string | null }
 export interface CountryRef { iso: string; slug: string; name: string }
 export interface CountryCard extends CountryRef { region: Region; capital: string; items: number }
+export interface CountrySection { heading: string; text: string }
+export interface FactGroup { title: string; items: { label: string; value: string }[] }
+export interface Heritage { total: number; sites: { name: string; kind: 'cultural' | 'natural' | 'mixed' }[] }
 export interface CountryEvent { year: number; title: string; text: string }
 
 export interface EntryCard {
@@ -30,6 +36,7 @@ export interface Chapter { position: number; title: string; body: string; total:
 export interface Country extends CountryCard {
   officialName: string; areaKm2: number; population: number | null; populationNote: string; languages: string;
   currency: string; independenceDate: string | null; independenceFrom: string; summary: string;
+  sections: CountrySection[]; facts: FactGroup[]; heritage: Heritage;
   events: CountryEvent[]; entries: EntryCard[]; books: BookCard[]; sources: Source[];
 }
 export interface TimelineItem { year: number; endYear: number | null; title: string; text: string; href: string; place: string; region: Region | null }

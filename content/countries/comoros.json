@@ -6,40 +6,212 @@
   "region": "Eastern Africa",
   "capital": "Moroni",
   "areaKm2": 1861,
-  "population": 944388,
-  "populationNote": "2026 estimate",
-  "languages": "Comorian, French, Arabic",
+  "population": 911707,
+  "populationNote": "2025 estimate",
+  "languages": "Arabic (official), French (official), Shikomoro (official; similar to Swahili), Comorian",
   "currency": "Comorian franc",
   "independenceDate": "1975-07-06",
   "independenceFrom": "France",
-  "summary": "The Comoros sit at the northern end of the Mozambique Channel. The state is made up of Grande Comore, Anjouan and Mohéli. Nearby Mayotte is also claimed by the Comoros but is governed by France. Islam is the state religion, and the country is the only Arab League member entirely in the Southern Hemisphere.",
+  "summary": "Comoros is a group of islands between Mozambique and Madagascar. African, Arab and Persian sailors met here for a thousand years, and most people are Muslim. Three islands form the country. The fourth, Mayotte, voted to stay with France.",
+  "sections": [
+    {
+      "heading": "Before colonial rule",
+      "text": "Africans settled the islands in about the 8th century, and Islam was present by the 11th. The islands became a stop on the sea routes joining the Middle East, India and East Africa. Sultanates grew up in the 15th century and often fought one another, while trade, including the slave trade, made some of them rich."
+    },
+    {
+      "heading": "French rule and independence",
+      "text": "France took Mayotte in 1841, made the other islands a protectorate in 1886, and governed them all from Madagascar from 1912. In a vote in 1974 three islands chose independence and Mayotte did not. Comoros declared independence on 6 July 1975. Mayotte is still run as part of France, and Comoros still claims it."
+    },
+    {
+      "heading": "Since independence",
+      "text": "There have been around twenty coups and attempted coups, several of them led by the French mercenary Bob Denard. Anjouan and Mohéli broke away in 1997. A new constitution brought the islands back together in 2001 and passed the presidency from island to island. That rule was dropped in 2018. Azali Assoumani won a disputed election in 2024."
+    },
+    {
+      "heading": "Food, craft and stories",
+      "text": "Rice is the staple, eaten with cassava, plantain, fish and coconut milk. Beef or goat with rice and curdled milk is served at ceremonies, along with enormous cakes. Carvers make wooden coconut graters, and there is fine embroidery on ceremonial coats and caps. Older people tell war epics, riddles and stories about how villages began."
+    }
+  ],
   "events": [
     {
-      "year": 1886,
-      "title": "French protection",
-      "text": "Grande Comore, Anjouan and Mohéli come under French rule."
+      "year": 750,
+      "title": "First settlers",
+      "text": "Africans settle the islands in about the 8th century."
+    },
+    {
+      "year": 1503,
+      "title": "The Portuguese arrive",
+      "text": "The islands become a supply stop for European ships."
+    },
+    {
+      "year": 1841,
+      "title": "France takes Mayotte",
+      "text": "The other islands come under a protectorate in 1886."
+    },
+    {
+      "year": 1912,
+      "title": "Ruled from Madagascar",
+      "text": "The islands become a province of that colony."
+    },
+    {
+      "year": 1974,
+      "title": "Mayotte votes the other way",
+      "text": "Three islands choose independence, and one stays with France."
     },
     {
       "year": 1975,
       "title": "Independence",
-      "text": "The Comoros declares independence on 6 July 1975."
+      "text": "Comoros declares independence on 6 July. The first coup comes within weeks."
+    },
+    {
+      "year": 1978,
+      "title": "A mercenary coup",
+      "text": "Bob Denard puts Ahmed Abdallah back in power."
+    },
+    {
+      "year": 1997,
+      "title": "Two islands break away",
+      "text": "Anjouan and Mohéli declare independence."
     },
     {
       "year": 2001,
-      "title": "Union of the Comoros",
-      "text": "A new constitution gives the islands more autonomy inside a union."
-    }
-  ],
-  "sources": [
-    {
-      "title": "Comoros",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Comoros"
+      "title": "A new constitution",
+      "text": "Voters agree to a union that gives each island wide powers."
     },
     {
-      "title": "History of Comoros",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Comoros"
+      "year": 2008,
+      "title": "Anjouan retaken",
+      "text": "African Union and Comorian troops end a second breakaway."
+    }
+  ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Karthala, 2,360 m"
+        },
+        {
+          "label": "Land",
+          "value": "Volcanic islands, interiors vary from steep mountains to low hills"
+        },
+        {
+          "label": "Climate",
+          "value": "Tropical marine; rainy season (November to May)"
+        },
+        {
+          "label": "Coast",
+          "value": "340 km"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Fish"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Antalote, Cafre, Makoa, Oimatsaha, Sakalava"
+        },
+        {
+          "label": "Religions",
+          "value": "Muslim 98.1% (overwhelmingly Sunni Muslim, small Shia Muslim and Ahmadiyya Muslim populations), ethnic religionist 1.1%, Christian 0.6%, other 0.3% (2020)"
+        },
+        {
+          "label": "Median age",
+          "value": "23.1 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "67.8 years (2024)"
+        },
+        {
+          "label": "People who can read",
+          "value": "75.8% (2021)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "30.1% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Moroni (capital) 62,000 (2018)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Bananas, coconuts, cassava, yams, maize, taro, milk, tomatoes, sweet potatoes, pulses (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Fishing, tourism, perfume distillation"
+        },
+        {
+          "label": "Main exports",
+          "value": "Cloves, ships, essential oils, vanilla, scrap iron (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "89.9% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "36% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "Name derives from the Arabic al qamar, meaning \"the moon\""
+        },
+        {
+          "label": "The capital's name",
+          "value": "The name means \"at the place of fire,\" referring to the capital's location below the active volcano Mt. Karthala"
+        },
+        {
+          "label": "National day",
+          "value": "Independence Day, 6 July (1975)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"Udzima wa ya Masiwa\" (The Union of the Great Islands)"
+        },
+        {
+          "label": "National symbol",
+          "value": "Four five-pointed stars and crescent moon"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 0,
+    "sites": []
+  },
+  "sources": [
+    {
+      "title": "Comoros country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-13229685"
+    },
+    {
+      "title": "Comoros, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/cn.json"
+    },
+    {
+      "title": "Culture of Comoros",
+      "publisher": "Countries and Their Cultures",
+      "url": "https://www.everyculture.com/Bo-Co/Comoros.html"
     }
   ]
 }

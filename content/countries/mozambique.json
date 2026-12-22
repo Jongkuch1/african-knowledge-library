@@ -5,46 +5,223 @@
   "officialName": "Republic of Mozambique",
   "region": "Southern Africa",
   "capital": "Maputo",
-  "areaKm2": 801590,
-  "population": 34881007,
-  "populationNote": "2024 estimate",
-  "languages": "Portuguese",
+  "areaKm2": 799380,
+  "population": 34206144,
+  "populationNote": "2025 estimate",
+  "languages": "Makhuwa 26.1%, Portuguese (official) 16.6%, Tsonga 8.6%, Nyanja 8.1, Sena 7.1%, Lomwe 7.1%, Chuwabo 4.7%, Ndau 3.8%, Tswa 3.8%, other Mozambican languages 11.8%, other 0.5%, unspecified 1.8% (2017)",
   "currency": "Metical",
   "independenceDate": "1975-06-25",
   "independenceFrom": "Portugal",
-  "summary": "Swahili port towns grew on this coast between the 7th and 11th centuries and traded with Arabia, Persia and India. Vasco da Gama arrived in 1498, and Portuguese settlement began in 1505. After a ten-year war Mozambique won independence, but a civil war followed until 1992.",
+  "summary": "Mozambique has a long coast on the Indian Ocean, where ports traded with Arabia, Persia and India for centuries. Portugal held it until 1975. War followed independence and lasted until 1992, and a new insurgency began in the far north in 2017.",
+  "sections": [
+    {
+      "heading": "Before colonial rule",
+      "text": "Bantu-speaking farmers settled here about two thousand years ago. By around the year 1000 the coast was part of the Indian Ocean trade, with Muslim port towns that sent out gold and ivory from inland states. Vasco da Gama arrived in 1498. Portugal built a fort on the Island of Mozambique, which is now a World Heritage site, and took over much of the coastal trade."
+    },
+    {
+      "heading": "Portuguese rule and independence",
+      "text": "Large areas were handed to private companies, and Portugal didn't control the whole interior until about 1918. In 1960 soldiers shot demonstrators at Mueda. FRELIMO was founded in 1962 and took up arms two years later. A revolution in Lisbon in 1974 ended the war, and independence came on 25 June 1975 under Samora Machel."
+    },
+    {
+      "heading": "Since independence",
+      "text": "FRELIMO set up a one-party Marxist state. RENAMO rebels, backed by Rhodesia and then South Africa, fought it from 1977 to 1992. Around a million people died, many of them from hunger. Elections have been held since 1994, and FRELIMO has won them all. Armed Islamists have attacked towns in Cabo Delgado since 2017, close to very large gas fields. The election of October 2024 was followed by deadly protests."
+    },
+    {
+      "heading": "Languages and music",
+      "text": "Portuguese is used in schools and offices, but most people speak one of many Bantu languages at home, such as Makua in the north and Tsonga in the south. Swahili is heard on the northern coast. The Chopi people of the south play timbila, large wooden xylophones, in orchestras. That music is on UNESCO's heritage list."
+    }
+  ],
   "events": [
     {
-      "year": 1505,
-      "title": "Portuguese settlement",
-      "text": "Portugal starts to take over trading towns on the coast."
+      "year": 1000,
+      "title": "Indian Ocean trade",
+      "text": "Port towns grow along the coast."
+    },
+    {
+      "year": 1498,
+      "title": "Vasco da Gama",
+      "text": "His ships stop here on the way to India."
+    },
+    {
+      "year": 1752,
+      "title": "A separate colony",
+      "text": "Portugal stops ruling Mozambique from Goa in India."
+    },
+    {
+      "year": 1960,
+      "title": "Mueda massacre",
+      "text": "Troops shoot people calling for freedom."
     },
     {
       "year": 1964,
       "title": "War of independence",
-      "text": "FRELIMO begins fighting on 25 September 1964."
+      "text": "FRELIMO begins its armed struggle."
     },
     {
       "year": 1975,
       "title": "Independence",
-      "text": "Mozambique becomes independent on 25 June 1975, with Samora Machel as president."
+      "text": "Mozambique becomes independent on 25 June."
+    },
+    {
+      "year": 1977,
+      "title": "Civil war",
+      "text": "FRELIMO and RENAMO fight for 15 years."
     },
     {
       "year": 1992,
-      "title": "Peace agreement",
-      "text": "The civil war that began in 1977 ends. Multi-party elections follow in 1994."
-    }
-  ],
-  "sources": [
-    {
-      "title": "Mozambique",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Mozambique"
+      "title": "Peace",
+      "text": "An agreement is signed in Rome."
     },
     {
-      "title": "History of Mozambique",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Mozambique"
+      "year": 1994,
+      "title": "First multi-party election",
+      "text": "FRELIMO wins, and RENAMO enters parliament."
+    },
+    {
+      "year": 2000,
+      "title": "Great floods",
+      "text": "About 700 people die, and hundreds of thousands lose their homes."
+    },
+    {
+      "year": 2017,
+      "title": "Insurgency in the north",
+      "text": "Attacks begin in Cabo Delgado."
+    }
+  ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Monte Binga, 2,436 m"
+        },
+        {
+          "label": "Land",
+          "value": "Mostly coastal lowlands, uplands in centre, high plateaus in northwest, mountains in west"
+        },
+        {
+          "label": "Climate",
+          "value": "Tropical to subtropical"
+        },
+        {
+          "label": "Coast",
+          "value": "2,470 km"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Coal, titanium, natural gas, hydropower, tantalum, graphite"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "African 99% (Makhuwa, Tsonga, Lomwe, Sena, and others), Mestizo 0.8%, other (includes European, Indian, Pakistani, Chinese) 0.2% (2017)"
+        },
+        {
+          "label": "Religions",
+          "value": "Catholic 27.3%, Islam 19.1%, Pentecostal 16.7%, Saio/Zione 16.3%, no religion 13.5%, other 4.3%, Anglican 1.7%, unknown 1.2% (2017)"
+        },
+        {
+          "label": "Median age",
+          "value": "17.4 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "58.3 years (2024)"
+        },
+        {
+          "label": "People who can read",
+          "value": "61.7% (2022)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "38.8% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Matola 1.852 million, Maputo (capital) 1.163 million, Nampula 969,000 (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Cassava, maize, sugarcane, tomatoes, beans, potatoes, sweet potatoes, bananas, coconuts, onions (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Aluminum, petroleum products, chemicals (fertilizer, soap, paints), textiles, cement, glass, asbestos, tobacco, food, beverages"
+        },
+        {
+          "label": "Main exports",
+          "value": "Coal, natural gas, aluminum, gold, precious stones (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "33.2% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "20% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "Named for an offshore island; the island was named after Mussa bin Bique (or Mussa Ibn Malik), an influential Arab slave trader who set himself up as sultan on the island in the 15th century"
+        },
+        {
+          "label": "The capital's name",
+          "value": "Named after the Maputo River, which drains into Maputo Bay south of the city; the river is said to be named after the son of Muagobe, a local chief in the 18th century"
+        },
+        {
+          "label": "National day",
+          "value": "Independence Day, 25 June (1975)"
+        },
+        {
+          "label": "National anthem",
+          "value": "“Pátria Amada” (Lovely Fatherland)"
+        },
+        {
+          "label": "National symbol",
+          "value": "Rifle, hoe, and book"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 1,
+    "sites": [
+      {
+        "name": "Island of Mozambique",
+        "kind": "cultural"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Mozambique country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-13890416"
+    },
+    {
+      "title": "Mozambique, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/mz.json"
+    },
+    {
+      "title": "Culture of Mozambique",
+      "publisher": "Countries and Their Cultures",
+      "url": "https://www.everyculture.com/Ma-Ni/Mozambique.html"
     }
   ]
 }

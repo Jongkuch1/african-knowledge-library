@@ -6,40 +6,226 @@
   "region": "Western Africa",
   "capital": "Banjul",
   "areaKm2": 11300,
-  "population": 2422712,
-  "populationNote": "2024 census",
-  "languages": "English",
+  "population": 2523327,
+  "populationNote": "2024 estimate",
+  "languages": "English (official), Mandinka, Wolof, Fula, other local languages",
   "currency": "Dalasi",
   "independenceDate": "1965-02-18",
   "independenceFrom": "United Kingdom",
-  "summary": "The Gambia is the smallest country on the African mainland. It follows the lower Gambia River and has Senegal on every side except the coast. Trade across the Sahara linked the area to the north, and Islam arrived with it. The Portuguese came in 1455, and British control followed much later.",
+  "summary": "The Gambia is a thin strip of land on both banks of the Gambia river, with Senegal on every side but the sea. It is one of the smallest countries in Africa. In 2016 voters ended the 22-year rule of Yahya Jammeh, and neighbouring states made sure he left.",
+  "sections": [
+    {
+      "heading": "Before colonial rule",
+      "text": "Muslim traders had large settlements here by the 10th century, linked to the routes across the Sahara. The area became part of the Mali Empire in the 13th century and later felt the power of Songhai. Stone circles raised by earlier people still stand near the river, and they are a World Heritage site shared with Senegal."
+    },
+    {
+      "heading": "Slave trade and British rule",
+      "text": "Portuguese ships entered the river in 1455. The English held a post at its mouth from the 1660s and shipped enslaved Africans from it. Britain banned the trade in 1807 and then used the river to chase slave ships. The borders were agreed with France in 1889. Independence came on 18 February 1965."
+    },
+    {
+      "heading": "Since independence",
+      "text": "Dawda Jawara led the country until 1994. After a coup attempt in 1981, put down with Senegal's help, the two countries joined in a loose union called Senegambia, which broke up in 1989. Yahya Jammeh seized power in 1994. He lost to Adama Barrow in 2016, first refused to go, and left for Equatorial Guinea under pressure from West African troops. He won again in 2021 and in December 2026."
+    },
+    {
+      "heading": "Languages and peoples",
+      "text": "English is the official language, but people speak Mandinka, Wolof, Fula and others at home. Mandinka families are the largest group. Griots, known here as jali, sing family histories to the kora, a harp with 21 strings. Kunta Kinteh Island in the river is kept as a memory of the slave trade."
+    }
+  ],
   "events": [
     {
+      "year": 1240,
+      "title": "Part of the Mali Empire",
+      "text": "The lands along the river come under Mali in the 13th century."
+    },
+    {
       "year": 1455,
-      "title": "Portuguese arrival",
-      "text": "Portuguese ships enter the Gambia River."
+      "title": "The Portuguese arrive",
+      "text": "Explorers reach the mouth of the river."
+    },
+    {
+      "year": 1661,
+      "title": "English settlement",
+      "text": "Traders hold a fort at the river mouth."
+    },
+    {
+      "year": 1807,
+      "title": "Britain bans the slave trade",
+      "text": "The navy later uses the river to stop slave ships."
+    },
+    {
+      "year": 1889,
+      "title": "Borders set",
+      "text": "Britain and France agree on the narrow shape the country has today."
     },
     {
       "year": 1965,
       "title": "Independence",
-      "text": "The Gambia becomes independent on 18 February 1965. It becomes a republic in 1970."
+      "text": "The Gambia becomes independent on 18 February."
+    },
+    {
+      "year": 1970,
+      "title": "Republic",
+      "text": "A president replaces the British queen as head of state."
     },
     {
       "year": 1982,
-      "title": "Senegambia Confederation",
-      "text": "The Gambia and Senegal form a confederation. It ends on 30 September 1989."
-    }
-  ],
-  "sources": [
-    {
-      "title": "The Gambia",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/The_Gambia"
+      "title": "Senegambia",
+      "text": "A loose union with Senegal lasts seven years."
     },
     {
-      "title": "History of the Gambia",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_the_Gambia"
+      "year": 1994,
+      "title": "Jammeh's coup",
+      "text": "Lieutenant Yahya Jammeh takes power."
+    },
+    {
+      "year": 2016,
+      "title": "Jammeh loses",
+      "text": "Adama Barrow wins the election, and Jammeh goes into exile early the next year."
+    },
+    {
+      "year": 2026,
+      "title": "Barrow's third term",
+      "text": "Adama Barrow wins in December, ahead of Ousainou Darboe."
+    }
+  ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Unnamed elevation 63 m; 3 km southeast of the town of Sabi"
+        },
+        {
+          "label": "Land",
+          "value": "Flood plain of the Gambia River flanked by some low hills"
+        },
+        {
+          "label": "Climate",
+          "value": "Tropical; hot, rainy season (June to November); cooler, dry season (November to May)"
+        },
+        {
+          "label": "Coast",
+          "value": "80 km"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Fish, clay, silica sand, titanium (rutile and ilmenite), tin, zircon"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Mandinka/Jahanka 33.3%, Fulani/Tukulur/Lorobo 18.2%, Wolof 12.9%, Jola/Karoninka 11%, Serahuleh 7.2%, Serer 3.5%, other 4%, non-Gambian 9.9% (2019-20)"
+        },
+        {
+          "label": "Religions",
+          "value": "Muslim 96.4%, Christian 3.5%, other or none 0.1% (2019-20)"
+        },
+        {
+          "label": "Median age",
+          "value": "20.5 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "68.4 years (2024)"
+        },
+        {
+          "label": "People who can read",
+          "value": "51.6% (2021)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "64.5% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Banjul (capital) 481,000 (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Rice, groundnuts, milk, millet, oil palm fruit, maize, vegetables, cassava, fruits, sorghum (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Peanuts, fish, hides, tourism, beverages, agricultural machinery assembly, woodworking, metalworking, clothing"
+        },
+        {
+          "label": "Main exports",
+          "value": "Packaged medicine, cars, harvesting machinery, refined petroleum, trailers (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "65.4% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "46% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "Named for the Gambia River that flows through the country; Portuguese explorers in the 15th century derived the name for the river from its local name, Ba-Dimma, meaning \"the river\""
+        },
+        {
+          "label": "The capital's name",
+          "value": "The name derives from a misunderstanding between Portuguese colonists and inhabitants in the 15th century; when asked what the area was called, the inhabitants thought they were being asked what they were doing and replied, \" bangjulo,\" or \"rope making\""
+        },
+        {
+          "label": "National day",
+          "value": "Independence Day, 18 February (1965)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"For The Gambia, Our Homeland\""
+        },
+        {
+          "label": "National symbol",
+          "value": "Lion"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 2,
+    "sites": [
+      {
+        "name": "Kunta Kinteh Island and Related Sites",
+        "kind": "cultural"
+      },
+      {
+        "name": "Stone Circles of Senegambia",
+        "kind": "cultural"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "The Gambia country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-13376517"
+    },
+    {
+      "title": "The Gambia, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/ga.json"
+    },
+    {
+      "title": "Afrique : grandes recompositions politiques de 2026",
+      "publisher": "African Press Agency",
+      "url": "https://fr.apanews.net/ouest/afrique-les-grandes-recompositions-politiques-de-2026/"
     }
   ]
 }

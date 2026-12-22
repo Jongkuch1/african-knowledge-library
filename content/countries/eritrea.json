@@ -6,45 +6,217 @@
   "region": "Eastern Africa",
   "capital": "Asmara",
   "areaKm2": 117600,
-  "population": null,
-  "populationNote": "Estimates run from 3.5 to 6.4 million (2024)",
-  "languages": "None official; Tigrinya, Arabic, Tigre and six others are recognised",
+  "population": 6416435,
+  "populationNote": "2025 estimate",
+  "languages": "Tigrinya (official), Arabic (official), English (official), Tigre, Kunama, Afar, other Cushitic languages",
   "currency": "Nakfa",
   "independenceDate": "1993-05-24",
   "independenceFrom": "Ethiopia",
-  "summary": "Eritrea was part of the heartland of the Kingdom of Aksum, which began in the first or second century AD. Later the highlands were governed by a ruler called the Bahr Negus, King of the Sea. Italy colonised the area in the 19th century. Eritreans fought Ethiopia for thirty years before winning independence.",
+  "summary": "Eritrea lies along the Red Sea north of Ethiopia. Its highland capital, Asmara, is a World Heritage site for its 1930s buildings. Eritreans fought for thirty years to leave Ethiopia and voted for independence in 1993. No national election has been held since.",
+  "sections": [
+    {
+      "heading": "Before colonial rule",
+      "text": "The kingdom of Aksum, which took in much of this land, traded across the Red Sea from the 1st century and made Christianity its state religion in the 4th. Islam reached the coast around 630. The Ottomans held parts of the coast from the 16th century."
+    },
+    {
+      "heading": "Colonial rule and federation",
+      "text": "Italy built up its hold on the coast from 1869 and declared a colony. British forces took it in 1941 and ran it for about ten years. In 1952 the United Nations joined Eritrea to Ethiopia as a self-governing unit. Emperor Haile Selassie cancelled that arrangement in 1962 and made it a province."
+    },
+    {
+      "heading": "The war and independence",
+      "text": "The Eritrean Liberation Front and later the Eritrean People's Liberation Front fought Ethiopia for thirty years. The EPLF took Asmara in May 1991. In a referendum in 1993 nearly everyone voted to leave, and independence was declared on 24 May. A border war with Ethiopia from 1998 to 2000 killed about 70,000 people. The two countries made peace in 2018."
+    },
+    {
+      "heading": "Eritrea today",
+      "text": "Isaias Afwerki has been the only president. A constitution was drawn up in 1997 but never put into force, and only one party is allowed. National service has no fixed end, and hundreds of thousands of people have left the country. Eritrean troops fought in Ethiopia's Tigray region from 2020."
+    },
+    {
+      "heading": "Food and faith",
+      "text": "Injera, a soft sour pancake, comes with a stew called tsebhi, either spicy meat or vegetables. Pasta and good coffee are part of city life, a habit left from Italian times. Christians and Muslims live side by side in roughly equal numbers by most accounts, and both keep long fasts, Lent for the Orthodox and Ramadan for Muslims."
+    }
+  ],
   "events": [
+    {
+      "year": 100,
+      "title": "Kingdom of Aksum",
+      "text": "A trading power grows on both sides of today's border with Ethiopia."
+    },
+    {
+      "year": 350,
+      "title": "Christianity",
+      "text": "Aksum takes it as the state religion."
+    },
     {
       "year": 1890,
       "title": "Italian colony",
-      "text": "Italy declares its colony of Eritrea."
+      "text": "Italy names its Red Sea territory Eritrea."
     },
     {
-      "year": 1961,
-      "title": "War of independence starts",
-      "text": "Fighting begins on 1 September 1961."
+      "year": 1941,
+      "title": "The Italians are defeated",
+      "text": "Britain runs the territory for the next decade."
+    },
+    {
+      "year": 1952,
+      "title": "Joined to Ethiopia",
+      "text": "The United Nations makes Eritrea a self-governing part of a federation."
+    },
+    {
+      "year": 1962,
+      "title": "Annexed",
+      "text": "Ethiopia ends the federation, and the armed struggle grows."
     },
     {
       "year": 1991,
-      "title": "Fighters enter Asmara",
-      "text": "The country becomes independent in practice on 24 May 1991."
+      "title": "Asmara is taken",
+      "text": "The EPLF wins the war."
     },
     {
       "year": 1993,
       "title": "Independence",
-      "text": "Independence is formal from 24 May 1993, after a referendum."
-    }
-  ],
-  "sources": [
-    {
-      "title": "Eritrea",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Eritrea"
+      "text": "After a referendum, Eritrea becomes independent on 24 May."
     },
     {
-      "title": "History of Eritrea",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Eritrea"
+      "year": 1998,
+      "title": "Border war with Ethiopia",
+      "text": "About 70,000 people die before it ends in 2000."
+    },
+    {
+      "year": 2018,
+      "title": "Peace with Ethiopia",
+      "text": "The two governments end their long state of war."
+    }
+  ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Soira, 3,018 m"
+        },
+        {
+          "label": "Land",
+          "value": "Dominated by extension of Ethiopian north-south trending highlands, descending on the east to a coastal desert plain, on the northwest to hilly terrain and on the southwest to flat-to-rolling plains"
+        },
+        {
+          "label": "Climate",
+          "value": "Hot, dry desert strip along Red Sea coast; cooler and wetter in the central highlands (up to 61 cm of rainfall annually, heaviest June to September); semiarid in western hills and lowlands"
+        },
+        {
+          "label": "Coast",
+          "value": "2,234 km (mainland on Red Sea 1,151 km; islands in Red Sea 1,083 km)"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Gold, potash, zinc, copper, salt, possibly oil and natural gas, fish"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Tigrinya 50%, Tigre 30%, Saho 4%, Afar 4%, Kunama 4%, Bilen 3%, Hedareb/Beja 2%, Nara 2%, Rashaida 1% (2021)"
+        },
+        {
+          "label": "Religions",
+          "value": "Eritrean Orthodox, Roman Catholic, Evangelical Lutheran, Sunni Muslim"
+        },
+        {
+          "label": "Median age",
+          "value": "21.7 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "67.5 years (2024)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "43.3% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Asmara (capital) 1.073 million (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Sorghum, milk, barley, vegetables, root vegetables, cereals, pulses, wheat, beef, maize (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Food processing, beverages, clothing and textiles, light manufacturing, salt, cement"
+        },
+        {
+          "label": "Main exports",
+          "value": "Copper ore, zinc ore, gold, garments, liquor (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "55.4% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "20% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "The country name derives from the ancient Greek name Erythra Thalassa, meaning \"Red Sea,\" the body of water that borders the country"
+        },
+        {
+          "label": "The capital's name",
+          "value": "The name's origin is unclear; according to Tigrinya oral tradition, the name is part of a phrase meaning \"the women made them unite,\" referring to a group of women who made four clans unite to defeat a common enemy; asmara also means \"flowery wood\" in the Tigrinya language"
+        },
+        {
+          "label": "National day",
+          "value": "Independence Day, 24 May (1991)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"Ertra, Ertra, Ertra\" (Eritrea, Eritrea, Eritrea)"
+        },
+        {
+          "label": "National symbol",
+          "value": "Camel"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 1,
+    "sites": [
+      {
+        "name": "Asmara: A Modernist African City",
+        "kind": "cultural"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Eritrea country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-13349078"
+    },
+    {
+      "title": "Eritrea, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/er.json"
+    },
+    {
+      "title": "Culture of Eritrea",
+      "publisher": "Countries and Their Cultures",
+      "url": "https://www.everyculture.com/Cr-Ga/Eritrea.html"
     }
   ]
 }

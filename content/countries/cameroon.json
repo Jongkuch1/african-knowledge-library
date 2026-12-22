@@ -5,46 +5,231 @@
   "officialName": "Republic of Cameroon",
   "region": "Central Africa",
   "capital": "Yaoundé",
-  "areaKm2": 475442,
-  "population": 30987821,
+  "areaKm2": 475440,
+  "population": 31518954,
   "populationNote": "2025 estimate",
-  "languages": "French, English",
+  "languages": "24 major African language groups, English (official), French (official)",
   "currency": "Central African CFA franc",
   "independenceDate": "1960-01-01",
   "independenceFrom": "France",
-  "summary": "Cameroon was a German colony, Kamerun, until the First World War, and was then divided between France and Britain. The French part became independent in 1960. The southern part of the British territory joined it in 1961, which is why the country has two official languages.",
+  "summary": "Cameroon is often called Africa in miniature because its land and peoples are so varied, from the rainforest in the south to the dry north. It joins a former French territory with part of a British one, and that history still causes conflict.",
+  "sections": [
+    {
+      "heading": "Before colonial rule",
+      "text": "Strong chiefdoms ruled much of the area, among them the kingdoms of the western grasslands such as Bamoun. Portuguese traders were buying slaves on the coast by the early 1500s, and the Dutch took over much of that trade in the 1600s."
+    },
+    {
+      "heading": "Colonial rule and independence",
+      "text": "Germany claimed the land in 1884 and called it Kamerun. After the First World War it was split, with about four fifths going to France and the rest to Britain. The French part became independent on 1 January 1960 under Ahmadou Ahidjo. In 1961 the south of the British part voted to join it, while the north chose Nigeria."
+    },
+    {
+      "heading": "Since independence",
+      "text": "The country dropped its federal system in 1972. Paul Biya took over from Ahidjo in 1982 and has been president ever since. A long quarrel with Nigeria over the oil-rich Bakassi peninsula was settled in Cameroon's favour by the International Court of Justice in 2002. Since 2017 there has been fighting in the two English-speaking regions, where some want a separate state they call Ambazonia. Biya won an eighth term in October 2025 in a vote that his main rival said was stolen."
+    },
+    {
+      "heading": "Food, craft and music",
+      "text": "Sharing food is how people show trust, and an honoured guest will be served chicken, goat or sheep. The Bamoun are famous for lost-wax bronzes, and grasslands courts for blue and white display cloth and beaded calabashes. Fulani oral literature is rich in poems, proverbs and riddles, and Ewondo and Douala authors helped start modern writing here. Funerals, weddings and enthronements all have their own dances."
+    }
+  ],
   "events": [
+    {
+      "year": 1520,
+      "title": "Portuguese on the coast",
+      "text": "Traders set up plantations and begin buying slaves."
+    },
     {
       "year": 1884,
       "title": "German Kamerun",
-      "text": "Germany declares a protectorate on the coast."
+      "text": "Cameroon becomes a German colony."
+    },
+    {
+      "year": 1916,
+      "title": "Germany defeated",
+      "text": "British and French troops take the colony, and it is divided in 1919."
     },
     {
       "year": 1960,
       "title": "Independence",
-      "text": "French Cameroon becomes independent on 1 January 1960."
+      "text": "French Cameroon becomes a republic on 1 January under Ahmadou Ahidjo."
     },
     {
       "year": 1961,
-      "title": "Two territories join",
-      "text": "British Southern Cameroons joins on 1 October 1961 to form a federal republic."
+      "title": "Union with the south",
+      "text": "Southern British Cameroons votes to join. The northern part goes to Nigeria."
     },
     {
       "year": 1972,
-      "title": "Unitary state",
-      "text": "A referendum on 20 May 1972 ends the federal system."
-    }
-  ],
-  "sources": [
-    {
-      "title": "Cameroon",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Cameroon"
+      "title": "One state",
+      "text": "A referendum replaces the federation with a unitary republic."
     },
     {
-      "title": "History of Cameroon",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Cameroon"
+      "year": 1982,
+      "title": "Paul Biya becomes president",
+      "text": "He takes over when Ahidjo resigns."
+    },
+    {
+      "year": 2002,
+      "title": "Bakassi ruling",
+      "text": "The International Court of Justice awards the peninsula to Cameroon. Nigerian troops leave in 2006."
+    },
+    {
+      "year": 2017,
+      "title": "Conflict in the English-speaking regions",
+      "text": "Separatists declare independence, and fighting spreads."
+    },
+    {
+      "year": 2025,
+      "title": "Biya's eighth term",
+      "text": "The official result gives Paul Biya 53.7 percent. His main rival, Issa Tchiroma Bakary, rejects it and leaves the country."
+    }
+  ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Fako on Mont Cameroun, 4,045 m"
+        },
+        {
+          "label": "Land",
+          "value": "Diverse, with coastal plain in southwest, dissected plateau in centre, mountains in west, plains in north"
+        },
+        {
+          "label": "Climate",
+          "value": "Varies with terrain, from tropical along coast to semiarid and hot in north"
+        },
+        {
+          "label": "Coast",
+          "value": "402 km"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Petroleum, bauxite, iron ore, timber, hydropower"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Bamileke-Bamu 22.2%, Biu-Mandara 16.4%, Arab-Choa/Hausa/Kanuri 13.5%, Beti/Bassa, Mbam 13.1%, Grassfields 9.9%, Adamawa-Ubangi, 9.8%, Cotier/Ngoe/Oroko 4.6%, Southwestern Bantu 4.3%, Kako/Meka 2.3%, foreign/other ethnic group 3.8% (2022)"
+        },
+        {
+          "label": "Religions",
+          "value": "Roman Catholic 33.1%, Muslim 30.6%, Protestant 27.1% other Christian 6.1%, traditional religions 1.3%, other 0.7%, none 1.2% (2022)"
+        },
+        {
+          "label": "Median age",
+          "value": "19.4 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "64.2 years (2024)"
+        },
+        {
+          "label": "People who can read",
+          "value": "72.6% (2018)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "59.3% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Yaounde (capital) 4.509 million, Douala 4.063 million (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Cassava, plantains, oil palm fruit, maize, taro, tomatoes, sorghum, sugarcane, bananas, vegetables (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Petroleum production and refining, aluminum production, food processing, light consumer goods, textiles, lumber, ship repair"
+        },
+        {
+          "label": "Main exports",
+          "value": "Crude petroleum, natural gas, gold, cocoa beans, wood (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "71% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "42% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "In the 16th century, Portuguese explorers named an estuary near the mouth of the Wouri River the Rio dos Camaroes (River of Prawns) after the abundant shrimp in the water; the name Camaroes evolved into \"Cameroon\""
+        },
+        {
+          "label": "The capital's name",
+          "value": "Germans founded the city in 1888, but the name comes from the native Ewondo people; the meaning of the name is unclear"
+        },
+        {
+          "label": "National day",
+          "value": "State Unification Day (National Day), 20 May (1972)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"O Cameroun, Berceau de Nos Ancêtres\" (O Cameroon, Cradle of Our Forefathers)"
+        },
+        {
+          "label": "National symbol",
+          "value": "Lion"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 3,
+    "sites": [
+      {
+        "name": "Dja Faunal Reserve",
+        "kind": "natural"
+      },
+      {
+        "name": "Sangha Trinational Forest",
+        "kind": "natural"
+      },
+      {
+        "name": "Diy-Gid-Biy Cultural Landscape of the Mandara Mountains",
+        "kind": "cultural"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Cameroon country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-13146029"
+    },
+    {
+      "title": "Cameroon, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/cm.json"
+    },
+    {
+      "title": "Culture of Cameroon",
+      "publisher": "Countries and Their Cultures",
+      "url": "https://www.everyculture.com/Bo-Co/Cameroon.html"
+    },
+    {
+      "title": "Report on Elections in Africa, July to December 2025",
+      "publisher": "African Union Peace and Security Council",
+      "url": "https://amaniafrica-et.org/wp-content/uploads/1327-Rev1-Report-to-the-PSC-on-Elections-in-Africa-EN.pdf"
     }
   ]
 }

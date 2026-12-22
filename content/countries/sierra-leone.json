@@ -5,46 +5,223 @@
   "officialName": "Republic of Sierra Leone",
   "region": "Western Africa",
   "capital": "Freetown",
-  "areaKm2": 73252,
-  "population": 8460512,
-  "populationNote": "2023 estimate",
-  "languages": "English, Krio widely spoken",
+  "areaKm2": 71740,
+  "population": 9331203,
+  "populationNote": "2025 estimate",
+  "languages": "English (official, used in schools and offices), Mende (principal vernacular in the south), Temne (principal vernacular in the north), Krio (English-based Creole, spoken by the descendants of freed Jamaican slaves; a first language for 10% of the population but understood by 95%)",
   "currency": "Leone",
   "independenceDate": "1961-04-27",
   "independenceFrom": "United Kingdom",
-  "summary": "Freetown was founded in 1792 by formerly enslaved Black people who came from Nova Scotia. The British navy later landed thousands of people there from captured slave ships, and their descendants are the Krio. The interior was made a protectorate in 1896. Fourah Bay College opened in 1827.",
+  "summary": "Sierra Leone's capital, Freetown, was founded for Black people who had escaped slavery. The country went through a brutal war from 1991 to 2002 and then Ebola in 2014. It is known for diamonds, green hills and long white beaches.",
+  "sections": [
+    {
+      "heading": "Before colonial rule",
+      "text": "People have lived here without a break for at least 2,500 years. Thick forest kept the big empires of the savanna away. The Temne, Mende, Limba and others formed small states. A Portuguese sailor who passed in 1462 called the hills Serra Leoa, the lion mountains. Bunce Island, in the river near Freetown, became a British slave fort."
+    },
+    {
+      "heading": "Freetown and British rule",
+      "text": "In 1787 British campaigners settled a group of Black people from London here, and Black Loyalists from Nova Scotia followed in 1792 and founded Freetown. After Britain banned the slave trade in 1807, its navy landed tens of thousands of Africans freed from slave ships. Their descendants are the Krio. Fourah Bay College opened in 1827 and trained teachers and clergy for much of West Africa. Independence came on 27 April 1961."
+    },
+    {
+      "heading": "Since independence",
+      "text": "Siaka Stevens turned the country into a one-party state. Rebels of the Revolutionary United Front crossed from Liberia in 1991, and fighting over diamonds killed more than 50,000 people. British and UN troops helped end it in 2002, and a special court later tried those most responsible. Elections have been held regularly since. Julius Maada Bio became president in 2018."
+    },
+    {
+      "heading": "Food, stories and music",
+      "text": "Rice is so central that people say they haven't eaten if they haven't had rice that day. It comes with sauces of cassava leaf or potato leaf cooked in palm oil. Children gather around an elder under the full moon to hear stories. Nearly everyone can speak Krio. Cloth is tie-dyed in the old gara style, and women's societies wear carved black helmet masks at their ceremonies."
+    }
+  ],
   "events": [
+    {
+      "year": 1462,
+      "title": "The name",
+      "text": "Pedro de Sintra maps the coast and names the mountains."
+    },
+    {
+      "year": 1787,
+      "title": "A settlement for freed people",
+      "text": "Black settlers arrive from London."
+    },
     {
       "year": 1792,
       "title": "Freetown",
-      "text": "Black settlers from Nova Scotia found the town."
+      "text": "About 1,200 Black Loyalists come from Nova Scotia."
     },
     {
-      "year": 1898,
-      "title": "Hut Tax War",
-      "text": "Bai Bureh leads resistance to a British tax."
+      "year": 1808,
+      "title": "Crown colony",
+      "text": "Britain takes over and uses the port to fight the slave trade."
+    },
+    {
+      "year": 1827,
+      "title": "Fourah Bay College",
+      "text": "The first Western-style college in West Africa opens."
+    },
+    {
+      "year": 1896,
+      "title": "Protectorate",
+      "text": "Britain extends its rule to the interior. A tax on huts sets off a war in 1898."
     },
     {
       "year": 1961,
       "title": "Independence",
-      "text": "Sierra Leone becomes independent on 27 April 1961 under Milton Margai."
+      "text": "Sierra Leone becomes independent on 27 April."
+    },
+    {
+      "year": 1978,
+      "title": "One-party state",
+      "text": "Siaka Stevens bans other parties."
+    },
+    {
+      "year": 1991,
+      "title": "Civil war",
+      "text": "Rebels enter from Liberia."
     },
     {
       "year": 2002,
-      "title": "End of civil war",
-      "text": "The war that began in 1991 is declared over."
-    }
-  ],
-  "sources": [
-    {
-      "title": "Sierra Leone",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Sierra_Leone"
+      "title": "Peace",
+      "text": "President Kabbah declares the war over."
     },
     {
-      "title": "History of Sierra Leone",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Sierra_Leone"
+      "year": 2014,
+      "title": "Ebola",
+      "text": "The epidemic kills almost 4,000 people in the country."
+    }
+  ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Loma Mansa (Bintimani), 1,948 m"
+        },
+        {
+          "label": "Land",
+          "value": "Coastal belt of mangrove swamps, wooded hill country, upland plateau, mountains in east"
+        },
+        {
+          "label": "Climate",
+          "value": "Tropical; hot, humid; summer rainy season (May to December); winter dry season (December to April)"
+        },
+        {
+          "label": "Coast",
+          "value": "402 km"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Diamonds, titanium ore, bauxite, iron ore, gold, chromite"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Temne 35.4%, Mende 30.8%, Limba 8.8%, Kono 4.3%, Korankoh 4%, Fullah 3.8%, Mandingo 2.8%, Loko 2%, Sherbro 1.9%, Creole 1.2% (descendants of freed Jamaican slaves who were settled in the Freetown area in the late-18th century; also known as Krio), other 5% (2019)"
+        },
+        {
+          "label": "Religions",
+          "value": "Muslim 77.1%, Christian 22.9% (2019)"
+        },
+        {
+          "label": "Median age",
+          "value": "19.7 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "59.4 years (2024)"
+        },
+        {
+          "label": "People who can read",
+          "value": "43.6% (2019)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "44.3% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Freetown (capital) 1.309 million (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Cassava, rice, oil palm fruit, vegetables, sweet potatoes, milk, citrus fruits, fruits, groundnuts, sugarcane (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Diamond mining; iron ore, rutile and bauxite mining; small-scale manufacturing (beverages, textiles, footwear)"
+        },
+        {
+          "label": "Main exports",
+          "value": "Iron ore, titanium ore, diamonds, aluminum ore, cocoa beans (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "29.4% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "21% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "Portuguese explorer Pedro de Sintra is usually credited with naming the country \"Serra da Leao\" (Lion Mountains) in 1462, but Venetian explorer Alvise CA' DA Mosto recorded the name as \"Serre-Lionne\" in 1457, referring to the rumbling of thunder over the mountains"
+        },
+        {
+          "label": "The capital's name",
+          "value": "The name described the original settlement in 1781, which served as a haven for free-born and freed African Americans"
+        },
+        {
+          "label": "National day",
+          "value": "Independence Day, 27 April (1961)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"High We Exalt Thee, Realm of the Free\""
+        },
+        {
+          "label": "National symbol",
+          "value": "Lion"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 1,
+    "sites": [
+      {
+        "name": "Gola-Tiwai Complex",
+        "kind": "natural"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Sierra Leone country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-14094194"
+    },
+    {
+      "title": "Sierra Leone, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/sl.json"
+    },
+    {
+      "title": "Culture of Sierra Leone",
+      "publisher": "Countries and Their Cultures",
+      "url": "https://www.everyculture.com/Sa-Th/Sierra-Leone.html"
     }
   ]
 }

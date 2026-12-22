@@ -5,51 +5,232 @@
   "officialName": "Federal Republic of Nigeria",
   "region": "Western Africa",
   "capital": "Abuja",
-  "areaKm2": 923769,
-  "population": 242747130,
-  "populationNote": "2026 estimate",
-  "languages": "English, with Hausa, Yoruba and Igbo recognised",
+  "areaKm2": 923768,
+  "population": 244344065,
+  "populationNote": "2025 estimate",
+  "languages": "English (official), Hausa, Yoruba, Igbo (Ibo), Fulani, over 500 additional indigenous languages",
   "currency": "Naira",
   "independenceDate": "1960-10-01",
   "independenceFrom": "United Kingdom",
-  "summary": "Nigeria has more people than any other African country, and more than 500 languages. The Nok culture made terracotta figures here from about 1500 BC. Later came the Hausa city-states, Ife, Oyo, the Kingdom of Benin, Nri and the Sokoto Caliphate. Britain joined its northern and southern territories in 1914.",
+  "summary": "Nigeria has more people than any other country in Africa, with over 250 ethnic groups and around 500 languages. The Hausa in the north, Yoruba in the west and Igbo in the east are the largest groups. It's a giant of oil, film, music and writing, and most Nigerians still see little of the oil money.",
+  "sections": [
+    {
+      "heading": "Before colonial rule",
+      "text": "People have lived in settled societies here for more than two thousand years, and the Nok culture was making clay figures by about 500 BC. The Kanem-Bornu empire and the Hausa city-states grew in the north. Ife, Oyo and Benin were the great powers of the south-west, famous for work in bronze and brass. Igbo communities mostly governed themselves without kings. Usman dan Fodio's movement founded the Sokoto Caliphate in the early 1800s."
+    },
+    {
+      "heading": "Slave trade and British rule",
+      "text": "Portuguese ships came in 1472, and over the next centuries huge numbers of people were sold away from this coast. Britain took Lagos in 1861 and Benin City in 1897, when soldiers looted thousands of bronzes that museums are only now giving back. The north and south were joined into one colony in 1914. Independence came on 1 October 1960."
+    },
+    {
+      "heading": "Since independence",
+      "text": "Two coups in 1966 were followed by the attempt of the Igbo-led east to break away as Biafra. The war that lasted until 1970 killed at least a million people, many by hunger. Soldiers ruled for most of the years up to 1999. In 1995 they hanged the writer Ken Saro-Wiwa, who had spoken out against oil pollution. The first handover between parties at an election came in 2015. Boko Haram has fought the state in the north-east since 2009."
+    },
+    {
+      "heading": "Languages, writing and film",
+      "text": "English is the shared language of schools and offices, Hausa is widely used in the north, and Nigerian Pidgin is heard everywhere. Chinua Achebe, Buchi Emecheta and Chimamanda Ngozi Adichie are read around the world, and Wole Soyinka won the Nobel Prize in Literature in 1986. Nollywood makes more films a year than nearly any country, and Afrobeat came from Fela Kuti's Lagos."
+    }
+  ],
   "events": [
     {
-      "year": -1500,
+      "year": -500,
       "title": "Nok culture",
-      "text": "Farming communities settle in central Nigeria. Their descendants later make some of Africa's oldest known large sculptures, in terracotta."
+      "text": "People in central Nigeria make clay figures and smelt iron."
+    },
+    {
+      "year": 1050,
+      "title": "Kingdoms grow",
+      "text": "Hausa city-states, Borno, Oyo and Benin take shape from about the 11th century."
+    },
+    {
+      "year": 1472,
+      "title": "The Portuguese arrive",
+      "text": "Trade starts on the coast, and the slave trade follows."
     },
     {
       "year": 1804,
-      "title": "Sokoto jihad",
-      "text": "Usman dan Fodio leads the movement that creates the Sokoto Caliphate."
+      "title": "Usman dan Fodio's movement",
+      "text": "A religious war leads to the Sokoto Caliphate."
+    },
+    {
+      "year": 1861,
+      "title": "Britain takes Lagos",
+      "text": "The port becomes a colony."
+    },
+    {
+      "year": 1897,
+      "title": "Benin City looted",
+      "text": "British troops destroy the capital and carry off its bronzes."
     },
     {
       "year": 1914,
-      "title": "North and South joined",
-      "text": "Britain unites its two protectorates on 1 January 1914."
+      "title": "One Nigeria",
+      "text": "Britain joins the northern and southern protectorates."
     },
     {
       "year": 1960,
       "title": "Independence",
-      "text": "Nigeria becomes independent on 1 October 1960."
+      "text": "Nigeria becomes independent on 1 October."
     },
     {
       "year": 1967,
-      "title": "Civil war",
-      "text": "The war over the breakaway state of Biafra lasts until January 1970."
-    }
-  ],
-  "sources": [
-    {
-      "title": "Nigeria",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Nigeria"
+      "title": "Biafra",
+      "text": "The east declares independence. The war ends in January 1970."
     },
     {
-      "title": "History of Nigeria",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Nigeria"
+      "year": 1995,
+      "title": "Ken Saro-Wiwa executed",
+      "text": "The military government hangs the writer and eight other Ogoni men."
+    },
+    {
+      "year": 1999,
+      "title": "End of military rule",
+      "text": "Olusegun Obasanjo is elected president."
+    },
+    {
+      "year": 2015,
+      "title": "Power changes hands",
+      "text": "An opposition candidate, Muhammadu Buhari, beats a sitting president."
+    }
+  ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Chappal Waddi, 2,419 m"
+        },
+        {
+          "label": "Land",
+          "value": "Southern lowlands merge into central hills and plateaus; mountains in southeast, plains in north"
+        },
+        {
+          "label": "Climate",
+          "value": "Varies; equatorial in south, tropical in centre, arid in north"
+        },
+        {
+          "label": "Coast",
+          "value": "853 km"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Natural gas, petroleum, tin, iron ore, coal, limestone, niobium, lead, zinc, arable land"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Hausa 30%, Yoruba 15.5%, Igbo (Ibo) 15.2%, Fulani 6%, Tiv 2.4%, Kanuri/Beriberi 2.4%, Ibibio 1.8%, Ijaw/Izon 1.8%, other 24.9% (2018)"
+        },
+        {
+          "label": "Religions",
+          "value": "Muslim 53.5%, Roman Catholic 10.6%, other Christian 35.3%, other 0.6% (2018)"
+        },
+        {
+          "label": "Median age",
+          "value": "19.4 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "62.2 years (2024)"
+        },
+        {
+          "label": "People who can read",
+          "value": "63.2% (2021)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "54.3% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Lagos 15.946 million, Kano 4.348 million, Ibadan 3.875 million, Abuja (capital) 3.840 million, Port Harcourt 3.480 million, Benin City 1.905 million (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Cassava, yams, maize, oil palm fruit, rice, taro, bananas, vegetables, sorghum, groundnuts (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Crude oil, coal, tin, columbite; rubber products, wood; hides and skins, textiles, cement and other construction materials, food products, footwear, chemicals, fertilizer, printing, ceramics, steel"
+        },
+        {
+          "label": "Main exports",
+          "value": "Crude petroleum, natural gas, gold, fertilizers, cocoa beans (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "60.5% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "39% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "Named for the Niger River that flows through the west of the country to the Atlantic Ocean; the name of the river probably comes from the local Tuareg name, egereou n-igereouen (big rivers)"
+        },
+        {
+          "label": "The capital's name",
+          "value": "The newly built city of Abuja replaced Lagos as the capital city in 1991; Abuja takes its name from a nearby town, now renamed Suleja, that was named after Abu JA (\"Abu the Red\") in 1828"
+        },
+        {
+          "label": "National day",
+          "value": "Independence Day (National Day), 1 October (1960)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"Nigeria, We Hail Thee\""
+        },
+        {
+          "label": "National symbol",
+          "value": "Eagle"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 2,
+    "sites": [
+      {
+        "name": "Sukur Cultural Landscape",
+        "kind": "cultural"
+      },
+      {
+        "name": "Osun-Osogbo Sacred Grove",
+        "kind": "cultural"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Nigeria country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-13949550"
+    },
+    {
+      "title": "Nigeria, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/ni.json"
+    },
+    {
+      "title": "Culture of Nigeria",
+      "publisher": "Countries and Their Cultures",
+      "url": "https://www.everyculture.com/Ma-Ni/Nigeria.html"
     }
   ]
 }

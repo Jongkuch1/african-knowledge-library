@@ -7,17 +7,22 @@
       "SD",
       "EG"
     ],
-    "startYear": -780,
+    "startYear": -1069,
     "endYear": 350,
-    "summary": "A Nile kingdom that once ruled Egypt and kept its independence from Rome.",
-    "body": "Kush was centred on Napata and later Meroë, in what is now northern Sudan. Its roots go back to the older city of Kerma. In the 8th century BC the Kushite king Piye invaded Lower Egypt, and his family ruled there as the Twenty-fifth Dynasty until the Assyrians pushed them back.\n\nThe capital moved to Meroë in 591 BC. Kush had its own gods and its own writing, Meroitic, which nobody has fully understood yet. Women could rule there with the title kandake. Aksum took Meroë around AD 330 and the kingdom ended soon after.",
+    "summary": "A Nile kingdom whose kings ruled Egypt as its Twenty-fifth Dynasty.",
+    "body": "Kush grew in what is now Sudan, on land where the older city of Kerma had already traded gold, ebony and ivory with Egypt. When Egypt's New Kingdom fell apart around 1069 BC, the city of Napata became the centre of an independent kingdom. Kushite kings later took the Egyptian throne, starting with Kashta around 750 BC, and stayed until the Assyrians invaded in the 7th century BC.\n\nAn Egyptian army sacked Napata around 590 BC and the capital moved to Meroë. Several queens ruled there in their own name with the title kandake. Aksum destroyed Meroë around AD 330, when its land was already worn out from overuse. The kingdom was finished about twenty years later.",
     "community": null,
     "custodians": null,
     "sources": [
       {
-        "publisher": "Wikipedia",
-        "title": "Kingdom of Kush",
-        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Kush"
+        "title": "The Kingdom of Kush",
+        "publisher": "World History Encyclopedia",
+        "url": "https://www.worldhistory.org/Kush/"
+      },
+      {
+        "title": "The Candaces of Meroe",
+        "publisher": "World History Encyclopedia",
+        "url": "https://www.worldhistory.org/The_Candaces_of_Meroe/"
       }
     ]
   },
@@ -27,19 +32,26 @@
     "title": "Kingdom of Aksum",
     "countries": [
       "ER",
-      "ET"
+      "ET",
+      "DJ",
+      "SO"
     ],
     "startYear": 1,
-    "endYear": 960,
-    "summary": "A trading power on the Red Sea that made its own coins and adopted Christianity early.",
-    "body": "Aksum grew from the 1st century AD in what is now Eritrea and northern Ethiopia. Its port traders dealt with Rome, Arabia and India. The prophet Mani counted it as one of the four great powers of the 3rd century, next to Rome, Persia and China.\n\nKing Ezana converted to Christianity in the 4th century. Early Muslims found safety in Aksum when they left Mecca between 613 and 615. The kingdom collapsed around 960.",
+    "endYear": 800,
+    "summary": "A Red Sea trading power that made its own coins and adopted Christianity early.",
+    "body": "Aksum was formed in the 1st century AD, when one king took over from a group of chiefdoms in the northern highlands of Ethiopia and Eritrea. Farmers grew wheat, barley and teff. Traders exchanged gold and ivory for goods from Egypt, Arabia and beyond, and coins from Aksum have been found as far away as India.\n\nIt was the first state south of the Sahara to mint its own coins. Around 350 it took Christianity as its official religion, and it gave Ethiopia the Ge'ez script. UNESCO describes it as the strongest state between the Eastern Roman Empire and Persia. Its power shrank from the 7th century, but Ethiopian emperors still went to Aksum to be crowned long afterwards.",
     "community": null,
     "custodians": null,
     "sources": [
       {
-        "publisher": "Wikipedia",
-        "title": "Kingdom of Aksum",
-        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Aksum"
+        "title": "Kingdom of Axum",
+        "publisher": "World History Encyclopedia",
+        "url": "https://www.worldhistory.org/Kingdom_of_Axum/"
+      },
+      {
+        "title": "Aksum",
+        "publisher": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/15"
       }
     ]
   },
@@ -49,20 +61,24 @@
     "title": "Ghana Empire",
     "countries": [
       "MR",
-      "ML",
-      "SN"
+      "ML"
     ],
-    "startYear": 300,
+    "startYear": 550,
     "endYear": 1240,
-    "summary": "The Soninke empire of Wagadu, known to Arab writers as the land of gold.",
-    "body": "Ghana was the title of the ruler. The people of the empire, the Soninke, called it Wagadu. It lay in today's south-eastern Mauritania and western Mali, far from the modern country that took its name in 1957.\n\nHistorians don't agree on when it started. Al-Khwarizmi mentioned its rulers in about 830, and the scholar al-Bakri described it in the 11th century. Ghana later came under the Sosso and then the Mali Empire.",
+    "summary": "The Soninke empire of Wagadu, described by Arab writers as a land of gold.",
+    "body": "This empire lay in southern Mauritania and western Mali, far from the modern country called Ghana. Its people, the Soninke, spoke of it as Wagadu. The name Ghana probably comes from a local title for the king. Nobody knows exactly when it began. It may go back to the 6th century, and it was strongest between the 9th and the 11th.\n\nThe capital was most likely Koumbi Saleh, where excavations have found a large mosque and a public square. Only the king could own gold nuggets. In the 11th century al-Bakri described a court where even the dogs wore gold and silver on their collars. Drought, civil war and new trade routes weakened the empire from the 12th century, and first the Sosso and then Mali took its place.",
     "community": null,
     "custodians": null,
     "sources": [
       {
-        "publisher": "Wikipedia",
         "title": "Ghana Empire",
-        "url": "https://en.wikipedia.org/wiki/Ghana_Empire"
+        "publisher": "World History Encyclopedia",
+        "url": "https://www.worldhistory.org/Ghana_Empire/"
+      },
+      {
+        "title": "The Trans-Saharan Gold Trade",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/toah/hd/gold/hd_gold.htm"
       }
     ]
   },
@@ -75,23 +91,25 @@
       "SN",
       "GN",
       "GM",
-      "GW",
       "MR",
-      "NE",
-      "BF",
-      "CI"
+      "NE"
     ],
-    "startYear": 1235,
-    "endYear": 1610,
-    "summary": "Founded by Sundiata Keita, and at its height the largest empire in West Africa.",
-    "body": "Sundiata Keita defeated the Sosso king Soumaoro Kanté in about 1235. Oral tradition says the assembly at Kouroukan Fouga then agreed the laws of the new empire. Griots still tell the story of Sundiata.\n\nMali taxed the trade in gold and salt. Its best-known ruler, Mansa Musa, reigned from about 1312 to 1337. The empire broke into smaller states around 1610.",
+    "startYear": 1240,
+    "endYear": 1645,
+    "summary": "Founded by Sundiata Keita, and the largest empire Africa had seen until then.",
+    "body": "The Sosso king Sumanguru put limits on trade in the Mali region, and the Malinke people rebelled. Their prince, Sundiata Keita, built an alliance of chiefs and beat him at Krina in 1235. In 1240 he took the old capital of Ghana. An assembly of leaders called the gbara declared him ruler, and later kings, called mansa, came from the Keita family.\n\nMali lived from the trade in gold, salt, copper and ivory, and also in enslaved people. Under Mansa Musa it reached its largest size, and Timbuktu became known for its scholars. Most people in the countryside were farmers who kept their older beliefs. Civil wars and the growth of Songhai broke the empire in the 1460s. A small part in the west continued into the 17th century.",
     "community": null,
     "custodians": null,
     "sources": [
       {
-        "publisher": "Wikipedia",
         "title": "Mali Empire",
-        "url": "https://en.wikipedia.org/wiki/Mali_Empire"
+        "publisher": "World History Encyclopedia",
+        "url": "https://www.worldhistory.org/Mali_Empire/"
+      },
+      {
+        "title": "Mansa Musa I",
+        "publisher": "World History Encyclopedia",
+        "url": "https://www.worldhistory.org/Mansa_Musa_I/"
       }
     ]
   },
@@ -101,20 +119,20 @@
     "title": "Songhai Empire",
     "countries": [
       "ML",
-      "NE",
-      "NG"
+      "MR",
+      "NE"
     ],
-    "startYear": 1430,
+    "startYear": 1460,
     "endYear": 1591,
-    "summary": "An empire on the Niger bend, governed from Gao.",
-    "body": "Songhai broke free of Mali in the 15th century. Sunni Ali, who ruled from 1464 to 1492, took Timbuktu and Djenné. Askia Muhammad started a new dynasty in 1493 and organised the state into provinces.\n\nIts land covered about 1.4 million square kilometres at its largest. A Moroccan army with firearms defeated Songhai at Tondibi in 1591.",
+    "summary": "An empire on the Niger bend with its capital at Gao and a fleet on the river.",
+    "body": "The Songhai people controlled transport on the Niger River, and they fought Mali for a long time before they were free of it. King Sunni Ali built the empire with cavalry and a fleet of boats. He had Timbuktu by 1469 and Djenné by 1473. A chronicle from Timbuktu says he fought 32 wars and won them all.\n\nMohammad I took the throne in the 1490s, started the title askia and ruled over the empire at its widest. Songhai had ministers for the army, the fleet, farming and forests, and officials who checked the weights used in markets. Of its nine rulers, six were removed or killed. Weakened by civil war, it fell to a Moroccan army around 1591.",
     "community": null,
     "custodians": null,
     "sources": [
       {
-        "publisher": "Wikipedia",
         "title": "Songhai Empire",
-        "url": "https://en.wikipedia.org/wiki/Songhai_Empire"
+        "publisher": "World History Encyclopedia",
+        "url": "https://www.worldhistory.org/Songhai_Empire/"
       }
     ]
   },
@@ -129,17 +147,22 @@
       "CM",
       "LY"
     ],
-    "startYear": 700,
-    "endYear": 1902,
-    "summary": "A state around Lake Chad that lasted more than a thousand years.",
-    "body": "Kanem began north-east of Lake Chad, probably around 700. Its rulers, called mai, converted to Islam in the 11th century. Salt was one of its main exports, and the empire also traded in ivory and enslaved people.\n\nIn the 14th century the rulers lost Kanem and moved to Bornu, west of the lake. The empire continued there until France and Britain divided the area in 1902.",
+    "startYear": 850,
+    "endYear": 1846,
+    "summary": "A state around Lake Chad that lasted about a thousand years.",
+    "body": "Kanem started in the 9th century as a confederation of nomads north-east of Lake Chad, with a capital at Njimi. The Arab writer al-Yaqubi mentioned it in 872. From about 1075 it was ruled by the Saifawa family, and its kings had the title mai. A caravan road through the oases of the Fezzan connected it to Tripoli and Cairo.\n\nIn 1324 a king of Kanem paid for a school in Egypt. At the end of that century the Bulala drove the rulers out, and they made a new home in Bornu, on the other side of the lake. Bornu later won Kanem back. The old dynasty lost power in the 19th century.",
     "community": null,
     "custodians": null,
     "sources": [
       {
-        "publisher": "Wikipedia",
-        "title": "Kanem–Bornu Empire",
-        "url": "https://en.wikipedia.org/wiki/Kanem–Bornu_Empire"
+        "title": "Kingdom of Kanem",
+        "publisher": "World History Encyclopedia",
+        "url": "https://www.worldhistory.org/Kingdom_of_Kanem/"
+      },
+      {
+        "title": "Kanem-Bornu",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/place/Kanem-Bornu"
       }
     ]
   },
@@ -150,22 +173,22 @@
     "countries": [
       "ZW"
     ],
-    "startYear": 1000,
-    "endYear": 1600,
-    "summary": "A city of granite walls built without mortar by the ancestors of the Shona.",
-    "body": "The city was settled from about AD 1000. Builders fitted granite blocks together without mortar, and the walls of the Great Enclosure reach 11 metres. People lived from cattle and farming, and gold went to the Swahili coast.\n\nEarlier estimates gave it 20,000 people. A more recent study says it had no more than 10,000. Colonial writers refused to believe that Africans had built it, but archaeology shows clearly that they did.",
+    "startYear": 1100,
+    "endYear": 1550,
+    "summary": "A Shona capital with granite walls built without mortar.",
+    "body": "Great Zimbabwe was the capital of a Shona kingdom. It covered nearly 80 hectares near today's Masvingo and was at its best between about 1300 and 1450. The builders cut granite into blocks and fitted them together without mortar. The Great Enclosure is the largest ancient monument in Africa south of the Sahara, and more than 300 smaller stone sites stand in the wider region.\n\nPeople farmed, kept cattle and sent gold to the Swahili coast through Sofala. The city declined in the 15th century. The gold may have run out, or there were too many people for the land. Soapstone birds were found in the ruins, and one of them is on the flag of Zimbabwe.",
     "community": null,
     "custodians": null,
     "sources": [
       {
-        "publisher": "Wikipedia",
         "title": "Great Zimbabwe",
-        "url": "https://en.wikipedia.org/wiki/Great_Zimbabwe"
+        "publisher": "World History Encyclopedia",
+        "url": "https://www.worldhistory.org/Great_Zimbabwe/"
       },
       {
-        "publisher": "UNESCO World Heritage Centre",
         "title": "Great Zimbabwe National Monument",
-        "url": "https://whc.unesco.org/en/list/364/"
+        "publisher": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/364"
       }
     ]
   },
@@ -175,22 +198,24 @@
     "title": "Kilwa Sultanate",
     "countries": [
       "TZ",
-      "KE",
-      "MZ",
-      "KM",
-      "MG"
+      "MZ"
     ],
-    "startYear": 957,
-    "endYear": 1513,
-    "summary": "A Swahili island city that controlled much of the East African coast.",
-    "body": "Kilwa stands on a small island off southern Tanzania. A chronicle says a prince from Shiraz bought it with coloured cloth. Swahili people built its stone mosques and houses, and the town grew rich when it controlled the gold trade from Sofala.\n\nIts sultans made their own copper coins. The Portuguese attacked in 1505, and the sultanate was finished by 1513.",
+    "startYear": 1200,
+    "endYear": 1505,
+    "summary": "A Swahili island city that grew rich from the gold trade.",
+    "body": "Kilwa is an island off southern Tanzania. Its people were Bantu-speaking farmers and fishers who mixed with traders from Arabia and Persia, and out of that came Swahili culture. A family linked to Shiraz ruled from about 1200. Gold from Great Zimbabwe passed through Kilwa's outpost at Sofala, in today's Mozambique, and made the city the richest on the coast.\n\nKilwa minted copper coins and had a large stone mosque. Its palace, Husuni Kubwa, covered about a hectare and had its own pool. At least 10,000 people lived there. After the Portuguese came at the start of the 16th century, trade fell and merchants left. The ruins are a UNESCO World Heritage site.",
     "community": null,
     "custodians": null,
     "sources": [
       {
-        "publisher": "Wikipedia",
-        "title": "Kilwa Sultanate",
-        "url": "https://en.wikipedia.org/wiki/Kilwa_Sultanate"
+        "title": "Kilwa",
+        "publisher": "World History Encyclopedia",
+        "url": "https://www.worldhistory.org/Kilwa/"
+      },
+      {
+        "title": "Ruins of Kilwa Kisiwani and Ruins of Songo Mnara",
+        "publisher": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/144"
       }
     ]
   },
@@ -201,20 +226,24 @@
     "countries": [
       "AO",
       "CD",
-      "CG",
-      "GA"
+      "CG"
     ],
-    "startYear": 1390,
-    "endYear": 1914,
-    "summary": "A kingdom at the mouth of the Congo River with a capital at Mbanza Kongo.",
-    "body": "Kongo formed around 1390. The ruler, the Manikongo, was chosen from the royal families and governed through provinces. Nzimbu shells and raffia cloth were used as money.\n\nIts king was baptised in 1491, and Kongo later sent ambassadors to Europe. King Afonso I wrote letters to Portugal complaining about the slave trade. Defeat at Mbwila in 1665 led to a long civil war. Portugal ended the kingdom in 1914.",
+    "startYear": 1375,
+    "endYear": 1850,
+    "summary": "A kingdom south of the Congo River with its capital at Mbanza Kongo.",
+    "body": "Kongo was formed in the late 14th century when several smaller states joined. Its capital, Mbanza Kongo, stood on a high plateau in the north of today's Angola. Weavers made raffia cloth that was famous, and shells called nzimbu were used as money. A council of about a dozen elders advised the king.\n\nPortuguese missionaries came in 1491, and King Afonso I, who ruled from 1506 to 1543, made Christianity the religion of the court. The Portuguese wanted more and more enslaved people. They began to raid Kongo itself, and the friendship ended. Civil wars and defeats broke the kingdom by the early 18th century, though kings kept the title well into the 19th.",
     "community": null,
     "custodians": null,
     "sources": [
       {
-        "publisher": "Wikipedia",
         "title": "Kingdom of Kongo",
-        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Kongo"
+        "publisher": "World History Encyclopedia",
+        "url": "https://www.worldhistory.org/Kingdom_of_Kongo/"
+      },
+      {
+        "title": "Mbanza Kongo, Vestiges of the Capital of the former Kingdom of Kongo",
+        "publisher": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/1511"
       }
     ]
   },
@@ -225,17 +254,17 @@
     "countries": [
       "NG"
     ],
-    "startYear": 1180,
+    "startYear": 1200,
     "endYear": 1897,
     "summary": "The Edo kingdom whose artists cast brass plaques for the palace.",
-    "body": "This kingdom was in today's southern Nigeria, and its capital is now Benin City. The oba ruled from a very large palace. Guilds of artists worked for him in brass, ivory and iron.\n\nBritish soldiers burned the city in 1897 and took thousands of works of art, which ended up in museums in Europe and America. Some have been returned in recent years. An oba still holds the throne, without governing power.",
+    "body": "This kingdom was in the forests of southern Nigeria, not in the modern country called Benin. Edo tradition says the people invited Prince Oranmiyan of Ife to rule them, and that his son Eweka became the first king. The king, called the oba, controlled all trade with outsiders.\n\nBenin dealt with the Portuguese from the 1480s and sent an embassy to Europe in 1514. After 1516 the oba stopped the sale of male captives because he needed them in his army. Brass plaques and heads made for the palace show kings, warriors and leopards. Civil wars weakened the kingdom in the 18th century, and Britain conquered it in 1897.",
     "community": null,
     "custodians": null,
     "sources": [
       {
-        "publisher": "Wikipedia",
         "title": "Kingdom of Benin",
-        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Benin"
+        "publisher": "World History Encyclopedia",
+        "url": "https://www.worldhistory.org/Kingdom_of_Benin/"
       }
     ]
   },
@@ -247,17 +276,22 @@
       "NG",
       "BJ"
     ],
-    "startYear": 1300,
-    "endYear": 1836,
-    "summary": "A Yoruba empire with cavalry and a council that could remove the king.",
-    "body": "Oyo was the largest Yoruba state. It was strong from the late 16th to the early 18th century, and Dahomey was one of the states that paid it tribute. Horses bought from the north gave its army an advantage.\n\nThe alaafin was the ruler, but the council called Oyo Mesi could force him out. The old capital, Oyo-Ile, was abandoned around 1836.",
+    "startYear": 1600,
+    "endYear": 1830,
+    "summary": "A Yoruba empire with strong cavalry and a council that could stand up to the king.",
+    "body": "Oyo was the strongest of the Yoruba states. Its rulers traced their family back to Oduduwa, the founder of Ife. The Nupe took the capital, Old Oyo, around 1535 and held it for some seventy years. After that Oyo grew fast. Its horsemen were hard to stop in the savannah, but they couldn't fight well in the forest.\n\nBetween 1650 and 1750 it dominated most of the states between the Volta and the Niger, and Dahomey accepted its authority after 1730. Part of its wealth came from selling captives to European ships. The king, or alaafin, was often in conflict with his council, the Oyo Mesi. Fulani armies took Ilorin in the 1820s and the empire broke into small states.",
     "community": null,
     "custodians": null,
     "sources": [
       {
-        "publisher": "Wikipedia",
         "title": "Oyo Empire",
-        "url": "https://en.wikipedia.org/wiki/Oyo_Empire"
+        "publisher": "World History Encyclopedia",
+        "url": "https://www.worldhistory.org/Oyo_Empire/"
+      },
+      {
+        "title": "Oyo empire",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/place/Oyo-empire"
       }
     ]
   },
@@ -266,21 +300,29 @@
     "slug": "asante-empire",
     "title": "Asante Empire",
     "countries": [
-      "GH",
-      "CI",
-      "TG"
+      "GH"
     ],
     "startYear": 1701,
-    "endYear": 1902,
-    "summary": "An Akan empire united by the Golden Stool.",
-    "body": "Osei Tutu and his adviser Okomfo Anokye brought several Akan states together in the late 17th century. The Golden Stool became the symbol of the whole nation. Asante defeated Denkyira in 1701 and got direct access to trade on the coast.\n\nIts wealth came from gold, farming and also the sale of enslaved people. It fought Britain several times and was annexed at the start of the 20th century. The Asantehene is still respected in Ghana today.",
+    "endYear": 1900,
+    "summary": "An Akan empire united under Osei Tutu.",
+    "body": "In the 17th century the Akan people of today's Ghana lived in many small states that shared a language and similar beliefs. Osei Tutu, the ruler of Asante, joined them into one kingdom at the start of the 18th century. He took over customs from the different states for his court so that everybody could see themselves in it. By 1750 Asante was about as large as modern Ghana.\n\nIts wealth came from gold, cloth and the sale of enslaved people. The kings supported goldsmiths, weavers and carvers, and much of the art shows a proverb. Asante lost its independence to Britain in 1900. Some of its old earth, wood and straw buildings near Kumasi still stand and are protected by UNESCO.",
     "community": null,
     "custodians": null,
     "sources": [
       {
-        "publisher": "Wikipedia",
-        "title": "Asante Empire",
-        "url": "https://en.wikipedia.org/wiki/Asante_Empire"
+        "title": "Art of the Asante Kingdom",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/toah/hd/asan_1/hd_asan_1.htm"
+      },
+      {
+        "title": "Asante empire",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/place/Asante-empire"
+      },
+      {
+        "title": "Asante Traditional Buildings",
+        "publisher": "UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/35"
       }
     ]
   },
@@ -291,17 +333,22 @@
     "countries": [
       "UG"
     ],
-    "startYear": 1300,
+    "startYear": 1400,
     "endYear": null,
     "summary": "A kingdom on the shore of Lake Victoria that still has a king.",
-    "body": "Tradition says Kato Kintu founded Buganda, and its beginning is placed between the 12th and 14th centuries. The kabaka rules, and the people belong to clans, each with its own totem.\n\nBuganda was one of the strongest states in East Africa in the 18th and 19th centuries, and the British built their protectorate around it. The Ugandan government abolished the kingdoms in 1967. The monarchy came back in 1993.",
+    "body": "Tradition says that Kintu came from the east with several clans, defeated the ruler Bemba and became the first kabaka. Buganda places this in the late 14th century. Every Muganda belongs to a clan, and the heads of the clans met with Kintu at Nnono to agree how the people would live.\n\nBy the 19th century Buganda was one of the strongest kingdoms in East Africa. In May 1966 the army attacked the palace. Kabaka Muteesa II went into exile, where he died in 1969, and the kingdom was abolished. It was restored in 1993. The kabaka today is Ronald Muwenda Mutebi II, whose role is cultural and not political.",
     "community": null,
     "custodians": null,
     "sources": [
       {
-        "publisher": "Wikipedia",
+        "title": "History of Buganda",
+        "publisher": "Buganda Kingdom",
+        "url": "https://buganda.or.ug/history-of-buganda/"
+      },
+      {
         "title": "Buganda",
-        "url": "https://en.wikipedia.org/wiki/Buganda"
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/place/Buganda"
       }
     ]
   },
@@ -315,14 +362,19 @@
     "startYear": 1816,
     "endYear": 1897,
     "summary": "The kingdom built by Shaka in south-eastern Africa.",
-    "body": "Shaka became king in 1816. He organised young men into regiments and brought many clans under one rule. The time was violent, and historians still discuss how much of that came from Zulu expansion and how much from trade, drought and colonial pressure.\n\nIn January 1879 the Zulu army defeated the British at Isandlwana. Britain won the war in July. The land was joined to Natal in 1897. KwaZulu-Natal still has a Zulu king.",
+    "body": "The Zulu were a small chieftaincy near the White Mfolozi River until Shaka became their leader in 1816. He put young men into regiments by age and brought his neighbours under one rule. He was assassinated in 1828.\n\nIn December 1878 British officials sent King Cetshwayo demands that they knew he would refuse. They invaded in January 1879, and the Zulu army destroyed one of their camps at Isandlwana. A larger British force came back and won at Ulundi in July. The land was cut into 13 parts, became a British colony in 1887 and was joined to Natal in 1897.",
     "community": null,
     "custodians": null,
     "sources": [
       {
-        "publisher": "Wikipedia",
         "title": "Zulu Kingdom",
-        "url": "https://en.wikipedia.org/wiki/Zulu_Kingdom"
+        "publisher": "World History Encyclopedia",
+        "url": "https://www.worldhistory.org/Zulu_Kingdom/"
+      },
+      {
+        "title": "Zulu",
+        "publisher": "South African History Online",
+        "url": "https://www.sahistory.org.za/article/zulu"
       }
     ]
   },
@@ -333,17 +385,22 @@
     "countries": [
       "SD"
     ],
-    "startYear": -60,
+    "startYear": -40,
     "endYear": -10,
-    "summary": "Queen of Kush who fought Rome and negotiated peace.",
-    "body": "Amanirenas ruled from Meroë in the 1st century BC. Her army attacked Roman Egypt around 25 BC and took Syene and Elephantine. Rome hit back, but the war ended in talks with Augustus and Kush stayed independent.\n\nThe Greek writer Strabo says she was blind in one eye.",
+    "summary": "Queen of Kush who fought Rome and won a good peace.",
+    "body": "Amanirenas ruled Kush from about 40 to 10 BC. Rome had just taken Egypt, and Kushite fighters raided across the border near Aswan. The Roman governor answered by marching south and destroying Napata. She didn't give up and attacked again.\n\nThe Greek writer Strabo described a queen who was blind in one eye and led her soldiers herself. In the end Augustus agreed to terms that suited Kush, and trade between the two grew. A bronze head of Augustus was found buried under the steps of a temple at Meroë, where people would walk over it. It's now in the British Museum.",
     "community": null,
     "custodians": null,
     "sources": [
       {
-        "publisher": "Wikipedia",
-        "title": "Amanirenas",
-        "url": "https://en.wikipedia.org/wiki/Amanirenas"
+        "title": "The Candaces of Meroe",
+        "publisher": "World History Encyclopedia",
+        "url": "https://www.worldhistory.org/The_Candaces_of_Meroe/"
+      },
+      {
+        "title": "City Beneath the Sand: Excavating the Ancient Settlement at Jebel Barkal, Sudan",
+        "publisher": "Kelsey Museum of Archaeology, University of Michigan",
+        "url": "https://lsa.umich.edu/content/dam/kelsey-assets/kelsey-publications/newsletters/jebel-barkal-articles/KMN-2024-jebel-barkal-article.pdf"
       }
     ]
   },
@@ -354,17 +411,22 @@
     "countries": [
       "ML"
     ],
-    "startYear": 1280,
+    "startYear": 1312,
     "endYear": 1337,
-    "summary": "Ruler of Mali at its largest, known for his pilgrimage to Mecca.",
-    "body": "Musa ruled Mali from about 1312. The empire controlled gold from Bambuk and Bure and taxed salt from the north. In 1324 he travelled to Mecca through Cairo, and he gave away so much gold that people wrote about it for a long time.\n\nHe's shown holding a gold coin on the Catalan Atlas of 1375. Guesses about how much he owned in today's money are not reliable.",
+    "summary": "Ruler of Mali whose pilgrimage to Mecca made his empire famous.",
+    "body": "Musa ruled Mali from 1312 to 1337 and doubled its territory. The king before him sailed into the Atlantic with a large fleet and never came back. In 1324 Musa crossed the Sahara on his way to Mecca with thousands of people and camels loaded with gold. He and his people gave away and spent so much in Cairo that gold lost about a fifth of its value there.\n\nOn the way home he brought the architect and poet al-Tuedjin, who built the Djinguereber mosque in Timbuktu. It was finished by 1330. A map drawn in Spain around 1375 shows Musa on a throne with a piece of gold in his hand.",
     "community": null,
     "custodians": null,
     "sources": [
       {
-        "publisher": "Wikipedia",
-        "title": "Mansa Musa",
-        "url": "https://en.wikipedia.org/wiki/Mansa_Musa"
+        "title": "Mansa Musa I",
+        "publisher": "World History Encyclopedia",
+        "url": "https://www.worldhistory.org/Mansa_Musa_I/"
+      },
+      {
+        "title": "Mali Empire",
+        "publisher": "World History Encyclopedia",
+        "url": "https://www.worldhistory.org/Mali_Empire/"
       }
     ]
   },
@@ -379,14 +441,14 @@
     "startYear": 1332,
     "endYear": 1406,
     "summary": "Historian from Tunis who asked why states rise and fall.",
-    "body": "Ibn Khaldun was born in Tunis in 1332 and died in Cairo in 1406. In the Muqaddimah he tried to explain history through economics, group loyalty and the way people live, and didn't stop at listing kings.\n\nHis word for group loyalty is asabiyyah. Many people see him as one of the founders of sociology.",
+    "body": "Ibn Khaldun was born in Tunis on 27 May 1332 and died in Cairo on 17 March 1406. He's best known for the Muqaddimah, the introduction to his history of the world. In it he looked for the causes behind events, such as work, trade and the ties that hold a group together.\n\nMany scholars see him as one of the first people to study society in a scientific way.",
     "community": null,
     "custodians": null,
     "sources": [
       {
-        "publisher": "Wikipedia",
-        "title": "Ibn Khaldun",
-        "url": "https://en.wikipedia.org/wiki/Ibn_Khaldun"
+        "title": "Ibn Khaldūn",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Ibn-Khaldun"
       }
     ]
   },
@@ -397,17 +459,17 @@
     "countries": [
       "AO"
     ],
-    "startYear": 1583,
+    "startYear": 1582,
     "endYear": 1663,
-    "summary": "Queen who resisted the Portuguese for about thirty years.",
-    "body": "Nzinga represented Ndongo as an ambassador to the Portuguese before she took power in 1624. She was driven out, then conquered Matamba in the 1630s and used it as her base.\n\nIn 1641 she made an alliance with the Dutch against Portugal. A peace treaty was signed in 1656. She died in 1663, about eighty years old.",
+    "summary": "Queen of the Mbundu who stood against the Portuguese.",
+    "body": "Nzinga Mbande was born around 1582 in Ndongo, in today's Angola. She was the ruler of Ndongo and later of Matamba during the years when Portugal was taking land and captives in the region. She was also baptised with the name Ana de Souza.\n\nHer name is written in many ways, among them Njinga, Jinga and Zingha. She died in Matamba on 17 December 1663.",
     "community": null,
     "custodians": null,
     "sources": [
       {
-        "publisher": "Wikipedia",
-        "title": "Nzinga of Ndongo and Matamba",
-        "url": "https://en.wikipedia.org/wiki/Nzinga_of_Ndongo_and_Matamba"
+        "title": "Nzinga",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Njinga"
       }
     ]
   },
@@ -421,14 +483,14 @@
     "startYear": 1786,
     "endYear": 1870,
     "summary": "Founder of the Basotho nation.",
-    "body": "Moshoeshoe was born around 1786 at Menkhoaneng. He gathered refugees and scattered clans in a time of war and drought, and he made the mountain of Thaba Bosiu his home because it was easy to defend.\n\nHe was known for settling conflicts by talking. When Boer settlers took more and more land he asked for British protection, which came in 1868.",
+    "body": "Moshoeshoe was born around 1786 at Menkhoaneng. His first name was Lepoqo. People say the new name copies the sound of a razor, after a raid in which he shaved the beards of the men he defeated. He became chief in 1820, gathered refugees from the wars of that time and built his home on the mountain of Thaba Bosiu.\n\nFrom there he held off the Ndebele and others, and he beat the British in 1851 and 1852. When the Boers of the Orange Free State took his land he asked Britain for protection, and Basotholand became British territory in 1868. He died on 11 March 1870. The country he formed became independent as Lesotho in 1966.",
     "community": null,
     "custodians": null,
     "sources": [
       {
-        "publisher": "Wikipedia",
-        "title": "Moshoeshoe I",
-        "url": "https://en.wikipedia.org/wiki/Moshoeshoe_I"
+        "title": "King Moshoeshoe I",
+        "publisher": "South African History Online",
+        "url": "https://www.sahistory.org.za/people/king-moshoeshoe-i"
       }
     ]
   },
@@ -439,21 +501,19 @@
     "countries": [
       "GN",
       "ML",
-      "CI",
-      "SL",
-      "BF"
+      "CI"
     ],
     "startYear": 1830,
     "endYear": 1900,
-    "summary": "Founder of an empire that held off France for sixteen years.",
-    "body": "Samori was the son of a Dyula weaver and started as a trader. He learned to use firearms while serving the people who had captured his mother. By 1878 he had his own state.\n\nHe fought the French from 1882 until they captured him in 1898, and he died in exile in Gabon in 1900. Ahmed Sékou Touré, the first president of Guinea, was his great-grandson.",
+    "summary": "Founder of an empire that held off France.",
+    "body": "Samori was born around 1830 near Sarranko, in today's Guinea. In 1868 he declared himself a religious chief and led a group of fighters who made the Kankan region into a strong state. He was a good commander and also a good administrator. By the early 1880s his rule was at its widest.\n\nHe then spent years resisting the French as they pushed into West Africa. They sent him to Gabon, and he died there on 2 June 1900.",
     "community": null,
     "custodians": null,
     "sources": [
       {
-        "publisher": "Wikipedia",
-        "title": "Samori Ture",
-        "url": "https://en.wikipedia.org/wiki/Samori_Ture"
+        "title": "Samory",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Samory"
       }
     ]
   },
@@ -468,14 +528,19 @@
     "startYear": 1840,
     "endYear": 1921,
     "summary": "Queen Mother of Ejisu who led the War of the Golden Stool.",
-    "body": "In 1896 the British sent Asantehene Prempeh I and other leaders into exile. Four years later the governor demanded the Golden Stool. Yaa Asantewaa, a farmer and the Queen Mother of Ejisu, took command of the resistance.\n\nThe British won and exiled her to Seychelles, where she died in 1921. They never got the stool.",
+    "body": "Yaa Asantewaa was a skilled farmer who became Queen Mother of Ejisu in the 1880s. Her birth date isn't certain. In 1896 the British sent the Asante king, Prempeh I, and other leaders into exile in Seychelles, and her grandson was one of them. The Golden Stool, which stands for the whole Asante nation, stayed hidden.\n\nIn 1900 a British official demanded the stool. The remaining chiefs hesitated. She told them that if the men wouldn't fight, the women would, and she became the commander of the army. She was captured during the war and exiled to Seychelles, where she died in 1921. A museum in her honour opened in Ejisu-Juaben in 2000.",
     "community": null,
     "custodians": null,
     "sources": [
       {
-        "publisher": "Wikipedia",
+        "title": "Yaa Asantewaa (mid-1800s-1921)",
+        "publisher": "BlackPast",
+        "url": "https://blackpast.org/global-african-history/yaa-asantewaa-mid-1800s-1921/"
+      },
+      {
         "title": "Yaa Asantewaa",
-        "url": "https://en.wikipedia.org/wiki/Yaa_Asantewaa"
+        "publisher": "The British Museum",
+        "url": "https://www.britishmuseum.org/collection/term/AUTH227870"
       }
     ]
   },
@@ -488,15 +553,15 @@
     ],
     "startYear": 1844,
     "endYear": 1913,
-    "summary": "Emperor who defeated Italy at Adwa.",
-    "body": "Menelik was king of Shewa from 1866 and emperor from 1889. Italy used a treaty with two different versions to claim Ethiopia as a protectorate. Menelik rejected it, and his army won the Battle of Adwa in 1896 together with troops brought by Empress Taytu Betul.\n\nHe founded Addis Ababa. His campaigns in the south also brought many peoples into the empire by force.",
+    "summary": "Emperor of Ethiopia who defeated an Italian army at Adwa.",
+    "body": "Menelik was born at Ankober on 17 August 1844. He was king of Shewa from 1865 and became emperor of Ethiopia in 1889. When Italy tried to make the country its protectorate he refused, and his army beat the Italians at Adwa in 1896. Ethiopia stayed independent while the rest of the region was colonised.\n\nHe made the country much larger and brought in modern schools and services. He died on 12 December 1913.",
     "community": null,
     "custodians": null,
     "sources": [
       {
-        "publisher": "Wikipedia",
-        "title": "Menelik II",
-        "url": "https://en.wikipedia.org/wiki/Menelik_II"
+        "title": "Menilek II",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Menilek-II"
       }
     ]
   },
@@ -510,14 +575,19 @@
     "startYear": 1909,
     "endYear": 1972,
     "summary": "First leader of independent Ghana and a voice for African unity.",
-    "body": "Nkrumah studied in the United States and came back to lead the movement for self-government. He became prime minister in 1952, led Ghana to independence in 1957 and was president from 1960.\n\nHe helped found the Organisation of African Unity. His government also jailed opponents and made Ghana a one-party state. The army removed him in 1966, and he died in Bucharest in 1972.",
+    "body": "Nkrumah was born in Nkroful in September 1909. In 1945 he took part in the Pan-African Congress in Manchester. He led the Gold Coast to independence as Ghana in 1957 and governed it until 1966, when he was overthrown.\n\nHe wanted all of Africa to unite, and he helped other liberation movements. Amílcar Cabral trained fighters in Ghana with his permission. Nkrumah died in Bucharest on 27 April 1972.",
     "community": null,
     "custodians": null,
     "sources": [
       {
-        "publisher": "Wikipedia",
         "title": "Kwame Nkrumah",
-        "url": "https://en.wikipedia.org/wiki/Kwame_Nkrumah"
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Kwame-Nkrumah"
+      },
+      {
+        "title": "The Pan-African Congresses, 1900-1945",
+        "publisher": "BlackPast",
+        "url": "https://blackpast.org/global-african-history/pan-african-congresses-1900-1945/"
       }
     ]
   },
@@ -531,15 +601,20 @@
     ],
     "startYear": 1924,
     "endYear": 1973,
-    "summary": "Agronomist who led the struggle against Portuguese rule.",
-    "body": "Cabral was born in Bafatá to Cape Verdean parents and trained as an agricultural engineer. His work on farm surveys taught him how rural people lived, and he used that knowledge to organise the PAIGC.\n\nHe wrote about culture as part of freedom. He was shot dead in Conakry in January 1973, about eight months before Guinea-Bissau declared independence.",
+    "summary": "Farm engineer who led the struggle against Portuguese rule.",
+    "body": "Cabral was born in Bafatá on 12 September 1924 and grew up in Cape Verde. He studied agronomy in Lisbon and met other African students there who wanted independence. Back in Guinea he was sent to survey the farms of the whole colony. A year of travelling through the villages convinced him that Portugal wouldn't leave without a fight.\n\nHe founded the PAIGC in 1956 with his half-brother Luís and others, and it became one of the strongest liberation movements in Africa. On 20 January 1973 he was killed in Conakry by men from his own side who worked with Portuguese agents. Guinea-Bissau's independence was recognised the next year.",
     "community": null,
     "custodians": null,
     "sources": [
       {
-        "publisher": "Wikipedia",
-        "title": "Amílcar Cabral",
-        "url": "https://en.wikipedia.org/wiki/Amílcar_Cabral"
+        "title": "Amílcar Lopes Cabral (1924-1973)",
+        "publisher": "BlackPast",
+        "url": "https://blackpast.org/global-african-history/cabral-amilcar-lopes-1924-1973/"
+      },
+      {
+        "title": "Amílcar Lopes Cabral",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://kids.britannica.com/scholars/article/Am%C3%ADlcar-Lopes-Cabral/18461"
       }
     ]
   },
@@ -553,14 +628,14 @@
     "startYear": 1925,
     "endYear": 1961,
     "summary": "First prime minister of independent Congo.",
-    "body": "Lumumba led the Congolese National Movement from 1958 and became prime minister in June 1960. Within weeks the army mutinied and Katanga broke away.\n\nThe president dismissed him in September. He was handed to his enemies in Katanga and shot in January 1961, with Belgian officers present. He was 35.",
+    "body": "Lumumba was born at Onalua on 2 July 1925 and worked as a postal clerk. He helped start the Congolese National Movement, which wanted one country for all Congolese people and not a party for one region. He became prime minister when the Congo left Belgian rule in June 1960.\n\nThe army rebelled within days and the province of Katanga tried to break away. He was removed from office, arrested and killed on 17 January 1961.",
     "community": null,
     "custodians": null,
     "sources": [
       {
-        "publisher": "Wikipedia",
         "title": "Patrice Lumumba",
-        "url": "https://en.wikipedia.org/wiki/Patrice_Lumumba"
+        "publisher": "South African History Online",
+        "url": "https://www.sahistory.org.za/people/patrice-lumumba"
       }
     ]
   },
@@ -573,15 +648,20 @@
     ],
     "startYear": 1923,
     "endYear": 1986,
-    "summary": "Historian and scientist who put African history at the centre of his work.",
-    "body": "Diop studied in Paris and later ran a radiocarbon laboratory in Dakar. He argued that ancient Egypt was an African civilisation and should be studied with the rest of the continent.\n\nSome scholars have criticised his sources and his ideas about race, while others defend him. The university in Dakar has his name.",
+    "summary": "Scientist and historian who put ancient Egypt back inside African history.",
+    "body": "Diop was born near Diourbel in December 1923. He went to Paris to study physics and joined the African students who were working for independence. His thesis said that ancient Egypt was an African civilisation that shaped others. The Sorbonne rejected it at first. It came out as a book, Nations nègres et culture, in the 1950s, and he got his doctorate in 1960.\n\nIn Dakar he set up a laboratory for radiocarbon dating and ran it until he died in February 1986. He also sat on the UNESCO committee for the General History of Africa. People have judged his work in very different ways, but it opened a debate that is still going on.",
     "community": null,
     "custodians": null,
     "sources": [
       {
-        "publisher": "Wikipedia",
-        "title": "Cheikh Anta Diop",
-        "url": "https://en.wikipedia.org/wiki/Cheikh_Anta_Diop"
+        "title": "Cheikh Anta Diop (1923-1986)",
+        "publisher": "BlackPast",
+        "url": "https://blackpast.org/global-african-history/diop-cheikh-anta-1923-1986/"
+      },
+      {
+        "title": "Cheikh Anta Diop (1923-1986)",
+        "publisher": "Encyclopædia Universalis",
+        "url": "https://www.universalis.fr/encyclopedie/cheikh-anta-diop/"
       }
     ]
   },
@@ -595,14 +675,19 @@
     "startYear": 1918,
     "endYear": 2013,
     "summary": "First president elected by all South Africans.",
-    "body": "Mandela was a lawyer and a leader of the African National Congress. He spent 27 years in prison under apartheid and was freed in 1990.\n\nHe shared the Nobel Peace Prize with F. W. de Klerk in 1993. After the 1994 election he was president for one term, until 1999.",
+    "body": "Mandela was born at Mvezo on 18 July 1918. He became a lawyer and a leader of the African National Congress. The apartheid state sent him to prison for life in 1964, and he spent eighteen years on Robben Island before he was moved. He was freed in February 1990 after 27 years.\n\nHe and F. W. de Klerk shared the Nobel Peace Prize in 1993. The next year South Africans of every colour voted together for the first time, and he became president. He died on 5 December 2013.",
     "community": null,
     "custodians": null,
     "sources": [
       {
-        "publisher": "Wikipedia",
-        "title": "Nelson Mandela",
-        "url": "https://en.wikipedia.org/wiki/Nelson_Mandela"
+        "title": "Nelson Mandela: Facts",
+        "publisher": "The Nobel Prize",
+        "url": "https://www.nobelprize.org/prizes/peace/1993/mandela/facts/"
+      },
+      {
+        "title": "Nelson Rolihlahla Mandela",
+        "publisher": "South African History Online",
+        "url": "https://www.sahistory.org.za/people/nelson-rolihlahla-mandela"
       }
     ]
   },
@@ -616,14 +701,19 @@
     "startYear": 1930,
     "endYear": 2013,
     "summary": "Novelist who wrote Things Fall Apart.",
-    "body": "Achebe grew up in Ogidi between Igbo traditions and the church. As a student he became angry at how European books described Africans. Things Fall Apart came out in 1958 and tells the story of an Igbo community when missionaries and colonial officers arrive.\n\nHe was also the first editor of the African Writers Series, which helped Ngũgĩ wa Thiong'o, Flora Nwapa and others reach readers.",
+    "body": "Achebe was born in 1930 and grew up among the Igbo in south-eastern Nigeria. His first novel, Things Fall Apart, was published in 1958. It shows what happens to an Igbo community when missionaries and colonial officers arrive, and it answered the way European books had written about Africans. It has been translated into more than 50 languages.\n\nHe wrote in English but filled it with Igbo proverbs and ways of speaking. His five novels follow Nigeria from the start of British rule to the years after independence. He died in March 2013, aged 82.",
     "community": null,
     "custodians": null,
     "sources": [
       {
-        "publisher": "Wikipedia",
-        "title": "Chinua Achebe",
-        "url": "https://en.wikipedia.org/wiki/Chinua_Achebe"
+        "title": "Chinua Achebe obituary",
+        "publisher": "The Guardian",
+        "url": "https://www.theguardian.com/books/2013/mar/22/chinua-achebe"
+      },
+      {
+        "title": "Obituary: Chinua Achebe",
+        "publisher": "BBC News",
+        "url": "https://www.bbc.com/news/world-africa-21896414"
       }
     ]
   },
@@ -636,15 +726,15 @@
     ],
     "startYear": 1940,
     "endYear": 2011,
-    "summary": "Founder of the Green Belt Movement and Nobel Peace Prize winner.",
-    "body": "Maathai got her doctorate from the University of Nairobi and was the first woman in East and Central Africa to do so. In 1977 she started the Green Belt Movement, which paid rural women small amounts to plant trees.\n\nShe was beaten and arrested for her protests against land grabbing. In 2004 she became the first African woman to win the Nobel Peace Prize.",
+    "summary": "Founder of the Green Belt Movement and winner of the Nobel Peace Prize.",
+    "body": "Maathai was born in Nyeri on 1 April 1940. She was the first woman in East and Central Africa to get a doctorate. In 1977 she started the Green Belt Movement, where women planted trees to protect the soil and to have firewood and an income. More than 30 million trees have been planted.\n\nShe also worked for democracy and women's rights, and she won the Nobel Peace Prize in 2004. She died on 25 September 2011.",
     "community": null,
     "custodians": null,
     "sources": [
       {
-        "publisher": "Wikipedia",
-        "title": "Wangari Maathai",
-        "url": "https://en.wikipedia.org/wiki/Wangari_Maathai"
+        "title": "Wangari Maathai: Facts",
+        "publisher": "The Nobel Prize",
+        "url": "https://www.nobelprize.org/prizes/peace/2004/maathai/facts/"
       }
     ]
   },
@@ -659,14 +749,1414 @@
     "startYear": 1945,
     "endYear": 2005,
     "summary": "Leader of the movement that fought for the people of southern Sudan.",
-    "body": "John Garang de Mabior was born in Wangulei in Twic East and lost his parents while he was a child. He studied economics in the United States. From 1983 he led the Sudan People's Liberation Movement and Army.\n\nHe signed the peace agreement of January 2005 and became First Vice President of Sudan in July. Three weeks later he died in a helicopter crash. South Sudan became independent in 2011.",
+    "body": "Garang was born in 1945 in Buk, a small Dinka village in Bor county. He was an orphan by the age of ten, and a relative sent him to school in Wau and Rumbek. In 1983 he was an army officer sent to stop a mutiny of southern soldiers. He joined them and became the head of the Sudan People's Liberation Army.\n\nThe war lasted 22 years. A peace agreement was reached in 2005, and he became First Vice President of Sudan. He had been in office for three weeks when he died in a helicopter crash. South Sudan became independent in 2011.",
     "community": null,
     "custodians": null,
     "sources": [
       {
-        "publisher": "Wikipedia",
-        "title": "John Garang",
-        "url": "https://en.wikipedia.org/wiki/John_Garang"
+        "title": "Obituary: John Garang",
+        "publisher": "The Guardian",
+        "url": "https://www.theguardian.com/news/2005/aug/03/guardianobituaries.sudan"
+      },
+      {
+        "title": "Obituary: John Garang",
+        "publisher": "BBC News",
+        "url": "http://news.bbc.co.uk/2/hi/africa/2134220.stm"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "abdelkader",
+    "title": "Abdelkader",
+    "countries": [
+      "DZ"
+    ],
+    "startYear": 1808,
+    "endYear": 1883,
+    "summary": "Religious leader who resisted the French conquest of Algeria.",
+    "body": "Abdelkader was born near Mascara on 6 September 1808. He was a scholar and a religious reformer, and he became the leader of the Algerian resistance after France invaded. He built a state of his own in the west of the country while he was fighting.\n\nHe spent his last years in Damascus and died there on 26 May 1883. Algerians count him as a founder of their nation.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Abdelkader",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Abdelkader"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "behanzin",
+    "title": "Behanzin",
+    "countries": [
+      "BJ"
+    ],
+    "startYear": 1889,
+    "endYear": 1906,
+    "summary": "Last independent king of Dahomey.",
+    "body": "Behanzin became king of Dahomey in 1889, at the time when France was claiming the port of Cotonou. He rejected the claim. French troops fought his army between 1892 and 1894 and took the kingdom. Behanzin was removed from the throne and sent into exile, and he never ruled again. He died in 1906.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Behanzin",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Behanzin"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "seretse-khama",
+    "title": "Seretse Khama",
+    "countries": [
+      "BW"
+    ],
+    "startYear": 1921,
+    "endYear": 1980,
+    "summary": "First president of Botswana.",
+    "body": "Seretse Khama was born in Serowe on 1 July 1921 as heir to the leadership of the Bangwato. His marriage to Ruth Williams, a white Englishwoman, led to years of trouble with the British government and he was kept away from home.\n\nHe came back, went into politics and led Botswana to independence in 1966. He was president until he died on 13 July 1980. His son Ian Khama later became the country's fourth president.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Sir Seretse Khama",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Seretse-Khama"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "thomas-sankara",
+    "title": "Thomas Sankara",
+    "countries": [
+      "BF"
+    ],
+    "startYear": 1949,
+    "endYear": 1987,
+    "summary": "Young officer who led Burkina Faso and gave the country its name.",
+    "body": "Sankara was born in Yako on 21 December 1949. He was an army officer who believed in African unity and in a country that lives from its own work. He was prime minister for a short time in 1983 and took power as president in August of that year.\n\nUnder his government Upper Volta became Burkina Faso. He was killed in a coup on 15 October 1987, when he was 37.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Thomas Sankara",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Thomas-Sankara"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "louis-rwagasore",
+    "title": "Louis Rwagasore",
+    "countries": [
+      "BI"
+    ],
+    "startYear": 1932,
+    "endYear": 1961,
+    "summary": "Prince who led Burundi's movement for independence.",
+    "body": "Rwagasore was the oldest son of King Mwambutsa IV. He studied in Astrida and for a while in Belgium, then came home and started cooperatives so that Burundians could earn without depending on the colony. The Belgians banned them. He led the party UPRONA, asked for complete independence and was put under house arrest.\n\nHe tried to bring Hutu and Tutsi together in one movement. UPRONA won 80 percent of the vote in 1961. A few weeks later, on 13 October, he was shot at dinner by a Greek gunman. He was 29. Burundi became independent the next year.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Prince Louis Rwagasore (1932-1961)",
+        "publisher": "BlackPast",
+        "url": "https://blackpast.org/global-african-history/prince-louis-rwagasore-1932-1961/"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "cesaria-evora",
+    "title": "Cesária Évora",
+    "countries": [
+      "CV"
+    ],
+    "startYear": 1941,
+    "endYear": 2011,
+    "summary": "Singer who took the morna of Cabo Verde around the world.",
+    "body": "Évora was born in Mindelo on 27 August 1941. Her father was a musician and died when she was seven. She was raised by her mother and grandmother, and she sang in the bars of the port when she was young.\n\nThe world got to know her voice much later. She won a Grammy Award in the early 2000s and usually sang barefoot. She died on 17 December 2011.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Cesária Évora",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Cesaria-Evora"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "ruben-um-nyobe",
+    "title": "Ruben Um Nyobè",
+    "countries": [
+      "CM"
+    ],
+    "startYear": 1913,
+    "endYear": 1958,
+    "summary": "Union leader who asked the United Nations to free Cameroon.",
+    "body": "Um Nyobè was born in Song Mpeck in 1913. He worked as a teacher and then as a court registrar, where he saw how unfair colonial law was. He helped start a trade union federation in 1945 and became the leader of the UPC party after 1948.\n\nBetween 1952 and 1954 he spoke at the United Nations three times. He asked for a date for independence and for French and British Cameroon to be joined again. France began to arrest and kill members of the party in 1955, and he went into the forest. French soldiers shot him on 13 September 1958. For a long time people were not allowed to say his name in public.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Ruben Um Nyobè (1913-1958)",
+        "publisher": "BlackPast",
+        "url": "https://blackpast.org/global-african-history/ruben-um-nyobe-1913-1958/"
+      },
+      {
+        "title": "Ruben Um Nyobè. Mort d'un leader",
+        "publisher": "Encyclopédie d'histoire numérique de l'Europe, Sorbonne Université",
+        "url": "https://ehne.fr/fr/encyclopedie/th%C3%A9matiques/guerres-traces-memoires/cameroun-une-guerre-de-decolonisation-oubliee/ruben-um-nyobe-mort-d%27un-leader"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "barthelemy-boganda",
+    "title": "Barthélemy Boganda",
+    "countries": [
+      "CF"
+    ],
+    "startYear": 1910,
+    "endYear": 1959,
+    "summary": "The main leader of the movement for independence in the Central African Republic.",
+    "body": "Boganda was born in Bobangui on 4 April 1910. In the 1950s he was the most important nationalist leader in the colony that France called Ubangi-Shari. He became prime minister of the new Central African Republic in 1958.\n\nHe died on 29 March 1959, before the country was fully independent.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Barthélemy Boganda",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Barthelemy-Boganda"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "francois-tombalbaye",
+    "title": "François (Ngarta) Tombalbaye",
+    "countries": [
+      "TD"
+    ],
+    "startYear": 1918,
+    "endYear": 1975,
+    "summary": "First president of Chad.",
+    "body": "Tombalbaye was a trade union leader from the south of Chad. He became president when the country left French rule on 11 August 1960. He soon closed the National Assembly and allowed only one party, and many people in the north and centre felt shut out.\n\nIn the 1970s he changed his first name to Ngarta as part of a campaign for African names. Soldiers killed him in a coup in 1975.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "N'Garta Tombalbaye",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Ngarta-Tombalbaye"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "ali-soilihi",
+    "title": "Ali Soilihi",
+    "countries": [
+      "KM"
+    ],
+    "startYear": 1938,
+    "endYear": 1978,
+    "summary": "President who tried to change Comorian society from the ground up.",
+    "body": "Ali Soilihi was born in Majunga, Madagascar. He came to power in a revolutionary government after a coup one month after independence in 1975. He tried to rebuild both the economy and the way society worked.\n\nThe state had almost no money, and 16,000 Comorians who fled riots in Madagascar had to be taken in. He was overthrown in May 1978 with the help of mercenaries under Bob Denard, and he was killed the same month.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Independence, Revolution and Mercenaries, in Islands in a Cosmopolitan Sea: A History of the Comoros, by Iain Walker",
+        "publisher": "Oxford University Press",
+        "url": "https://academic.oup.com/book/36647/chapter-abstract/321650315"
+      },
+      {
+        "title": "Soilihi, Ali",
+        "publisher": "Library of Congress",
+        "url": "https://id.loc.gov/authorities/names/nr97027076.html"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "sony-labou-tansi",
+    "title": "Sony Labou Tansi",
+    "countries": [
+      "CG",
+      "CD"
+    ],
+    "startYear": 1947,
+    "endYear": 1995,
+    "summary": "Writer and theatre director from Brazzaville.",
+    "body": "His real name was Marcel Nsoni. He was born on 5 July 1947 to a father from today's DR Congo and a mother from Congo-Brazzaville, and he learned French at school. From 1971 he taught French and English. He chose his pen name to honour the poet Tchicaya U Tam'si.\n\nHis first novel, La Vie et demie, came out in France in 1979 and attacks dictatorship through an imaginary country. He led the Rocado Zulu Théâtre in Brazzaville, and his plays were performed in Europe and the United States. In 1992 he was elected to parliament. He died on 14 June 1995.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Fonds Sony Labou Tansi",
+        "publisher": "OpenEdition Journals",
+        "url": "https://journals.openedition.org/coma/684"
+      },
+      {
+        "title": "Fonds Sony Labou Tansi, 1965-1995",
+        "publisher": "Bibliothèque nationale de France, CCFr",
+        "url": "https://ccfr.bnf.fr/portailccfr/jsp/index_view_direct_anonymous.jsp?record=eadcgm%3AEADI%3AFRCGMSUP-870856101-SF03a.xml"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "felix-houphouet-boigny",
+    "title": "Félix Houphouët-Boigny",
+    "countries": [
+      "CI"
+    ],
+    "startYear": 1905,
+    "endYear": 1993,
+    "summary": "President of Côte d'Ivoire for its first 33 years.",
+    "body": "Houphouët-Boigny came from Yamoussoukro, the village he later made into the capital. He led the country to independence in 1960 and stayed president until he died on 7 December 1993.\n\nHe kept close ties with France and built the economy on farming for export, above all cocoa and coffee. For most of that time there was only one legal party.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Félix Houphouët-Boigny",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Felix-Houphouet-Boigny"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "hassan-gouled-aptidon",
+    "title": "Hassan Gouled Aptidon",
+    "countries": [
+      "DJ"
+    ],
+    "startYear": 1916,
+    "endYear": 2006,
+    "summary": "First president of Djibouti.",
+    "body": "When Gouled entered politics in 1947 he wanted Djibouti to stay with France. That changed after his party was banned in 1967, and he led a peaceful campaign for independence. It came in June 1977.\n\nHe governed for 22 years, and in that time Djibouti became the seat of the regional body IGADD. There was also fighting between the government and Afar rebels. He stepped down in 1999 and his nephew Ismail Omar Guelleh was elected after him. Gouled died in November 2006, about 90 years old.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Hassan Gouled Aptidon",
+        "publisher": "The Guardian",
+        "url": "https://www.theguardian.com/news/2006/dec/05/guardianobituaries.world"
+      },
+      {
+        "title": "Hassan Gouled, 90, Who Led Djibouti, Is Dead",
+        "publisher": "The New York Times",
+        "url": "https://www.nytimes.com/2006/11/23/world/africa/23aptidon.html"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "naguib-mahfouz",
+    "title": "Naguib Mahfouz",
+    "countries": [
+      "EG"
+    ],
+    "startYear": 1911,
+    "endYear": 2006,
+    "summary": "Novelist of Cairo and winner of the Nobel Prize in Literature.",
+    "body": "Mahfouz was born in Cairo on 11 December 1911 and lived there all his life. He worked as a civil servant and wrote in his free time. He left more than 30 novels and some 350 short stories, many of them about ordinary families in the old streets of the city.\n\nHe won the Nobel Prize in Literature in 1988. He died on 30 August 2006.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Naguib Mahfouz: Facts",
+        "publisher": "The Nobel Prize",
+        "url": "https://www.nobelprize.org/prizes/literature/1988/mahfouz/facts/"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "maria-nsue-angue",
+    "title": "María Nsué Angüe",
+    "countries": [
+      "GQ"
+    ],
+    "startYear": 1945,
+    "endYear": 2017,
+    "summary": "The first woman from Equatorial Guinea to publish a novel.",
+    "body": "Nsué Angüe was a Fang writer from the mainland of Equatorial Guinea. Sources disagree about her birth, with 1945 and 1948 both given. Her parents took her to Spain when she was a child, and she studied there.\n\nHer novel Ekomo came out in 1985. It tells the story of a Fang woman who breaks the rules of her society after her husband dies. She also wrote short stories, poems and articles. She died in Malabo in January 2017.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "María Nsue Agüe",
+        "publisher": "Exocanónicos, Universidad de Salamanca",
+        "url": "https://exocanon.usal.es/dipes/nsue-ague-maria/"
+      },
+      {
+        "title": "María Nsue Angüe, by Joanna Allan",
+        "publisher": "The Literary Encyclopedia",
+        "url": "https://www.litencyc.com/php/speople.php?UID=13877&rec=true"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "woldeab-woldemariam",
+    "title": "Woldeab Woldemariam",
+    "countries": [
+      "ER"
+    ],
+    "startYear": 1908,
+    "endYear": 1995,
+    "summary": "Newspaper editor known as the father of Eritrean independence.",
+    "body": "Woldeab was born in Addi Zarna on 27 April 1908. He taught at the Swedish mission school in Asmara and later directed it. In 1942 he became editor of the Eritrean Weekly News, the first regular newspaper in Tigrinya, and through it he helped make Tigrinya a written literary language.\n\nHe wanted an independent Eritrea, and there were several attempts to kill him for it. He fled the country in 1953 and wrote and broadcast from Egypt. After almost 40 years he came home to a free Eritrea. He died in Asmara on 15 May 1995 and got a state funeral.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Obituary: Waldeab Waldemariam",
+        "publisher": "The Independent",
+        "url": "https://www.independent.co.uk/news/people/obituary-waldeab-waldemariam-1584468.html"
+      },
+      {
+        "title": "Woldeab Woldemariam: A Biography of a Visionary Eritrean Patriot, by Dawit Mesfin",
+        "publisher": "EHREA",
+        "url": "http://www.ehrea.org/wbr.php"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "sobhuza-ii",
+    "title": "Sobhuza II",
+    "countries": [
+      "SZ"
+    ],
+    "startYear": 1899,
+    "endYear": 1982,
+    "summary": "King of Eswatini for more than sixty years.",
+    "body": "Sobhuza was born on 22 July 1899 and was still a baby when he was named king. He studied at Lovedale in South Africa and took up his duties on 22 December 1921.\n\nMuch of the country's land had been given to white settlers, and he worked for years to get it back. Eswatini, then called Swaziland, became independent in 1968 with him as king. He ruled until he died on 21 August 1982.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Sobhuza II",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Sobhuza-II"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "haile-selassie",
+    "title": "Haile Selassie I",
+    "countries": [
+      "ET"
+    ],
+    "startYear": 1892,
+    "endYear": 1975,
+    "summary": "Last emperor of Ethiopia.",
+    "body": "He was born as Tafari Makonnen on 23 July 1892, governed as regent from 1916 and became emperor in 1930. Italy invaded in 1935, and he spoke for his country at the League of Nations. He lived in exile until 1941, then returned.\n\nThe Organisation of African Unity was founded in his capital in 1963. Soldiers removed him in 1974 after famine and protests, and he died on 27 August 1975 while he was being held.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Haile Selassie I",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Haile-Selassie-I"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "leon-mba",
+    "title": "Léon M'ba",
+    "countries": [
+      "GA"
+    ],
+    "startYear": 1902,
+    "endYear": 1967,
+    "summary": "First president of Gabon.",
+    "body": "M'ba was born in Libreville in February 1902. The French sent him into exile when he was a young chief, and he entered politics after he came back. He became the first president of Gabon in 1961.\n\nIn 1964 soldiers removed him, and French troops put him back in office. He died in Paris on 28 November 1967.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Léon M'ba",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Leon-Mba"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "dawda-jawara",
+    "title": "Dawda Jawara",
+    "countries": [
+      "GM"
+    ],
+    "startYear": 1924,
+    "endYear": 2019,
+    "summary": "Vet who became the first president of The Gambia.",
+    "body": "Jawara was born in Barajally on 16 May 1924. He studied veterinary medicine in Glasgow and qualified in 1953. He was prime minister from 1962 and led the country to independence in 1965.\n\nHe became president in 1970, when The Gambia became a republic, and kept a system with several parties when most neighbours had only one. Young officers overthrew him in 1994. He died on 27 August 2019.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Sir Dawda Kairaba Jawara",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Dawda-Kairaba-Jawara"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "sekou-toure",
+    "title": "Ahmed Sékou Touré",
+    "countries": [
+      "GN"
+    ],
+    "startYear": 1922,
+    "endYear": 1984,
+    "summary": "Leader who said no to France and became Guinea's first president.",
+    "body": "Touré was born in Faranah on 9 January 1922. He came up through the trade unions and organised a successful strike in French West Africa. In 1958 France offered its colonies a place in a new community. Guinea was the only one that voted no, and it became independent at once.\n\nHe was president until he died on 26 March 1984. People across Africa admired him for 1958, but at home his government jailed and killed many opponents.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Sékou Touré",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Sekou-Toure"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "dedan-kimathi",
+    "title": "Dedan Kimathi",
+    "countries": [
+      "KE"
+    ],
+    "startYear": 1920,
+    "endYear": 1957,
+    "summary": "Field marshal of the Mau Mau fighters.",
+    "body": "Kimathi was born in Nyeri district in 1920. He joined the King's African Rifles in 1941 and left soon after he saw how African soldiers were treated. He worked for a while as a teacher and became a secretary of the Kenya African Union.\n\nIn the early 1950s he led Mau Mau fighters in the forests against the British. He was shot and captured on 21 October 1956 and sentenced to death for having a gun and ammunition. The British hanged him at Kamiti prison on 18 February 1957. The place of his grave has never been found.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Dedan Kimathi (1920-1957)",
+        "publisher": "BlackPast",
+        "url": "https://blackpast.org/global-african-history/dedan-kimathi-1920-1957/"
+      },
+      {
+        "title": "Why the name Dedan Kimathi",
+        "publisher": "Dedan Kimathi University of Technology",
+        "url": "https://www.dkut.ac.ke/index.php/about-dekut/s5-accordion-menu/why-dedan-kimathi"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "ngugi-wa-thiongo",
+    "title": "Ngũgĩ wa Thiong'o",
+    "countries": [
+      "KE"
+    ],
+    "startYear": 1938,
+    "endYear": 2025,
+    "summary": "Novelist who chose to write in Gikuyu.",
+    "body": "Ngũgĩ was born near Limuru on 5 January 1938. Weep Not, Child, published in 1964, was the first big novel in English by an East African writer. He was later held without trial after a play in Gikuyu upset the government.\n\nHe then gave up English for his fiction and wrote it in Gikuyu, because he believed African writers should work in African languages. He lived for many years in the United States and died there on 28 May 2025.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Ngugi wa Thiong'o",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Ngugi-wa-Thiongo"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "joseph-jenkins-roberts",
+    "title": "Joseph Jenkins Roberts",
+    "countries": [
+      "LR"
+    ],
+    "startYear": 1809,
+    "endYear": 1876,
+    "summary": "First president of Liberia.",
+    "body": "Roberts was born free in Petersburg, Virginia, on 15 March 1809 and moved to Liberia as a young man. He was president from 1848 to 1856, just after the country declared independence, and again from 1872 until 1876.\n\nHe died in Monrovia on 24 February 1876.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Joseph Jenkins Roberts",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Joseph-Jenkins-Roberts"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "ellen-johnson-sirleaf",
+    "title": "Ellen Johnson Sirleaf",
+    "countries": [
+      "LR"
+    ],
+    "startYear": 1938,
+    "endYear": null,
+    "summary": "The first woman elected head of state in Africa.",
+    "body": "Johnson Sirleaf was born in Monrovia on 29 October 1938. She was finance minister before the coup of 1980 forced her abroad, and she later worked for the United Nations. She lost the election of 1997 to Charles Taylor. In 2005, after years of civil war, she won.\n\nShe shared the Nobel Peace Prize in 2011 with two other women for their work for peace and women's rights.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Ellen Johnson Sirleaf: Facts",
+        "publisher": "The Nobel Prize",
+        "url": "https://www.nobelprize.org/prizes/peace/2011/johnson_sirleaf/facts/"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "omar-al-mukhtar",
+    "title": "Omar al-Mukhtar",
+    "countries": [
+      "LY"
+    ],
+    "startYear": 1860,
+    "endYear": 1931,
+    "summary": "Teacher who led the resistance against Italy in eastern Libya.",
+    "body": "Omar al-Mukhtar was born around 1860. He studied for eight years at the Koranic school in Giarabub and taught in a school of the Senusi order. From 1923 he led small groups of fighters in the Green Mountain who again and again surprised the Italian army.\n\nTo stop him, General Graziani moved around 100,000 people into camps on the coast and closed the border with Egypt. He was caught in an ambush on 11 September 1931. Five days later the Italians executed him in the camp at Solluq. Libya calls him its national hero.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Omar al-Mukhtar",
+        "publisher": "Encyclopedia of World Biography",
+        "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/omar-al-mukhtar"
+      },
+      {
+        "title": "'Omar al-Mukhtar",
+        "publisher": "Enciclopedia Treccani",
+        "url": "https://www.treccani.it/enciclopedia/omar-al-mukhtar_(Dizionario-di-Storia)/"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "ranavalona-i",
+    "title": "Ranavalona I",
+    "countries": [
+      "MG"
+    ],
+    "startYear": 1828,
+    "endYear": 1861,
+    "summary": "Queen of Madagascar who pushed Europeans out.",
+    "body": "Ranavalona ruled from 1828 to 1861. The king before her, Radama I, had opened the country to Europe. She turned this around. She sent the missionaries away and punished Malagasy people who had become Christians, many of them very harshly.\n\nIn 1845 her forces drove back an attack by British and French ships. Madagascar stayed independent for her whole reign.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Ranavalona I",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Ranavalona-I"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "john-chilembwe",
+    "title": "John Chilembwe",
+    "countries": [
+      "MW"
+    ],
+    "startYear": 1871,
+    "endYear": 1915,
+    "summary": "Pastor who led a rising against British rule in 1915.",
+    "body": "Chilembwe was born around 1871. He worked for a European missionary from 1892 to 1895, then studied in the United States and came back to run his own mission.\n\nHe saw how workers on the estates were treated, and he spoke against sending Africans to die in Europe's war. In January 1915 he led a rising. It was quickly put down, and he was killed on 3 February. Malawi honours him every January.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "John Chilembwe",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/John-Chilembwe"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "moktar-ould-daddah",
+    "title": "Moktar Ould Daddah",
+    "countries": [
+      "MR"
+    ],
+    "startYear": 1924,
+    "endYear": 2003,
+    "summary": "First president of Mauritania.",
+    "body": "Ould Daddah was born in Boutilimit on 25 December 1924. He became president in 1961 and built a state in a country where most people were still nomads.\n\nIn the 1970s he took Mauritania into the war over Western Sahara. It cost the country a lot, and the army removed him in 1978. He died in Paris on 14 October 2003.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Moktar Ould Daddah",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Moktar-Ould-Daddah"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "seewoosagur-ramgoolam",
+    "title": "Seewoosagur Ramgoolam",
+    "countries": [
+      "MU"
+    ],
+    "startYear": 1900,
+    "endYear": 1985,
+    "summary": "Doctor who led Mauritius to independence.",
+    "body": "Ramgoolam was born at Belle Rive on 18 September 1900. His father had come from Bihar in India as an indentured worker. He lost both parents and one eye while he was a child. In 1921 he went to London to study medicine, and he came home as a doctor in 1935.\n\nHe led the Labour Party and became prime minister when Mauritius got its independence in March 1968. He stayed in office until 1982 and was governor-general when he died in 1985. Mauritians call him the Father of the Nation.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "The Life & Legacy of Sir Seewoosagur Ramgoolam (1900-1985)",
+        "publisher": "Le Mauricien",
+        "url": "https://www.lemauricien.com/le-mauricien/the-life-legacy-of-sir-seewoosagur-ramgoolam-1900-1985/684493/"
+      },
+      {
+        "title": "Tribute to SSR, Father of the Nation",
+        "publisher": "Prime Minister's Office, Mauritius",
+        "url": "https://primeminister.govmu.org/pm/?p=3969"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "ibn-battuta",
+    "title": "Ibn Battuta",
+    "countries": [
+      "MA"
+    ],
+    "startYear": 1304,
+    "endYear": 1368,
+    "summary": "Traveller from Tangier who saw most of the Muslim world.",
+    "body": "Ibn Battuta was born in Tangier on 24 February 1304. He left for Mecca at 21 and didn't really stop travelling for almost thirty years. He visited nearly every Muslim country of his time, among them the Swahili coast and the Mali Empire, and he went as far as China.\n\nAt home he told his story to a writer, and the book is known as the Rihla, or Travels. It's still one of the best sources we have on 14th-century Africa. He died in Morocco in 1368 or 1369. Some sources say 1377.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Ibn Battuta",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Ibn-Battuta"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "eduardo-mondlane",
+    "title": "Eduardo Mondlane",
+    "countries": [
+      "MZ"
+    ],
+    "startYear": 1920,
+    "endYear": 1969,
+    "summary": "First president of Frelimo.",
+    "body": "Mondlane was born in Gaza on 20 June 1920, the son of a Tsonga chief, and looked after cattle as a boy. He was the only one of sixteen sons to go to school. The apartheid government forced him out of university in South Africa. He went on to Lisbon and then to Oberlin College in the United States, and he became a doctor of social science.\n\nHe worked for the United Nations and taught at Syracuse University. In 1962 he became the first president of Frelimo in Dar es Salaam, and two years later its war against Portugal started. A bomb hidden in a parcel killed him on 3 February 1969. Mozambique became free in 1975.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Eduardo Chivambo Mondlane (1920-1969)",
+        "publisher": "BlackPast",
+        "url": "https://blackpast.org/global-african-history/mondlane-eduardo-chivambo-1920-1969/"
+      },
+      {
+        "title": "Eduardo Chivambo Mondlane '53",
+        "publisher": "Oberlin College",
+        "url": "https://www2.oberlin.edu/alummag/oamcurrent/oam_spring/Alum_n_n/eduardo.html"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "hendrik-witbooi",
+    "title": "Hendrik Witbooi",
+    "countries": [
+      "NA"
+    ],
+    "startYear": 1830,
+    "endYear": 1905,
+    "summary": "Nama leader who fought Germany with letters and with weapons.",
+    "body": "Witbooi was born around 1830 at Pella and became a teacher and then chief of the /Khowesen Nama. He refused to sign a protection treaty with Germany and wrote to other leaders to stand together. In April 1893 German soldiers attacked his village at Hoornkrans, and most of the dead were women and children. He was forced into a peace agreement the next year.\n\nIn 1904 he went back to war, already in his seventies. He was killed on 29 October 1905. His letters and diaries are in UNESCO's Memory of the World register, and they may hold the first written idea of African unity.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Letter Journals of Hendrik Witbooi",
+        "publisher": "UNESCO Memory of the World",
+        "url": "https://www.unesco.org/en/memory-world/letter-journals-hendrik-witbooi"
+      },
+      {
+        "title": "Hendrik Witbooi",
+        "publisher": "Hendrik Witbooi Foundation",
+        "url": "https://hendrikwitbooifoundation.org/"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "hamani-diori",
+    "title": "Hamani Diori",
+    "countries": [
+      "NE"
+    ],
+    "startYear": 1916,
+    "endYear": 1989,
+    "summary": "Teacher who became the first president of Niger.",
+    "body": "Diori was born in Soudouré on 6 June 1916. He worked as a teacher before politics and was elected president when Niger became independent in 1960.\n\nHe was respected abroad and helped to settle conflicts between other African countries. At home there was a long drought and anger about corruption, and the army overthrew him in 1974. He died in Rabat on 23 April 1989.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Hamani Diori",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Hamani-Diori"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "funmilayo-ransome-kuti",
+    "title": "Funmilayo Ransome-Kuti",
+    "countries": [
+      "NG"
+    ],
+    "startYear": 1900,
+    "endYear": 1978,
+    "summary": "Teacher who organised the women of Abeokuta.",
+    "body": "She was born in Abeokuta on 25 October 1900. In 1932 she started a club for educated women there. Later she opened it to the market women, and by 1946 it was the Abeokuta Women's Union, with thousands of members. They protested against a tax on women and against the way the local king used his power.\n\nShe worked for women's right to vote and for schools. The musician Fela Kuti was her son. She died in Lagos in 1978.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Funmilayo Ransome-Kuti",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Funmilayo-Ransome-Kuti"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "wole-soyinka",
+    "title": "Wole Soyinka",
+    "countries": [
+      "NG"
+    ],
+    "startYear": 1934,
+    "endYear": null,
+    "summary": "Playwright and the first African to win the Nobel Prize in Literature.",
+    "body": "Soyinka was born in Abeokuta on 13 July 1934. He writes plays, poems, novels and memoirs, and he mixes Yoruba myth with European theatre. During Nigeria's civil war the government kept him in prison for about two years.\n\nHe won the Nobel Prize in Literature in 1986.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Wole Soyinka: Facts",
+        "publisher": "The Nobel Prize",
+        "url": "https://www.nobelprize.org/prizes/literature/1986/soyinka/facts/"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "alexis-kagame",
+    "title": "Alexis Kagame",
+    "countries": [
+      "RW"
+    ],
+    "startYear": 1912,
+    "endYear": 1981,
+    "summary": "Priest who wrote down Rwanda's oral history and poetry.",
+    "body": "Kagame was born in Kiyanza on 15 May 1912 and became a Catholic priest. He learned the royal poems and traditions from people at the court and wrote them down. He was a poet and a philosopher as well as a historian, and he published in both Kinyarwanda and French.\n\nWithout his work much of that knowledge would be gone. He died on 2 December 1981.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Alexis Kagame",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Alexis-Kagame"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "alda-do-espirito-santo",
+    "title": "Alda do Espírito Santo",
+    "countries": [
+      "ST"
+    ],
+    "startYear": 1926,
+    "endYear": 2010,
+    "summary": "Poet who wrote the national anthem of São Tomé and Príncipe.",
+    "body": "She was born in São Tomé on 30 April 1926 to a teacher and a postal worker. As a student in Lisbon she met Amílcar Cabral, Agostinho Neto and others who later led their countries. Back home as a teacher, she helped a lawyer investigate the massacre of February 1953. The Portuguese put her in prison in 1965.\n\nShe led a women's protest in 1974. After independence in 1975 she was minister of education and then president of the National Assembly. Her best-known book is É nosso o solo sagrado da terra. She died in Luanda on 9 March 2010.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Alda Espírito Santo (1926-2010)",
+        "publisher": "Biografias de Mulheres Africanas, Universidade Federal do Rio Grande do Sul",
+        "url": "https://www.ufrgs.br/africanas/alda-espirito-santo-1926-2010/"
+      },
+      {
+        "title": "Alda Espírito Santo: Património vivo do Renascimento Africano",
+        "publisher": "Vatican News",
+        "url": "https://www.vaticannews.va/pt/africa/news/2026-05/alda-espirito-santo-patrimonio-vivo-do-renascimento-africano.html"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "france-albert-rene",
+    "title": "France-Albert René",
+    "countries": [
+      "SC"
+    ],
+    "startYear": 1935,
+    "endYear": 2019,
+    "summary": "President of Seychelles for 27 years.",
+    "body": "René was born on 16 November 1935 and trained as a lawyer. He was prime minister when Seychelles became independent in 1976. In June 1977 he took power in a coup while President James Mancham was in London. He set up a one-party socialist state, and most of his opponents had to live abroad.\n\nHe brought back elections with several parties in the early 1990s and won them. He stepped down in 2004 and died on 27 February 2019.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Seychelles 'kingmaker' ex-president dies at 83",
+        "publisher": "Reuters",
+        "url": "https://www.reuters.com/article/world/seychelles-kingmaker-ex-president-dies-at-83-idUSKCN1QG18B/"
+      },
+      {
+        "title": "France-Albert René",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/France-Albert-Rene"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "bai-bureh",
+    "title": "Bai Bureh",
+    "countries": [
+      "SL"
+    ],
+    "startYear": 1840,
+    "endYear": 1908,
+    "summary": "War leader of the 1898 rising against the Hut Tax.",
+    "body": "He was born around 1840, the son of a Loko war chief, and trained as a warrior at Gbendembu. His nickname there was Kebalai, one who never tires of war. He became ruler of Kasseh in 1886 and took the title Bai Bureh.\n\nWhen the British put a tax on houses he led a war that lasted ten months, with fighters from the Temne, Loko, Susu and Limba. They fired from behind hidden fences and disappeared into the bush. The British offered £100 for him and nobody spoke. He was caught on 11 November 1898 and exiled to the Gold Coast. In 1905 he was allowed home and became chief again. He died in 1908.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Sierra Leonean Heroes: Bai Bureh",
+        "publisher": "Sierra Leone Web",
+        "url": "https://www.sierra-leone.org/Heroes/heroes5.html"
+      },
+      {
+        "title": "Bai Bureh (1840-1908), by David Perfect",
+        "publisher": "Oxford University Press",
+        "url": "https://doi.org/10.1093/9780197932193.003.90000382856"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "mohammed-abdullah-hassan",
+    "title": "Mohammed Abdullah Hassan",
+    "countries": [
+      "SO"
+    ],
+    "startYear": 1864,
+    "endYear": 1920,
+    "summary": "Poet and religious leader who fought colonial rule for twenty years.",
+    "body": "Known in Somali as Sayid Maxamed Cabdulle Xasan, he was born on 7 April 1864. Around 1900 he called on Somalis to fight the British, Italians and Ethiopians who had divided their land. His fighters, the Dervishes, held out for about twenty years.\n\nHe was also one of the great poets of the Somali language, and he used poems to win people over and to attack his enemies. He died at Imi on 21 December 1920.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Sayyid Maxamed Cabdulle Xasan",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Sayyid-Maxamed-Cabdulle-Xasan"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "miriam-makeba",
+    "title": "Miriam Makeba",
+    "countries": [
+      "ZA"
+    ],
+    "startYear": 1932,
+    "endYear": 2008,
+    "summary": "Singer who told the world about apartheid.",
+    "body": "Makeba was born on 4 March 1932. She sang with the Manhattan Brothers from 1954 and then with her own group, the Skylarks. She appeared in the film Come Back, Africa and in the musical King Kong in 1959.\n\nThe government cancelled her passport while she was abroad, and she couldn't go home for about thirty years. She sang for liberation movements and spoke against apartheid at the United Nations. She died on 9 November 2008.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Miriam Makeba",
+        "publisher": "South African History Online",
+        "url": "https://www.sahistory.org.za/people/miriam-makeba"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "sol-plaatje",
+    "title": "Sol Plaatje",
+    "countries": [
+      "ZA"
+    ],
+    "startYear": 1876,
+    "endYear": 1932,
+    "summary": "Journalist who wrote Native Life in South Africa.",
+    "body": "Solomon Tshekisho Plaatje was born on 9 October 1876. He started the newspaper Koranta ea Becoana in 1901, and in 1912 he became the first secretary-general of the organisation that is now the ANC.\n\nAfter the Natives Land Act of 1913 took land from Black South Africans, he travelled the country to see what it did to families. He wrote it down in Native Life in South Africa, published in 1916. He died on 19 June 1932. You can read the whole book in this library.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Solomon Tshekisho Plaatje",
+        "publisher": "South African History Online",
+        "url": "https://www.sahistory.org.za/people/solomon-tshekisho-plaatje"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "julius-nyerere",
+    "title": "Julius Nyerere",
+    "countries": [
+      "TZ"
+    ],
+    "startYear": 1922,
+    "endYear": 1999,
+    "summary": "Teacher who became the first president of Tanzania.",
+    "body": "Nyerere was born in Butiama in March 1922. He studied at Makerere and in Edinburgh, and people called him Mwalimu, which means teacher. He led Tanganyika to independence, and it joined with Zanzibar in 1964 to form Tanzania.\n\nHe made Swahili the language of the whole country and put a lot into schools. His plan to move farmers into shared villages, called ujamaa, hurt the economy. He also gave a home to liberation movements from the south. He left office in 1985 and died on 14 October 1999.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Julius Nyerere",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Julius-Nyerere"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "sylvanus-olympio",
+    "title": "Sylvanus Olympio",
+    "countries": [
+      "TG"
+    ],
+    "startYear": 1902,
+    "endYear": 1963,
+    "summary": "First president of Togo.",
+    "body": "Olympio was born in Lomé in September 1902. He led Togo to independence from France in 1960 and became its first president. He kept government spending low and didn't want a big army.\n\nSoldiers killed him on 13 January 1963. He was the first African president to die in the coups of the 1960s.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Sylvanus Olympio",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Sylvanus-Olympio"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "habib-bourguiba",
+    "title": "Habib Bourguiba",
+    "countries": [
+      "TN"
+    ],
+    "startYear": 1903,
+    "endYear": 2000,
+    "summary": "Leader of Tunisia's independence and its first president.",
+    "body": "Bourguiba was born in Monastir on 3 August 1903. He led the movement that ended French rule in 1956 and became president the next year. A new law on the family gave women rights that they didn't have in most other Arab countries, and he spent heavily on schools.\n\nHe allowed little opposition and was made president for life. His prime minister removed him in 1987. He died on 6 April 2000.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Habib Bourguiba",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Habib-Bourguiba"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "apolo-kagwa",
+    "title": "Apolo Kagwa",
+    "countries": [
+      "UG"
+    ],
+    "startYear": 1869,
+    "endYear": 1927,
+    "summary": "Prime minister of Buganda who also wrote its history.",
+    "body": "Kagwa was katikiro, or prime minister, of Buganda from 1890 to 1926. He led the Protestant side during the religious wars and later governed for a king who was still a child. He worked with the British and signed the agreement of 1900 that divided the land.\n\nHe wrote books in Luganda about the kings, clans and customs of his people, and historians still use them.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Sir Apolo Kagwa",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Apolo-Kagwa"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "okot-pbitek",
+    "title": "Okot p'Bitek",
+    "countries": [
+      "UG"
+    ],
+    "startYear": 1931,
+    "endYear": 1982,
+    "summary": "Poet who wrote Song of Lawino.",
+    "body": "Okot p'Bitek was born in Gulu in 1931. His first novel, White Teeth, was in Acholi. Song of Lawino came out in English in 1966. In it an Acholi woman laughs at her husband for copying Europeans. Song of Ocol, from 1970, gives the husband's answer.\n\nHe also studied the religion and oral poetry of the Acholi and Lango. He died on 19 July 1982.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Okot p'Bitek",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Okot-pBitek"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "kenneth-kaunda",
+    "title": "Kenneth Kaunda",
+    "countries": [
+      "ZM"
+    ],
+    "startYear": 1924,
+    "endYear": 2021,
+    "summary": "First president of Zambia.",
+    "body": "Kaunda was born at Lubwa on 28 April 1924 and started out as a teacher. He led Northern Rhodesia to independence as Zambia in 1964. He let liberation movements from South Africa, Zimbabwe and Namibia use the country as a base, and that cost Zambia a lot.\n\nFor many years there was only one party. In 1991 he allowed free elections, lost, and handed over power. He died on 17 June 2021, aged 97.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Kenneth Kaunda",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/biography/Kenneth-Kaunda"
+      }
+    ]
+  },
+  {
+    "kind": "person",
+    "slug": "nehanda-charwe",
+    "title": "Nehanda Charwe Nyakasikana",
+    "countries": [
+      "ZW"
+    ],
+    "startYear": 1840,
+    "endYear": 1898,
+    "summary": "Spirit medium who became a symbol of Zimbabwe's freedom.",
+    "body": "Charwe was born around 1840 in central Mashonaland. She was the medium of Nehanda, one of the most respected ancestral spirits of the Shona. In 1890 Cecil Rhodes's company took land and cattle and forced people to work. In 1896 the Shona rose against it, and she was one of the religious leaders of the war.\n\nShe was captured in 1897, tried for the death of a colonial official and hanged in 1898. People say she promised that her bones would rise again, and fighters of the 1960s and 1970s took courage from it. The historian D. N. Beach has asked how much of the legend can be proved.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Mbuya Nehanda (c. 1840-1898)",
+        "publisher": "BlackPast",
+        "url": "https://blackpast.org/global-african-history/mbuya-nehanda-c-1840-1898/"
+      },
+      {
+        "title": "An Innocent Woman, Unjustly Accused? Charwe, Medium of the Nehanda Mhondoro Spirit, by D. N. Beach",
+        "publisher": "History in Africa, Cambridge University Press",
+        "url": "https://www.cambridge.org/core/journals/history-in-africa/article/abs/an-innocent-woman-unjustly-accused-charwe-medium-of-the-nehanda-mhondoro-spirit-and-the-189697-central-shona-rising-in-zimbabwe/466CA1C5269F9CAB07A83F64E45FBAF1"
+      }
+    ]
+  },
+  {
+    "kind": "history",
+    "slug": "first-modern-humans",
+    "title": "First modern humans",
+    "countries": [
+      "MA",
+      "ET",
+      "ZA"
+    ],
+    "startYear": -300000,
+    "endYear": null,
+    "summary": "Our species began in Africa about 300,000 years ago.",
+    "body": "The Smithsonian's Human Origins Program says Homo sapiens evolved in Africa around 300,000 years ago, at a time when the climate was changing a lot. These early people gathered plants and hunted. Every person alive today belongs to this one species.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Homo sapiens",
+        "publisher": "Smithsonian National Museum of Natural History",
+        "url": "https://humanorigins.si.edu/evidence/human-fossils/species/homo-sapiens"
+      }
+    ]
+  },
+  {
+    "kind": "history",
+    "slug": "bantu-expansion",
+    "title": "Bantu expansion",
+    "countries": [
+      "CM",
+      "CD",
+      "KE",
+      "ZA"
+    ],
+    "startYear": -3000,
+    "endYear": 500,
+    "summary": "Farmers and their languages spread across half the continent.",
+    "body": "About 310 million Africans speak a Bantu language, from Swahili and Lingala to Zulu and Kinyarwanda. The family started in north-western Cameroon. A study of more than 400 languages puts the beginning of the spread close to 5,000 years ago.\n\nPeople first moved south through the rainforest, partly along strips of savannah that opened when the climate got drier. From there some groups went east to the Great Lakes and others south. DNA shows that they mixed with the people they met.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "Bantu expansion shows that habitat alters the route and pace of human dispersals",
+        "publisher": "PNAS",
+        "url": "https://www.pnas.org/doi/10.1073/pnas.1503793112"
+      },
+      {
+        "title": "Dispersals and genetic adaptation of Bantu-speaking populations in Africa and North America",
+        "publisher": "Science",
+        "url": "https://www.science.org/doi/10.1126/science.aal1988"
+      }
+    ]
+  },
+  {
+    "kind": "history",
+    "slug": "trans-saharan-trade",
+    "title": "Trans-Saharan trade",
+    "countries": [
+      "MR",
+      "ML",
+      "NE",
+      "DZ",
+      "LY",
+      "MA"
+    ],
+    "startYear": 400,
+    "endYear": 1600,
+    "summary": "Camel caravans carried gold, salt, books and people across the desert.",
+    "body": "Berber traders began to cross the Sahara around the 5th century, once they had camels. From the 8th century caravans went every year along fixed routes. Gold from West Africa was the main good, because states in the north needed it for their coins. Salt went the other way. Enslaved people were also marched across the desert and sold.\n\nMerchants in towns such as Sijilmasa paid for the caravans. Islam spread along the same roads. The trade is closely tied to the rise of Ghana and later of Mali. When Portuguese ships reached the gold coast in the 15th century, the caravans got a strong competitor.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "The Trans-Saharan Gold Trade (7th–14th Century)",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/toah/hd/gold/hd_gold.htm"
+      },
+      {
+        "title": "Songhai Empire",
+        "publisher": "World History Encyclopedia",
+        "url": "https://www.worldhistory.org/Songhai_Empire/"
+      }
+    ]
+  },
+  {
+    "kind": "history",
+    "slug": "atlantic-slave-trade",
+    "title": "Atlantic slave trade",
+    "countries": [
+      "AO",
+      "BJ",
+      "GH",
+      "NG",
+      "SN",
+      "SL"
+    ],
+    "startYear": 1519,
+    "endYear": 1867,
+    "summary": "About 12.5 million Africans were forced onto ships to the Americas.",
+    "body": "The first ship that carried captives straight from Africa to the Americas probably sailed in 1519. The last one crossed in 1867. Historians have put together records of 36,000 voyages. From these they estimate that 12.5 million people were taken from Africa and 10.7 million arrived alive. The others died at sea.\n\nMore than eight out of ten were taken after 1700. By the end of the 18th century ships carried away about 85,000 people every year. Around forty percent of the trade went to Brazil, mostly to grow sugar.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "A Brief Overview of the Trans-Atlantic Slave Trade, by David Eltis",
+        "publisher": "Slave Voyages",
+        "url": "https://legacy.slavevoyages.org/blog/brief-overview-trans-atlantic-slave-trade"
+      },
+      {
+        "title": "The Trans-Atlantic Slave Trade Database, by David Eltis",
+        "publisher": "Slave Voyages",
+        "url": "https://www.slavevoyages.org/blog/the-transatlantic-slave-trade-database/166"
+      }
+    ]
+  },
+  {
+    "kind": "history",
+    "slug": "berlin-conference",
+    "title": "Berlin Conference",
+    "countries": [],
+    "startYear": 1884,
+    "endYear": 1885,
+    "summary": "European powers set rules for taking African land.",
+    "body": "Thirteen European countries and the United States met in Berlin in 1884 and 1885 to agree on the rules for dividing Africa. No African state had a seat at the table. King Leopold II of Belgium wanted the Congo, and France, Britain and Portugal had claims of their own.\n\nThe result was a document called the General Act. The race for land was already going on, and the conference made it official. Within a generation almost the whole continent was under European rule.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "The Berlin Conference",
+        "publisher": "South African History Online",
+        "url": "https://www.sahistory.org.za/article/berlin-conference"
+      }
+    ]
+  },
+  {
+    "kind": "history",
+    "slug": "fifth-pan-african-congress",
+    "title": "Fifth Pan-African Congress",
+    "countries": [],
+    "startYear": 1945,
+    "endYear": 1945,
+    "summary": "Delegates meet in Manchester and demand the end of colonial rule.",
+    "body": "Earlier congresses were led mostly by African Americans and people from the Caribbean, and they asked for reforms. In Manchester in October 1945 the room was full of Africans who worked or studied in Britain. Kwame Nkrumah and Jomo Kenyatta were there. W. E. B. Du Bois was named president.\n\nThey demanded independence and told colonised people to use strikes and boycotts to get it. Some of the delegates were leading their own countries less than twenty years later.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "The Pan-African Congresses, 1900-1945",
+        "publisher": "BlackPast",
+        "url": "https://blackpast.org/global-african-history/pan-african-congresses-1900-1945/"
+      },
+      {
+        "title": "Fifth Pan-African Congress final resolution, 1945",
+        "publisher": "W. E. B. Du Bois Papers, University of Massachusetts Amherst",
+        "url": "https://credo.library.umass.edu/view/full/mums312-b107-i461"
+      }
+    ]
+  },
+  {
+    "kind": "history",
+    "slug": "year-of-africa",
+    "title": "Year of Africa",
+    "countries": [
+      "CM",
+      "TG",
+      "MG",
+      "CD",
+      "SO",
+      "BJ",
+      "NE",
+      "BF",
+      "CI",
+      "TD",
+      "CF",
+      "CG",
+      "GA",
+      "SN",
+      "ML",
+      "NG",
+      "MR"
+    ],
+    "startYear": 1960,
+    "endYear": 1960,
+    "summary": "Seventeen African countries become independent in one year.",
+    "body": "It started with Cameroon on 1 January and ended with Mauritania on 28 November. Fourteen of the seventeen had been French colonies. The others were Nigeria, Somalia and the Congo.\n\nThey joined the United Nations straight away and changed it. On 14 December 1960 the General Assembly called for a quick end to colonialism everywhere. Nobody voted against it, but nine states abstained, among them Britain, France, Portugal and the United States.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "1960: The year of independence",
+        "publisher": "France 24",
+        "url": "https://www.france24.com/en/20100214-1960-year-independence"
+      },
+      {
+        "title": "UN Support for Decolonization Sixty Years On, by Mary Ann Heiss",
+        "publisher": "Cornell University Press",
+        "url": "https://cornellpress.cornell.edu/un-support-for-decolonization-sixty-years-on/"
+      }
+    ]
+  },
+  {
+    "kind": "history",
+    "slug": "organisation-of-african-unity",
+    "title": "Organisation of African Unity",
+    "countries": [
+      "ET"
+    ],
+    "startYear": 1963,
+    "endYear": 2002,
+    "summary": "Independent states form one organisation in Addis Ababa.",
+    "body": "Leaders of 32 independent states met in Addis Ababa and signed the charter on 25 May 1963. They wanted to free the rest of the continent, end apartheid, protect their borders and work together. The idea grew out of the Pan-African movement of the 19th and 20th centuries.\n\nThe African Union took over from it in 2002.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "About the African Union",
+        "publisher": "African Union",
+        "url": "https://au.int/en/overview"
+      },
+      {
+        "title": "Organisation of African Unity (OAU)",
+        "publisher": "South African History Online",
+        "url": "https://www.sahistory.org.za/article/organisation-african-unity-oau"
+      }
+    ]
+  },
+  {
+    "kind": "history",
+    "slug": "african-union",
+    "title": "African Union",
+    "countries": [
+      "ET",
+      "ZA"
+    ],
+    "startYear": 2002,
+    "endYear": null,
+    "summary": "The African Union takes over from the OAU.",
+    "body": "The African Union was launched in 2002 and has 55 member states. The OAU had worked mainly for freedom from colonial rule. By 2002 that was done, and the new union was set up to work more on development and on joining the economies of its members. Its long-term plan is called Agenda 2063.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "About the African Union",
+        "publisher": "African Union",
+        "url": "https://au.int/en/overview"
+      }
+    ]
+  },
+  {
+    "kind": "history",
+    "slug": "african-continental-free-trade-area",
+    "title": "African Continental Free Trade Area",
+    "countries": [
+      "RW",
+      "GH"
+    ],
+    "startYear": 2018,
+    "endYear": null,
+    "summary": "Countries agree to build one market across the continent.",
+    "body": "African leaders decided to create this market in Addis Ababa in 2012. The agreement was signed in Kigali on 21 March 2018 and came into force on 30 May 2019. The aim is that goods, services and people can move between African countries more easily, so that they trade more with each other.",
+    "community": null,
+    "custodians": null,
+    "sources": [
+      {
+        "title": "The African Continental Free Trade Area",
+        "publisher": "African Union",
+        "url": "https://au.int/en/african-continental-free-trade-area"
       }
     ]
   },
@@ -1065,244 +2555,6 @@
         "publisher": "UNESCO Intangible Cultural Heritage",
         "title": "Harissa, knowledge, skills and culinary and social practices",
         "url": "https://ich.unesco.org/en/RL/harissa-knowledge-skills-and-culinary-and-social-practices-01710"
-      }
-    ]
-  },
-  {
-    "kind": "history",
-    "slug": "first-modern-humans",
-    "title": "First modern humans",
-    "countries": [
-      "ET",
-      "MA",
-      "ZA"
-    ],
-    "startYear": -300000,
-    "endYear": null,
-    "summary": "The oldest known fossils of our species come from Africa.",
-    "body": "Fossils from Jebel Irhoud in Morocco are about 300,000 years old. Others from Omo Kibish and Herto in Ethiopia are younger. All people alive today have ancestors who lived in Africa.",
-    "community": null,
-    "custodians": null,
-    "sources": [
-      {
-        "publisher": "Wikipedia",
-        "title": "Early modern human",
-        "url": "https://en.wikipedia.org/wiki/Early_modern_human"
-      }
-    ]
-  },
-  {
-    "kind": "history",
-    "slug": "bantu-expansion",
-    "title": "Bantu expansion",
-    "countries": [
-      "CM",
-      "CD",
-      "KE",
-      "ZA"
-    ],
-    "startYear": -3000,
-    "endYear": 500,
-    "summary": "Farmers and their languages spread across half the continent.",
-    "body": "Bantu languages started near today's border between Cameroon and Nigeria. Over several thousand years speakers moved east and south, in many small steps. They mixed with the people already there. Hundreds of languages, including Swahili, Zulu, Kinyarwanda and Lingala, belong to this family.",
-    "community": null,
-    "custodians": null,
-    "sources": [
-      {
-        "publisher": "Wikipedia",
-        "title": "Bantu expansion",
-        "url": "https://en.wikipedia.org/wiki/Bantu_expansion"
-      }
-    ]
-  },
-  {
-    "kind": "history",
-    "slug": "trans-saharan-trade",
-    "title": "Trans-Saharan trade",
-    "countries": [
-      "MR",
-      "ML",
-      "NE",
-      "DZ",
-      "LY",
-      "MA"
-    ],
-    "startYear": 700,
-    "endYear": 1600,
-    "summary": "Camel caravans carried gold, salt, books and people across the desert.",
-    "body": "Camels made regular desert crossings possible. People crossed the Sahara long before, but the trade was at its height between the 8th century and the early 17th. Gold and enslaved people went north, and salt, cloth and horses came south. Islam and Arabic writing travelled on the same roads. Towns such as Timbuktu, Agadez and Sijilmasa grew because of this trade.",
-    "community": null,
-    "custodians": null,
-    "sources": [
-      {
-        "publisher": "Wikipedia",
-        "title": "Trans-Saharan trade",
-        "url": "https://en.wikipedia.org/wiki/Trans-Saharan_trade"
-      }
-    ]
-  },
-  {
-    "kind": "history",
-    "slug": "atlantic-slave-trade",
-    "title": "Atlantic slave trade",
-    "countries": [
-      "AO",
-      "BJ",
-      "GH",
-      "NG",
-      "SN",
-      "SL"
-    ],
-    "startYear": 1500,
-    "endYear": 1867,
-    "summary": "About 12.5 million Africans were forced onto ships to the Americas.",
-    "body": "European traders bought captives at the coast from the 16th to the 19th century. More than 12 million people were put on ships and about 10.7 million arrived alive. The trade broke communities and fed wars inland. Enslaved people resisted at every stage, on land and at sea.",
-    "community": null,
-    "custodians": null,
-    "sources": [
-      {
-        "publisher": "Wikipedia",
-        "title": "Atlantic slave trade",
-        "url": "https://en.wikipedia.org/wiki/Atlantic_slave_trade"
-      }
-    ]
-  },
-  {
-    "kind": "history",
-    "slug": "berlin-conference",
-    "title": "Berlin Conference",
-    "countries": [],
-    "startYear": 1884,
-    "endYear": 1885,
-    "summary": "European powers set rules for taking African land. No African was invited.",
-    "body": "Fourteen states, including the United States and the Ottoman Empire, met in Berlin from November 1884 to February 1885. They agreed how to claim territory in Africa. By 1914 only Ethiopia and Liberia were independent. Many borders of that time are still used.",
-    "community": null,
-    "custodians": null,
-    "sources": [
-      {
-        "publisher": "Wikipedia",
-        "title": "Berlin Conference",
-        "url": "https://en.wikipedia.org/wiki/Berlin_Conference"
-      }
-    ]
-  },
-  {
-    "kind": "history",
-    "slug": "fifth-pan-african-congress",
-    "title": "Fifth Pan-African Congress",
-    "countries": [],
-    "startYear": 1945,
-    "endYear": 1945,
-    "summary": "Activists meet in Manchester and call for an end to colonial rule.",
-    "body": "Delegates included Kwame Nkrumah, Jomo Kenyatta and W. E. B. Du Bois. Earlier congresses had asked for reform. This one demanded independence, and several people in the room later led their countries.",
-    "community": null,
-    "custodians": null,
-    "sources": [
-      {
-        "publisher": "Wikipedia",
-        "title": "Pan-African Congress",
-        "url": "https://en.wikipedia.org/wiki/Pan-African_Congress"
-      }
-    ]
-  },
-  {
-    "kind": "history",
-    "slug": "year-of-africa",
-    "title": "Year of Africa",
-    "countries": [
-      "CM",
-      "TG",
-      "MG",
-      "CD",
-      "SO",
-      "BJ",
-      "NE",
-      "BF",
-      "CI",
-      "TD",
-      "CF",
-      "CG",
-      "GA",
-      "SN",
-      "ML",
-      "NG",
-      "MR"
-    ],
-    "startYear": 1960,
-    "endYear": 1960,
-    "summary": "Seventeen African countries become independent in one year.",
-    "body": "Fourteen of the seventeen had been ruled by France. The others were Nigeria, Somalia and the Congo. Their arrival changed the United Nations, which passed a declaration against colonialism in December 1960.",
-    "community": null,
-    "custodians": null,
-    "sources": [
-      {
-        "publisher": "Wikipedia",
-        "title": "Year of Africa",
-        "url": "https://en.wikipedia.org/wiki/Year_of_Africa"
-      }
-    ]
-  },
-  {
-    "kind": "history",
-    "slug": "organisation-of-african-unity",
-    "title": "Organisation of African Unity",
-    "countries": [
-      "ET"
-    ],
-    "startYear": 1963,
-    "endYear": 2002,
-    "summary": "Independent states form one organisation in Addis Ababa.",
-    "body": "Thirty-two governments signed the charter on 25 May 1963, which is now celebrated as Africa Day. The OAU supported liberation movements in southern Africa. In 1964 its members agreed to keep the borders they had at independence.",
-    "community": null,
-    "custodians": null,
-    "sources": [
-      {
-        "publisher": "Wikipedia",
-        "title": "Organisation of African Unity",
-        "url": "https://en.wikipedia.org/wiki/Organisation_of_African_Unity"
-      }
-    ]
-  },
-  {
-    "kind": "history",
-    "slug": "african-union",
-    "title": "African Union",
-    "countries": [
-      "ET"
-    ],
-    "startYear": 2002,
-    "endYear": null,
-    "summary": "The African Union replaces the OAU.",
-    "body": "The AU was launched in Durban in July 2002 and has its headquarters in Addis Ababa. It has 55 members, including the Sahrawi Republic, whose territory is disputed. It can step in when there is genocide, war crimes or crimes against humanity in a member state.",
-    "community": null,
-    "custodians": null,
-    "sources": [
-      {
-        "publisher": "Wikipedia",
-        "title": "African Union",
-        "url": "https://en.wikipedia.org/wiki/African_Union"
-      }
-    ]
-  },
-  {
-    "kind": "history",
-    "slug": "african-continental-free-trade-area",
-    "title": "African Continental Free Trade Area",
-    "countries": [
-      "GH",
-      "RW"
-    ],
-    "startYear": 2018,
-    "endYear": null,
-    "summary": "Countries agree to build one market across the continent.",
-    "body": "The agreement was signed in Kigali on 21 March 2018, and trading under it began on 1 January 2021. Its secretariat is in Accra.",
-    "community": null,
-    "custodians": null,
-    "sources": [
-      {
-        "publisher": "Wikipedia",
-        "title": "African Continental Free Trade Area",
-        "url": "https://en.wikipedia.org/wiki/African_Continental_Free_Trade_Area"
       }
     ]
   }

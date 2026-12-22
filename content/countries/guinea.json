@@ -6,40 +6,217 @@
   "region": "Western Africa",
   "capital": "Conakry",
   "areaKm2": 245857,
-  "population": 17521167,
-  "populationNote": "2025 census",
-  "languages": "French, with several national languages including Susu, Fula and Malinke",
+  "population": 14374590,
+  "populationNote": "2025 estimate",
+  "languages": "French (official), Pular, Maninka, Susu, other local languages",
   "currency": "Guinean franc",
   "independenceDate": "1958-10-02",
   "independenceFrom": "France",
-  "summary": "Parts of Guinea belonged to the Mali Empire, and in the 18th century Muslim leaders built the state of Futa Jallon in the highlands. Samori Ture fought the French here in the late 19th century. In 1958 Guinea was the only French colony in the region to vote for immediate independence.",
+  "summary": "Guinea holds some of the world's richest bauxite deposits, yet most of its people are poor. The Niger, Senegal and Gambia rivers all rise in its highlands. In 1958 it was the only French colony in Africa to vote for immediate independence.",
+  "sections": [
+    {
+      "heading": "Before colonial rule",
+      "text": "Guinea lay on the edge of the Ghana, Sosso and Mali empires, and Islam came in with traders. Around 1235 the forces of Mali beat the Sosso ruler Soumaoro Kanté at the Battle of Kirina. In the 18th century Fulani Muslims built a state in the Fouta Djallon highlands that had a written constitution and leaders who took turns in power. In the 1880s and 1890s Samori Touré's army held off the French."
+    },
+    {
+      "heading": "French rule and independence",
+      "text": "France made Guinea a separate colony in 1891 and captured Samori in 1898. When President de Gaulle offered the colonies a place in a new French Community in 1958, Guinea said no. It became independent on 2 October that year, and France pulled out its staff and money at once."
+    },
+    {
+      "heading": "Since independence",
+      "text": "Ahmed Sékou Touré ruled harshly until he died in 1984. Lansana Conté then held power until his own death in 2008, and the army stepped in again. Alpha Condé won the first free election in 2010. Ebola broke out in the south in 2014 and killed more than 11,000 people across Guinea, Liberia and Sierra Leone. Soldiers led by Mamady Doumbouya removed Condé in 2021. He was elected president in December 2025."
+    },
+    {
+      "heading": "Languages and peoples",
+      "text": "French is official, and Pular, Maninka and Susu are the languages most people use. Fulani families live mainly in the Fouta Djallon, Malinke people in the east, Susu on the coast, and Kissi, Kpelle and others in the forest region. The country has long been a home for Mandé music, with the kora, balafon and praise singers."
+    }
+  ],
   "events": [
     {
+      "year": 1235,
+      "title": "Battle of Kirina",
+      "text": "Mali defeats the Sosso and takes control of the area."
+    },
+    {
+      "year": 1725,
+      "title": "Fouta Djallon",
+      "text": "Fulani Muslims set up a state in the highlands during the 18th century."
+    },
+    {
       "year": 1891,
-      "title": "French Guinea",
-      "text": "France sets up the colony."
+      "title": "French colony",
+      "text": "France rules Guinea separately from Senegal."
+    },
+    {
+      "year": 1898,
+      "title": "Samori Touré captured",
+      "text": "France takes the leader who resisted it for years."
     },
     {
       "year": 1958,
-      "title": "Guinea votes no",
-      "text": "Voters reject the French Community on 28 September. Independence follows on 2 October 1958 under Ahmed Sékou Touré."
+      "title": "Independence",
+      "text": "Guinea votes no to France's offer and is independent on 2 October."
+    },
+    {
+      "year": 1984,
+      "title": "Military rule",
+      "text": "Lansana Conté takes over after Sékou Touré dies."
+    },
+    {
+      "year": 2010,
+      "title": "First free election",
+      "text": "Alpha Condé becomes president."
+    },
+    {
+      "year": 2014,
+      "title": "Ebola",
+      "text": "The outbreak begins in southern Guinea and spreads to its neighbours."
     },
     {
       "year": 2021,
       "title": "Coup",
-      "text": "The army takes power on 5 September 2021."
-    }
-  ],
-  "sources": [
-    {
-      "title": "Guinea",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Guinea"
+      "text": "Colonel Mamady Doumbouya deposes President Condé."
     },
     {
-      "title": "History of Guinea",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Guinea"
+      "year": 2025,
+      "title": "Doumbouya elected",
+      "text": "The general who led the coup wins the December election with 86.72 percent and is sworn in the next month."
+    }
+  ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Mont Nimba, 1,752 m"
+        },
+        {
+          "label": "Land",
+          "value": "Generally flat coastal plain, hilly to mountainous interior"
+        },
+        {
+          "label": "Climate",
+          "value": "Generally hot and humid; monsoonal-type rainy season (June to November) with southwesterly winds; dry season (December to May) with northeasterly harmattan winds"
+        },
+        {
+          "label": "Coast",
+          "value": "320 km"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Bauxite, iron ore, diamonds, gold, uranium, hydropower, fish, salt"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Fulani (Peuhl) 33.4%, Malinke 29.4%, Susu 21.2%, Guerze 7.8%, Kissi 6.2%, Toma 1.6%, other/foreign 0.4% (2018)"
+        },
+        {
+          "label": "Religions",
+          "value": "Muslim 85.2%, Christian 13.4%, traditional religions 0.2%, none 1.2% (2018)"
+        },
+        {
+          "label": "Median age",
+          "value": "19.5 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "64.6 years (2024)"
+        },
+        {
+          "label": "People who can read",
+          "value": "39.6% (2018)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "38.1% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Conakry (capital) 2.111 million (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Rice, cassava, maize, groundnuts, oil palm fruit, plantains, potatoes, fonio, yams, sweet potatoes (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Bauxite, gold, diamonds, iron ore; light manufacturing, agricultural processing"
+        },
+        {
+          "label": "Main exports",
+          "value": "Gold, aluminum ore, cocoa beans, crude petroleum, coconuts/brazil nuts/cashews (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "47.7% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "27% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "The country is named after the Guinea region of West Africa that lies along the Gulf of Guinea, but the name itself derives from the Tuareg word aginaw, meaning \"black people\""
+        },
+        {
+          "label": "The capital's name",
+          "value": "The name derives from konakri, a Susu word meaning \"over the water\" and referring to the city's location on a peninsula; it was originally the name of a local village"
+        },
+        {
+          "label": "National day",
+          "value": "Independence Day, 2 October (1958)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"Liberté\" (Liberty)"
+        },
+        {
+          "label": "National symbol",
+          "value": "Elephant"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 1,
+    "sites": [
+      {
+        "name": "Mount Nimba Strict Nature Reserve",
+        "kind": "natural"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Guinea country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-13442051"
+    },
+    {
+      "title": "Guinea, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/gv.json"
+    },
+    {
+      "title": "Afrique : grandes recompositions politiques de 2026",
+      "publisher": "African Press Agency",
+      "url": "https://fr.apanews.net/ouest/afrique-les-grandes-recompositions-politiques-de-2026/"
     }
   ]
 }

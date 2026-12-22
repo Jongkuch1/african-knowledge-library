@@ -8,48 +8,216 @@
   "areaKm2": 644329,
   "population": 12703714,
   "populationNote": "2024 estimate",
-  "languages": "English, with about 60 national languages including Dinka, Nuer, Bari and Zande",
+  "languages": "English (official), Arabic (includes Juba and Sudanese variants), ethnic languages include Dinka, Nuer, Bari, Zande, Shilluk",
   "currency": "South Sudanese pound",
   "independenceDate": "2011-07-09",
   "independenceFrom": "Sudan",
-  "summary": "South Sudan is the newest widely recognised country in the world. The White Nile and the Sudd, a very large swamp, divide the land from south to north. Nilotic peoples such as the Dinka, Nuer and Shilluk spread across much of it over many centuries. Two long wars with governments in Khartoum came before independence.",
+  "summary": "South Sudan became independent on 9 July 2011, which makes it the newest country in the world. It has more than 60 ethnic groups, among them the Dinka, Nuer, Shilluk, Bari and Azande. The White Nile runs through it and feeds the Sudd, one of the largest wetlands on earth.",
+  "sections": [
+    {
+      "heading": "Before colonial rule",
+      "text": "Nilotic peoples such as the Dinka, Nuer and Shilluk settled across these plains between the 15th and 19th centuries, moving with their cattle as the water rose and fell. The Shilluk have had a king, the reth, since about the 16th century. In the south-west the Azande formed kingdoms of their own. The swamps kept outsiders away until the 1800s, when raiders came for ivory and enslaved people."
+    },
+    {
+      "heading": "Colonial rule and the first war",
+      "text": "Egypt, and then Britain with Egypt, ruled the area as part of Sudan. Missionaries brought English and Christianity, and Britain governed the south apart from the north. When Sudan became independent in 1956, promises of a federation were dropped. The first civil war had already started in 1955. It ended with the Addis Ababa Agreement in 1972."
+    },
+    {
+      "heading": "The long war and independence",
+      "text": "The government broke that agreement and brought in Islamic law in 1983. John Garang formed the Sudan People's Liberation Army, and the second war lasted 22 years. About two million people died, mostly from hunger and disease, and four million had to leave home. A peace deal was signed in January 2005. Garang died in a helicopter crash that July. In January 2011 almost 99 percent voted to separate."
+    },
+    {
+      "heading": "Since independence",
+      "text": "In December 2013 fighting broke out between forces loyal to President Salva Kiir and to Riek Machar, his former deputy. It killed tens of thousands of people and drove millions from their homes. A peace deal in 2018 stopped most of the fighting, but the election it promised has been put off again and again. Many South Sudanese live as refugees in Uganda, Sudan, Ethiopia and Kenya. First Vice President Machar was arrested and put on trial, and fighting has spread again since 2025. The first national election is now planned for February 2027."
+    },
+    {
+      "heading": "Cattle, songs and food",
+      "text": "For many families cattle are wealth, marriage and pride, and a young man may take the name of a favourite ox and sing about it. Sorghum is the main crop. It is eaten as kisra, a thin flat bread, or as asida, a stiff porridge, with fish, okra or milk. English is the official language. Juba Arabic is the common speech of the markets, and wrestling matches between communities draw big crowds."
+    }
+  ],
   "events": [
     {
-      "year": 1490,
+      "year": 1500,
       "title": "Shilluk kingdom",
-      "text": "Nyikang is said to have ruled the Shilluk from about this time."
+      "text": "A kingdom forms along the White Nile around this time."
+    },
+    {
+      "year": 1821,
+      "title": "Egypt pushes south",
+      "text": "Traders and soldiers follow the Nile and open the way to slave raids."
+    },
+    {
+      "year": 1899,
+      "title": "Joint British and Egyptian rule",
+      "text": "The south is governed as part of Sudan."
+    },
+    {
+      "year": 1955,
+      "title": "First civil war",
+      "text": "Soldiers in Torit mutiny a few months before Sudan's independence."
     },
     {
       "year": 1972,
       "title": "Addis Ababa Agreement",
-      "text": "The first civil war ends and the south gets self-rule until 1983."
+      "text": "The south gets its own regional government."
+    },
+    {
+      "year": 1983,
+      "title": "Second civil war",
+      "text": "John Garang leads the SPLA against Khartoum."
     },
     {
       "year": 2005,
-      "title": "Comprehensive Peace Agreement",
-      "text": "The second civil war, which began in 1983, ends. John Garang dies in July of the same year."
+      "title": "Peace agreement",
+      "text": "The war ends on 9 January. Garang dies in July."
     },
     {
       "year": 2011,
       "title": "Independence",
-      "text": "In January 98.8% of voters choose independence. The new state is declared on 9 July 2011."
+      "text": "South Sudan becomes a country on 9 July."
     },
     {
       "year": 2013,
       "title": "Civil war",
-      "text": "Fighting breaks out in December 2013. A peace agreement follows in 2018."
-    }
-  ],
-  "sources": [
-    {
-      "title": "South Sudan",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/South_Sudan"
+      "text": "Fighting begins in December between rival leaders."
     },
     {
-      "title": "History of South Sudan",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_South_Sudan"
+      "year": 2018,
+      "title": "New peace deal",
+      "text": "The two sides agree to share power."
+    },
+    {
+      "year": 2020,
+      "title": "Unity government",
+      "text": "Riek Machar returns as first vice president."
+    },
+    {
+      "year": 2026,
+      "title": "Election put off again",
+      "text": "The first national election moves from December to February 2027."
+    }
+  ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Kinyeti, 3,187 m"
+        },
+        {
+          "label": "Land",
+          "value": "Plains in the north and centre rise to southern highlands along the border with Uganda and Kenya; the White Nile, flowing north out of the uplands of Central Africa, is the major geographic feature of the country; the Sudd (a name derived from floating vegetation that hinders navigation) is a large swampy area of more than 100,000 sq km fed by the waters of the White Nile that dominates the centre of the country"
+        },
+        {
+          "label": "Climate",
+          "value": "Hot with seasonal rainfall influenced by the annual shift of the Inter-Tropical Convergence Zone; rainfall heaviest in upland areas of the south and diminishes to the north"
+        },
+        {
+          "label": "Coast",
+          "value": "None. The country is landlocked"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Hydropower, fertile agricultural land, gold, diamonds, petroleum, hardwoods, limestone, iron ore, copper, chromium ore, zinc, tungsten, mica, silver"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Dinka (Jieng) approximately 35-40%, Nuer (Naath) approximately 15%, Shilluk (Chollo), Azande, Bari, Kakwa, Kuku, Murle, Mandari, Didinga, Ndogo, Bviri, Lndi, Anuak, Bongo, Lango, Dungotona, Acholi, Baka, Fertit (2011)"
+        },
+        {
+          "label": "Religions",
+          "value": "Christian 60.5%, folk religion 32.9%, Muslim 6.2%, other <1%, unaffiliated <1% (2020)"
+        },
+        {
+          "label": "Median age",
+          "value": "18.7 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "60.3 years (2024)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "21.2% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Juba (capital) 459,000 (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Milk, cassava, sorghum, goat milk, vegetables, fruits, groundnuts, sesame seeds, beef, maize (2023)"
+        },
+        {
+          "label": "Main exports",
+          "value": "Crude petroleum, refined petroleum, forage crops, gold, scrap iron (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "8.4% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "9% (2022)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "Self-descriptive name from the country's geographic position within Sudan prior to independence; the name Sudan derives from the Arabic balad-as-sudan, meaning \"Land of the Black [peoples]\""
+        },
+        {
+          "label": "The capital's name",
+          "value": "The name comes from the name of a small Bari village that was located near the present-day city"
+        },
+        {
+          "label": "National day",
+          "value": "Independence Day, 9 July (2011)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"South Sudan Oyee!\" (South Sudan, Hooray!)"
+        },
+        {
+          "label": "National symbol",
+          "value": "African fish eagle"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 0,
+    "sites": []
+  },
+  "sources": [
+    {
+      "title": "South Sudan country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-14069082"
+    },
+    {
+      "title": "South Sudan, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/od.json"
+    },
+    {
+      "title": "South Sudan postpones first national elections again, to February 2027",
+      "publisher": "AP News",
+      "url": "https://apnews.com/article/south-sudan-election-postponement-february-2027-c62033bb79a606ef8ce7e335cfc8478b"
     }
   ]
 }

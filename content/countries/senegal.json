@@ -8,48 +8,249 @@
   "areaKm2": 196722,
   "population": 18847519,
   "populationNote": "2024 estimate",
-  "languages": "French, Wolof widely spoken",
+  "languages": "French (official), Wolof, Pulaar, Jola, Mandinka, Serer, Soninke",
   "currency": "West African CFA franc",
   "independenceDate": "1960-06-20",
   "independenceFrom": "France",
-  "summary": "Takrur, the Jolof Empire and the Serer kingdoms of Sine and Saloum all lay in what is now Senegal. Europeans set up trading posts on the coast, and Gorée Island was one of the places from which captives were shipped. The poet Léopold Sédar Senghor was its first president.",
+  "summary": "Senegal sits at the western tip of Africa. It has never had a military coup, and power has passed peacefully through elections since 2000. Wolof is the language most people share, and the poet Léopold Sédar Senghor was the first president.",
+  "sections": [
+    {
+      "heading": "Before colonial rule",
+      "text": "The Senegal valley was linked to the Ghana Empire, and Islam came with Moroccan and local traders in the 11th century. The Jolof Empire ruled most of the country from about the 14th century to the 16th. In the north the Fulani and Serer had states of their own. Stone circles near the Gambia border mark graves that are more than a thousand years old."
+    },
+    {
+      "heading": "Slave trade, French rule and independence",
+      "text": "The Portuguese came in the 1440s, and the Dutch, British and French fought over the island of Gorée and other posts. France founded Saint-Louis in 1659 and controlled the whole country by the late 1800s. Blaise Diagne was elected to the French parliament in 1914, the first Black African to sit there. Independence came in 1960, first with Mali and then alone from 20 August."
+    },
+    {
+      "heading": "Since independence",
+      "text": "Senghor stepped down of his own will at the end of 1980. The Socialist Party lost for the first time in 2000, to Abdoulaye Wade. A separatist conflict in Casamance, in the south, began in 1982 and has slowly faded. In March 2024 Bassirou Diomaye Faye was elected president only days after leaving prison. Oil production started the same year."
+    },
+    {
+      "heading": "Food, music and stories",
+      "text": "Ceebu jën, rice with fish in tomato sauce, comes from Saint-Louis and is on UNESCO's heritage list. Yassa, chicken or fish with onion and lemon, comes from Casamance. Three rounds of strong sweet tea finish a meal. Youssou N'Dour took mbalax, a dance music built on sabar drums, to the world. Ousmane Sembène is often called the father of African cinema."
+    }
+  ],
   "events": [
+    {
+      "year": 1050,
+      "title": "Islam spreads",
+      "text": "Rulers in the Senegal valley take up the new religion."
+    },
     {
       "year": 1350,
       "title": "Jolof Empire",
-      "text": "The Wolof state of Jolof begins around the middle of the 14th century."
+      "text": "Jolof brings several kingdoms under one ruler."
     },
     {
       "year": 1444,
-      "title": "Portuguese on the coast",
-      "text": "Portuguese ships reach the Senegal River area."
+      "title": "The Portuguese arrive",
+      "text": "They trade at the mouth of the Senegal river."
+    },
+    {
+      "year": 1659,
+      "title": "Saint-Louis founded",
+      "text": "It becomes the main French base."
+    },
+    {
+      "year": 1677,
+      "title": "France takes Gorée",
+      "text": "The island is one of the places where captives are held."
+    },
+    {
+      "year": 1895,
+      "title": "French West Africa",
+      "text": "Senegal becomes the centre of the federation."
+    },
+    {
+      "year": 1914,
+      "title": "Blaise Diagne elected",
+      "text": "He is the first Black African in the French parliament."
     },
     {
       "year": 1960,
       "title": "Independence",
-      "text": "Independence comes on 20 June 1960 in federation with Mali. Senegal leaves the federation on 20 August."
+      "text": "Senegal leaves its union with Mali on 20 August."
+    },
+    {
+      "year": 1981,
+      "title": "Abdou Diouf takes over",
+      "text": "Senghor has resigned, which few African leaders had done."
+    },
+    {
+      "year": 1982,
+      "title": "Conflict in Casamance",
+      "text": "A separatist movement begins in the south."
     },
     {
       "year": 2000,
-      "title": "First change of ruling party",
-      "text": "Abdoulaye Wade wins the presidential election."
+      "title": "Opposition wins",
+      "text": "Abdoulaye Wade becomes president."
+    },
+    {
+      "year": 2024,
+      "title": "Bassirou Diomaye Faye elected",
+      "text": "He wins in the first round at the age of 44."
     }
   ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Unnamed elevation 2.8 km southeast of Nepen Diaka, 648 m"
+        },
+        {
+          "label": "Land",
+          "value": "Generally low, rolling, plains rising to foothills in southeast"
+        },
+        {
+          "label": "Climate",
+          "value": "Tropical; hot, humid; rainy season (May to November) has strong southeast winds; dry season (December to April) dominated by hot, dry, harmattan wind"
+        },
+        {
+          "label": "Coast",
+          "value": "531 km"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Fish, phosphates, iron ore"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Wolof 39.7%, Pulaar 27.5%, Sereer 16%, Mandinka 4.9%, Jola 4.2%, Soninke 2.4%, other 5.4% (includes Europeans and persons of Lebanese descent) (2019)"
+        },
+        {
+          "label": "Religions",
+          "value": "Muslim 97.2% (most adhere to one of the four main Sufi brotherhoods), Christian 2.7% (mostly Roman Catholic) (2019)"
+        },
+        {
+          "label": "Median age",
+          "value": "19.4 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "70.6 years (2024)"
+        },
+        {
+          "label": "People who can read",
+          "value": "50.4% (2023)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "49.6% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Dakar (capital) 3.340 million (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Rice, groundnuts, watermelons, millet, cassava, sugarcane, maize, sorghum, onions, milk (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Agricultural and fish processing, phosphate mining, fertilizer production, petroleum refining, zircon, and gold mining, construction materials, ship construction and repair"
+        },
+        {
+          "label": "Main exports",
+          "value": "Gold, refined petroleum, phosphoric acid, fish, cement (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "67.9% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "61% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "Named for the Senegal River that forms the northern border of the country; the river's name may derive from \"Azenegue,\" the Portuguese name for the Berber Zenaga people who lived north of the river, or it could come from a local word meaning \"navigable\""
+        },
+        {
+          "label": "The capital's name",
+          "value": "The name comes from the Wolof word n'dakar, meaning \"tamarind tree\""
+        },
+        {
+          "label": "National day",
+          "value": "Independence Day, 4 April (1960)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"Pincez tous vos koras, frappez les balafons\" (Pluck Your Koras, Strike the Balafons)"
+        },
+        {
+          "label": "National symbol",
+          "value": "Lion"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 7,
+    "sites": [
+      {
+        "name": "Island of Gorée",
+        "kind": "cultural"
+      },
+      {
+        "name": "Niokolo-Koba National Park",
+        "kind": "natural"
+      },
+      {
+        "name": "Djoudj National Bird Sanctuary",
+        "kind": "natural"
+      },
+      {
+        "name": "Island of Saint-Louis",
+        "kind": "cultural"
+      },
+      {
+        "name": "Stone Circles of Senegambia",
+        "kind": "cultural"
+      },
+      {
+        "name": "Saloum Delta",
+        "kind": "cultural"
+      },
+      {
+        "name": "Bassari Country: Bassari, Fula, and Bedik Cultural Landscapes",
+        "kind": "cultural"
+      }
+    ]
+  },
   "sources": [
     {
-      "title": "Senegal",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Senegal"
+      "title": "Senegal country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-14093674"
     },
     {
-      "title": "History of Senegal",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Senegal"
+      "title": "Senegal, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/sg.json"
     },
     {
-      "publisher": "Wikipedia",
-      "title": "Jolof Empire",
-      "url": "https://en.wikipedia.org/wiki/Jolof_Empire"
+      "title": "Culture of Senegal",
+      "publisher": "Countries and Their Cultures",
+      "url": "https://www.everyculture.com/Sa-Th/Senegal.html"
     }
   ]
 }

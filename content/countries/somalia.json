@@ -6,50 +6,227 @@
   "region": "Eastern Africa",
   "capital": "Mogadishu",
   "areaKm2": 637657,
-  "population": 20305907,
-  "populationNote": "2026 estimate",
-  "languages": "Somali, Arabic",
+  "population": 20324160,
+  "populationNote": "2025 estimate",
+  "languages": "Somali (official), Arabic (official), Italian, English",
   "currency": "Somali shilling",
   "independenceDate": "1960-07-01",
   "independenceFrom": "Italy and the United Kingdom",
-  "summary": "Somalia has the longest coastline on the African mainland. It was a trading centre in ancient times, and in the Middle Ages the Ajuran and Adal sultanates and later the Geledi controlled much of the region's trade. Italy and Britain divided the area in the late 19th century. Somaliland, in the north, declared itself separate in 1991.",
+  "summary": "Somalia has the longest coast on Africa's mainland, reaching around the Horn of Africa. Nearly everyone speaks Somali and is Muslim, and poetry is loved above every other art. The state fell apart in 1991, and rebuilding it is still going on.",
+  "sections": [
+    {
+      "heading": "Before colonial rule",
+      "text": "Somali herders have lived across the Horn for some two thousand years. Trading towns such as Zeila, Berbera and Mogadishu dealt with Arabia, Persia and India, and Arab and Persian families settled in them from about the 9th century. Islam came early. A series of sultanates ruled parts of the land, and clans and their elders settled most matters."
+    },
+    {
+      "heading": "Colonial rule and independence",
+      "text": "In the late 1800s Britain took the north, Italy the south and east, and France the port that is now Djibouti. Mohammed Abdullah Hassan, a religious leader and a great poet, fought the British and their allies for twenty years until 1920. British Somaliland became free on 26 June 1960 and joined the Italian territory in one republic on 1 July."
+    },
+    {
+      "heading": "Since independence",
+      "text": "Mohamed Siad Barre took power in 1969 and gave Somali an official alphabet in 1972. Clan militias overthrew him in 1991, and war and famine followed. The north-west declared itself independent as Somaliland that year and has run its own affairs since, though few governments recognise it. Al-Shabab has fought the government since about 2007. A new federal government was set up in 2012."
+    },
+    {
+      "heading": "Poetry, food and daily life",
+      "text": "A people on the move with few belongings made poetry their great art, and poems were learned by heart and argued over. Herders live largely on the milk of camels, goats and cows, and young men with the camel herds may drink several litres a day. Families kill an animal and bake bread for weddings and births, and poor neighbours are invited too."
+    }
+  ],
   "events": [
+    {
+      "year": 900,
+      "title": "Trading towns",
+      "text": "Arab and Persian merchants settle along the coast."
+    },
     {
       "year": 1331,
       "title": "Ibn Battuta in Mogadishu",
-      "text": "The traveller describes a large and rich trading city."
+      "text": "The traveller describes a rich port with a sultan."
+    },
+    {
+      "year": 1884,
+      "title": "Colonial borders",
+      "text": "Britain, Italy and France begin to divide the Somali lands."
     },
     {
       "year": 1899,
-      "title": "Dervish movement",
-      "text": "Mohammed Abdullah Hassan begins a twenty-year fight against colonial rule."
+      "title": "The Dervish war",
+      "text": "Mohammed Abdullah Hassan starts a struggle that lasts until 1920."
     },
     {
       "year": 1960,
-      "title": "Independence and union",
-      "text": "British and Italian Somaliland join as one republic on 1 July 1960."
+      "title": "Independence",
+      "text": "British and Italian Somaliland unite on 1 July."
+    },
+    {
+      "year": 1969,
+      "title": "Siad Barre takes power",
+      "text": "The army seizes control after the president is murdered."
+    },
+    {
+      "year": 1972,
+      "title": "A written language",
+      "text": "Somali gets an official Latin alphabet."
     },
     {
       "year": 1991,
-      "title": "State collapse",
-      "text": "The government of Siad Barre falls and civil war spreads."
+      "title": "The state collapses",
+      "text": "Barre is overthrown, and Somaliland declares independence."
+    },
+    {
+      "year": 1992,
+      "title": "Famine and foreign troops",
+      "text": "US and UN forces arrive. They leave by 1995."
+    },
+    {
+      "year": 2006,
+      "title": "Islamic Courts",
+      "text": "They take Mogadishu and are driven out by Ethiopian troops."
+    },
+    {
+      "year": 2012,
+      "title": "New federal government",
+      "text": "The first formal parliament in more than 20 years is sworn in."
+    },
+    {
+      "year": 2026,
+      "title": "Dispute over the president's term",
+      "text": "The Supreme Court rules in November that Hassan Sheikh Mohamud extended his term unlawfully."
     }
   ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Mount Shimbiris, 2,460 m"
+        },
+        {
+          "label": "Land",
+          "value": "Mostly flat to undulating plateau rising to hills in north"
+        },
+        {
+          "label": "Climate",
+          "value": "Principally desert; northeast monsoon (December to February), moderate temperatures in north and hot in south; southwest monsoon (May to October), torrid in the north and hot in the south, irregular rainfall, hot and humid periods (tangambili) between monsoons"
+        },
+        {
+          "label": "Coast",
+          "value": "3,025 km"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Uranium and largely unexploited reserves of iron ore, tin, gypsum, bauxite, copper, salt, natural gas, likely oil reserves"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Predominantly Somali with lesser numbers of Arabs, Bantus, and others"
+        },
+        {
+          "label": "Religions",
+          "value": "Muslim 99.9% (Sunni Muslim 98.1%, Shia Muslim 1.2%, Islamic schismatic 0.6%), ethnic religionist 0.1% (2020)"
+        },
+        {
+          "label": "Median age",
+          "value": "15.7 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "56.5 years (2024)"
+        },
+        {
+          "label": "People who can read",
+          "value": "54.1% (2022)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "47.9% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Mogadishu (capital) 2.610 million, Hargeysa 1.127 million (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Camel milk, milk, goat milk, sheep milk, sugarcane, fruits, sorghum, cassava, vegetables, maize (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Light industries, including sugar refining, textiles, wireless communication"
+        },
+        {
+          "label": "Main exports",
+          "value": "Sheep and goats, gold, postage stamps/documents, other animals, cattle (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "48.9% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "28% (2022)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "The name means \"Land of the Somali,\" a local ethnic group; the origin of the group's name is unclear but may come from 1) a Cushitic word meaning \"dark,\" 2) the local phrase soo mal, meaning \"go and milk\" (referring to offering guests milk), 3) the name of a local chief, or 4) the Arabic zamla, meaning \"cattle\""
+        },
+        {
+          "label": "The capital's name",
+          "value": "The name is probably derived from the Arabic word mukaddas, meaning \"holy\""
+        },
+        {
+          "label": "National day",
+          "value": "Foundation of the Somali Republic, 1 July (1960)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"Qolobaa Calankeed\" (Every Nation Has Its Own Flag)"
+        },
+        {
+          "label": "National symbol",
+          "value": "Leopard"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 0,
+    "sites": []
+  },
   "sources": [
     {
-      "title": "Somalia",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Somalia"
+      "title": "Somalia country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-14094503"
     },
     {
-      "title": "History of Somalia",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Somalia"
+      "title": "Somalia, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/so.json"
     },
     {
-      "publisher": "Wikipedia",
-      "title": "Mogadishu",
-      "url": "https://en.wikipedia.org/wiki/Mogadishu"
+      "title": "Culture of Somalia",
+      "publisher": "Countries and Their Cultures",
+      "url": "https://www.everyculture.com/Sa-Th/Somalia.html"
+    },
+    {
+      "title": "Somalia's Supreme Court rejects President Hassan Sheikh Mohamud's term extension",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c977ppnezep6o"
     }
   ]
 }

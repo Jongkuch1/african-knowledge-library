@@ -35,8 +35,15 @@ CREATE TABLE IF NOT EXISTS countries (
   independence_date date,
   independence_from text NOT NULL,
   summary           text NOT NULL,
+  sections          jsonb NOT NULL DEFAULT '[]',
+  facts             jsonb NOT NULL DEFAULT '[]',
+  heritage          jsonb NOT NULL DEFAULT '{"total": 0, "sites": []}',
   search            tsvector NOT NULL
 );
+-- These lines update databases made before the longer country pages.
+ALTER TABLE countries ADD COLUMN IF NOT EXISTS sections jsonb NOT NULL DEFAULT '[]';
+ALTER TABLE countries ADD COLUMN IF NOT EXISTS facts jsonb NOT NULL DEFAULT '[]';
+ALTER TABLE countries ADD COLUMN IF NOT EXISTS heritage jsonb NOT NULL DEFAULT '{"total": 0, "sites": []}';
 CREATE INDEX IF NOT EXISTS countries_search ON countries USING gin (search);
 
 CREATE TABLE IF NOT EXISTS country_events (

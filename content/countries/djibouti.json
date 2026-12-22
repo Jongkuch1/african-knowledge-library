@@ -6,40 +6,218 @@
   "region": "Eastern Africa",
   "capital": "Djibouti City",
   "areaKm2": 23200,
-  "population": 1066809,
-  "populationNote": "2024 census",
-  "languages": "Arabic, French, Somali and Afar (national)",
+  "population": 1013703,
+  "populationNote": "2025 estimate",
+  "languages": "French (official), Arabic (official), Somali, Afar",
   "currency": "Djiboutian franc",
   "independenceDate": "1977-06-27",
   "independenceFrom": "France",
-  "summary": "Djibouti lies where the Red Sea meets the Gulf of Aden. In ancient times the area is counted with the Land of Punt. Somali and Afar sultans signed treaties with France in the 19th century, and the colony of French Somaliland followed. A railway to Dire Dawa and later Addis Ababa made its port important.",
+  "summary": "Djibouti is a small, hot country where the Red Sea meets the Gulf of Aden. Afar and Somali people, most of them Muslim, have herded and traded here for centuries. Its ports carry about 95 percent of Ethiopia's trade, and several foreign armies keep bases on its coast.",
+  "sections": [
+    {
+      "heading": "Before colonial rule",
+      "text": "The ancient Egyptians sent ships to a land they called Punt, and this coast is one of the likeliest places for it. Islam arrived early, by about 825. The sultanates of Ifat and then Adal ruled the area through the Middle Ages, and the Afar had sultanates of their own. Most people lived as herders and traders."
+    },
+    {
+      "heading": "French rule and independence",
+      "text": "France got the port of Obock from Afar sultans in 1862 and made treaties with Somali leaders in 1885. A railway from Djibouti reached Addis Ababa in 1917. In votes held in 1958 and 1967 the colony stayed with France, but many Somalis had been kept off the voting rolls. A third vote led to independence on 27 June 1977."
+    },
+    {
+      "heading": "Since independence",
+      "text": "Hassan Gouled Aptidon led a one-party state until 1999. Afar rebels fought the government through the 1990s, and the last of them made peace by 2001. Ismaïl Omar Guelleh has been president since 1999. France, the United States, Japan, Italy and others have troops in the country, and in 2017 China opened its first overseas military base here."
+    },
+    {
+      "heading": "Poetry and food",
+      "text": "Spoken poetry carries great weight among both Afar and Somali herders. The Afar know the ginnili, a warrior poet who is also a diviner. Milk, meat and grain are the old foods of the herding families, and the city adds Italian and other European dishes. Many people chew qat, a mild stimulant leaf that comes in fresh from Ethiopia."
+    }
+  ],
   "events": [
     {
+      "year": 825,
+      "title": "Islam arrives",
+      "text": "Afar and Somali communities are among the first in Africa to take up the new faith."
+    },
+    {
+      "year": 1285,
+      "title": "Ifat and Adal",
+      "text": "Ifat rules the area, and Adal follows it in the 15th century."
+    },
+    {
+      "year": 1862,
+      "title": "France gets Obock",
+      "text": "Afar sultans sign over the port."
+    },
+    {
+      "year": 1888,
+      "title": "French Somaliland",
+      "text": "France sets up the colony. Djibouti town becomes its capital in 1892."
+    },
+    {
+      "year": 1917,
+      "title": "Railway to Addis Ababa",
+      "text": "The line ties the port to Ethiopia."
+    },
+    {
       "year": 1967,
-      "title": "A change of name",
-      "text": "French Somaliland is renamed the French Territory of the Afars and the Issas."
+      "title": "A disputed vote",
+      "text": "The colony stays with France and is renamed the French Territory of the Afars and the Issas."
     },
     {
       "year": 1977,
       "title": "Independence",
-      "text": "Djibouti becomes independent on 27 June 1977."
+      "text": "Djibouti becomes independent on 27 June."
     },
     {
-      "year": 2000,
-      "title": "Power-sharing agreement",
-      "text": "An agreement ends the armed conflict that began in the early 1990s."
+      "year": 1991,
+      "title": "Civil war",
+      "text": "Afar rebels fight the government. The main group signs a deal in 1994 and the rest follow later."
+    },
+    {
+      "year": 1999,
+      "title": "Guelleh elected",
+      "text": "He replaces Aptidon, the first president."
+    },
+    {
+      "year": 2017,
+      "title": "Chinese base opens",
+      "text": "It is China's first military base abroad."
+    },
+    {
+      "year": 2026,
+      "title": "Guelleh wins again",
+      "text": "The age limit for presidents was removed so that he could stand."
     }
   ],
-  "sources": [
+  "facts": [
     {
-      "title": "Djibouti",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Djibouti"
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Moussa Ali, 2,021 m"
+        },
+        {
+          "label": "Land",
+          "value": "Coastal plain and plateau separated by central mountains"
+        },
+        {
+          "label": "Climate",
+          "value": "Desert; torrid, dry"
+        },
+        {
+          "label": "Coast",
+          "value": "314 km"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Potential geothermal power, gold, clay, granite, limestone, marble, salt, diatomite, gypsum, pumice, petroleum"
+        }
+      ]
     },
     {
-      "title": "History of Djibouti",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Djibouti"
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Somali 60%, Afar 35%, other 5% (mostly Yemeni Arab, also French, Ethiopian, and Italian)"
+        },
+        {
+          "label": "Religions",
+          "value": "Sunni Muslim 94% (nearly all Djiboutians), other 6% (mainly foreign-born residents, Shia Muslim, Christian, Hindu, Jewish, Baha'i, and atheist)"
+        },
+        {
+          "label": "Median age",
+          "value": "26.7 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "65.9 years (2024)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "78.6% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Djibouti (capital) 600,000 (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Vegetables, beans, milk, beef, camel milk, lemons/limes, goat meat, lamb/mutton, tomatoes, beef offal (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Construction, agricultural processing, shipping"
+        },
+        {
+          "label": "Main exports",
+          "value": "Raw sugar, seed oils, cars, palm oil, rice (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "65% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "65% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "The country name derives from the capital city of Djibouti"
+        },
+        {
+          "label": "The capital's name",
+          "value": "The name is said to derive from the Afar word gabouri, meaning \"plate,\" in reference to a palm-fiber plate used for ceremonial purposes"
+        },
+        {
+          "label": "National day",
+          "value": "Independence Day, 27 June (1977)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"Jabuuti\" (Djibouti)"
+        },
+        {
+          "label": "National symbol",
+          "value": "Red star"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 0,
+    "sites": []
+  },
+  "sources": [
+    {
+      "title": "Djibouti country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-13231761"
+    },
+    {
+      "title": "Djibouti, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/dj.json"
+    },
+    {
+      "title": "Culture of Djibouti",
+      "publisher": "Countries and Their Cultures",
+      "url": "https://www.everyculture.com/Cr-Ga/Djibouti.html"
+    },
+    {
+      "title": "Elections in Africa, January to June 2026",
+      "publisher": "Amani Africa",
+      "url": "https://amaniafrica-et.org/consideration-of-the-half-year-report-of-the-chairperson-of-the-au-commission-on-elections-in-africa-for-the-period-january-june-2026/"
     }
   ]
 }

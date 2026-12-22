@@ -5,46 +5,217 @@
   "officialName": "Republic of Namibia",
   "region": "Southern Africa",
   "capital": "Windhoek",
-  "areaKm2": 825615,
-  "population": 3022401,
-  "populationNote": "2023 census",
-  "languages": "English",
+  "areaKm2": 824292,
+  "population": 2852777,
+  "populationNote": "2025 estimate",
+  "languages": "Oshiwambo languages 49.7%, Nama/Damara 11%, Kavango languages 10.4%, Afrikaans 9.4%, Herero languages 9.2%, Zambezi languages 4.9%, English (official) 2.3%, other African languages 1.5%, other European languages 0.7%, other 1% (2016)",
   "currency": "Namibian dollar",
   "independenceDate": "1990-03-21",
   "independenceFrom": "South Africa",
-  "summary": "San, Khoi, Damara and Nama people have lived here since very early times, and Bantu-speaking groups arrived around the 14th century. Germany took the territory in 1884. Between 1904 and 1908 its troops killed most of the Herero and about half of the Nama. South Africa ruled after the First World War.",
+  "summary": "Namibia is a large, dry country with very few people, named after the Namib desert on its coast. Germany carried out a genocide against the Herero and Nama here between 1904 and 1908. It broke free of South African rule in 1990.",
+  "sections": [
+    {
+      "heading": "Before colonial rule",
+      "text": "San, Damara and Nama people have lived here since very early times, and the rock engravings at Twyfelfontein are thousands of years old. Bantu-speaking groups such as the Ovambo and Herero arrived from about the 14th century. Oorlam groups crossed the Orange river from the Cape in the 18th and 19th centuries."
+    },
+    {
+      "heading": "German and South African rule",
+      "text": "Germany claimed the territory in 1884. When the Herero and then the Nama rose up in 1904, German troops drove families into the desert and into camps. About 65,000 Herero and 10,000 Nama died. South Africa took over in 1915 and later brought in apartheid. SWAPO was formed in 1960 and started its armed struggle in 1966."
+    },
+    {
+      "heading": "Since independence",
+      "text": "A deal in 1988 linked South Africa's withdrawal to the departure of Cuban troops from Angola. Namibia became independent on 21 March 1990 with Sam Nujoma as president. Walvis Bay, the main port, was handed over in 1994. Germany formally called the killings a genocide in 2021. Netumbo Nandi-Ndaitwah was elected in November 2024 as the country's first woman president. Large oil finds offshore could change the economy."
+    },
+    {
+      "heading": "Languages and peoples",
+      "text": "English is the only official language, chosen at independence, though few people speak it at home. Oshiwambo is the most common home language, and Khoekhoe is known for its click sounds. Every year Ovambo communities hold the marula fruit festival, Oshituthi shomagongo. Himba families in the north-west still herd cattle and goats, and the women cover their skin with red ochre and butterfat."
+    }
+  ],
   "events": [
     {
+      "year": 1300,
+      "title": "Bantu-speaking arrivals",
+      "text": "Farmers and herders move in from the north during the 14th century."
+    },
+    {
+      "year": 1488,
+      "title": "Bartolomeu Dias",
+      "text": "The Portuguese sailor lands on the coast."
+    },
+    {
       "year": 1884,
-      "title": "German South West Africa",
-      "text": "Germany declares a colony."
+      "title": "German colony",
+      "text": "Germany claims South West Africa."
     },
     {
       "year": 1904,
-      "title": "Genocide of the Herero and Nama",
-      "text": "German forces wage a campaign of killing that lasts until 1908."
+      "title": "Genocide",
+      "text": "German forces kill most of the Herero and about half of the Nama by 1908."
+    },
+    {
+      "year": 1915,
+      "title": "South African rule",
+      "text": "South Africa defeats the Germans and stays for 75 years."
     },
     {
       "year": 1966,
-      "title": "Liberation war",
-      "text": "SWAPO starts its armed struggle against South African rule."
+      "title": "War of independence",
+      "text": "SWAPO begins fighting South African rule."
+    },
+    {
+      "year": 1968,
+      "title": "The name Namibia",
+      "text": "The United Nations adopts it."
     },
     {
       "year": 1990,
       "title": "Independence",
-      "text": "Namibia becomes independent on 21 March 1990."
-    }
-  ],
-  "sources": [
-    {
-      "title": "Namibia",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Namibia"
+      "text": "Namibia becomes independent on 21 March."
     },
     {
-      "title": "History of Namibia",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Namibia"
+      "year": 1994,
+      "title": "Walvis Bay",
+      "text": "South Africa hands over the port."
+    },
+    {
+      "year": 2024,
+      "title": "First woman president elected",
+      "text": "Netumbo Nandi-Ndaitwah wins, and takes office the next March."
+    }
+  ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Konigstein on Brandberg, 2,573 m"
+        },
+        {
+          "label": "Land",
+          "value": "Mostly high plateau; Namib Desert along coast; Kalahari Desert in east"
+        },
+        {
+          "label": "Climate",
+          "value": "Desert; hot, dry; rainfall sparse and erratic"
+        },
+        {
+          "label": "Coast",
+          "value": "1,572 km"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Diamonds, copper, uranium, gold, silver, lead, tin, lithium, cadmium, tungsten, zinc, salt, hydropower, fish"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Ovambo 50%, Kavangos 9%, Herero 7%, Damara 7%, mixed European and African ancestry 6.5%, European 6%, Nama 5%, Caprivian 4%, San 3%, Baster 2%, Tswana 0.5%"
+        },
+        {
+          "label": "Religions",
+          "value": "Christian 97.5%, other 0.6% (includes Muslim, Baha'i, Jewish, Buddhist), unaffiliated 1.9% (2020)"
+        },
+        {
+          "label": "Median age",
+          "value": "23.1 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "65.9 years (2024)"
+        },
+        {
+          "label": "People who can read",
+          "value": "87.6% (2023)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "54.9% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Windhoek (capital) 477,000 (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Root vegetables, milk, maize, beef, grapes, onions, wheat, fruits, pulses, vegetables (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Mining, tourism, fishing, agriculture"
+        },
+        {
+          "label": "Main exports",
+          "value": "Gold, diamonds, radioactive chemicals, fish, refined petroleum (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "56.2% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "64% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "Named for the coastal Namib Desert; the word namib comes from the local Nama language and means \"an area where there is nothing\""
+        },
+        {
+          "label": "The capital's name",
+          "value": "The name is an Afrikaans word meaning \"windy corner;\" a local Khoikhoin chief first used the name in the 19th century and may have derived it from the name of his childhood South African village of Winterhoek"
+        },
+        {
+          "label": "National day",
+          "value": "Independence Day, 21 March (1990)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"Namibia, Land of the Brave\""
+        },
+        {
+          "label": "National symbol",
+          "value": "Oryx (antelope)"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 2,
+    "sites": [
+      {
+        "name": "Twyfelfontein or /Ui-//aes",
+        "kind": "cultural"
+      },
+      {
+        "name": "Namib Sand Sea",
+        "kind": "natural"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Namibia country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-13890726"
+    },
+    {
+      "title": "Namibia, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/wa.json"
     }
   ]
 }

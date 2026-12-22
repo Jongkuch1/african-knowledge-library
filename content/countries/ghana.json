@@ -5,51 +5,232 @@
   "officialName": "Republic of Ghana",
   "region": "Western Africa",
   "capital": "Accra",
-  "areaKm2": 239567,
-  "population": 35039451,
+  "areaKm2": 238533,
+  "population": 35336133,
   "populationNote": "2025 estimate",
-  "languages": "English",
+  "languages": "Asante 16%, Ewe 14%, Fante 11.6%, Boron (Brong) 4.9%, Dagomba 4.4%, Dangme 4.2%, Dagarte (Dagaba) 3.9%, Kokomba 3.5%, Akyem 3.2%, Ga 3.1%, other 31.2% (2010)",
   "currency": "Cedi",
   "independenceDate": "1957-03-06",
   "independenceFrom": "United Kingdom",
-  "summary": "Bonoman in the south and Dagbon in the north were among the earliest kingdoms here. The Asante Empire later became the strongest of the Akan states. Europeans competed for the coast from the 15th century, first for gold and then for enslaved people. Ghana took its name from the older Ghana Empire, which was further north.",
+  "summary": "Ghana was the first country south of the Sahara to break free of colonial rule in the wave after the Second World War. Gold made its old kingdoms rich and gave the colony its name, the Gold Coast. Today it is known for steady elections, cocoa and gold.",
+  "sections": [
+    {
+      "heading": "Before colonial rule",
+      "text": "The Akan state of Bono was trading gold by the 12th century. Dagbon grew strong in the north. Osei Tutu built up the Asante kingdom around 1700, and with a well-trained army it ruled most of the area for two centuries from Kumasi. Portuguese traders built a castle at Elmina in 1482. In the 1500s and 1600s captives passed gold as the main export."
+    },
+    {
+      "heading": "British rule and independence",
+      "text": "Britain set up its Gold Coast colony in 1821 and fought a string of wars with Asante. The last, in 1900, was led on the Asante side by Yaa Asantewaa. In 1948 police shot dead three war veterans at a march in Accra, and the riots that followed pushed independence forward. Kwame Nkrumah led the country to freedom on 6 March 1957."
+    },
+    {
+      "heading": "Since independence",
+      "text": "Nkrumah backed freedom movements across the continent, but he also made himself president for life of a one-party state. The army removed him in 1966. Jerry Rawlings took power in 1981 and brought in a new constitution in 1992. Since then the presidency has passed peacefully between the two main parties several times. A deep debt crisis struck in 2022, and John Mahama returned as president in January 2025."
+    },
+    {
+      "heading": "Food, craft and festivals",
+      "text": "Fufu, pounded from plantain or cassava and yam, is eaten with soup in the south, and maize dishes are popular around Accra. At the Akan odwira festival new yams are shown to the chief before anyone eats them. Carvers cut stools from a single log, with shapes that stand for proverbs. Kente cloth, woven in narrow strips by Asante and Ewe weavers, is now on UNESCO's heritage list."
+    }
+  ],
   "events": [
     {
+      "year": 1100,
+      "title": "Bono and the gold trade",
+      "text": "Akan states grow rich on gold from about the 12th century."
+    },
+    {
       "year": 1482,
-      "title": "Elmina Castle",
-      "text": "The Portuguese build a fort at Elmina, later a place where captives were held."
+      "title": "Portuguese at Elmina",
+      "text": "They build the first of many European forts on this coast."
     },
     {
       "year": 1701,
-      "title": "Rise of Asante",
-      "text": "Asante defeats Denkyira under Osei Tutu."
+      "title": "Asante wins its freedom",
+      "text": "Osei Tutu's army defeats its former overlord, and the kingdom expands."
+    },
+    {
+      "year": 1821,
+      "title": "British Gold Coast",
+      "text": "Britain takes over the trading forts."
+    },
+    {
+      "year": 1874,
+      "title": "Kumasi is burned",
+      "text": "British troops sack the Asante capital."
     },
     {
       "year": 1900,
-      "title": "War of the Golden Stool",
-      "text": "Yaa Asantewaa leads Asante against the British."
+      "title": "Yaa Asantewaa's war",
+      "text": "Asante rises for the last time, and Britain annexes the kingdom."
+    },
+    {
+      "year": 1948,
+      "title": "Accra riots",
+      "text": "Police kill three veterans who were marching for their pay."
     },
     {
       "year": 1957,
       "title": "Independence",
-      "text": "The Gold Coast becomes Ghana on 6 March 1957. It is a republic from 1 July 1960."
+      "text": "Ghana becomes independent on 6 March."
+    },
+    {
+      "year": 1966,
+      "title": "Nkrumah overthrown",
+      "text": "The army takes power while he is abroad."
+    },
+    {
+      "year": 1981,
+      "title": "Rawlings takes power",
+      "text": "Flight Lieutenant Jerry Rawlings rules for almost twenty years."
+    },
+    {
+      "year": 1992,
+      "title": "New constitution",
+      "text": "Multi-party elections come back."
+    },
+    {
+      "year": 2010,
+      "title": "Oil production starts",
+      "text": "Ghana begins pumping oil offshore."
     }
   ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Mount Afadjato, 885 m"
+        },
+        {
+          "label": "Land",
+          "value": "Mostly low plains with dissected plateau in south-central area"
+        },
+        {
+          "label": "Climate",
+          "value": "Tropical; warm and comparatively dry along southeast coast; hot and humid in southwest; hot and dry in north"
+        },
+        {
+          "label": "Coast",
+          "value": "539 km"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Gold, timber, industrial diamonds, bauxite, manganese, fish, rubber, hydropower, petroleum, silver, salt, limestone"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Akan 45.7%, Mole-Dagbani 18.5%, Ewe 12.8%, Ga-Dangme 7.1%, Gurma 6.4%, Guan 3.2%, Grusi 2.7%, Mande 2%, other 1.6% (2021)"
+        },
+        {
+          "label": "Religions",
+          "value": "Christian 71.3% (Pentecostal/Charismatic 31.6%, Protestant 17.4%, Catholic 10%, other 12.3%), Muslim 19.9%, traditionalist 3.2%, other 4.5%, none 1.1% (2021)"
+        },
+        {
+          "label": "Median age",
+          "value": "21.6 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "70.1 years (2024)"
+        },
+        {
+          "label": "People who can read",
+          "value": "76.5% (2021)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "59.2% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Kumasi 3.768 million, Accra (capital) 2.660 million, Sekondi Takoradi 1.078 million (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Cassava, yams, plantains, maize, oil palm fruit, taro, rice, oranges, pineapples, cocoa beans (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Mining, lumbering, light manufacturing, aluminum smelting, food processing, cement, small commercial ship building, petroleum"
+        },
+        {
+          "label": "Main exports",
+          "value": "Gold, crude petroleum, cocoa beans, manganese ore, cocoa paste (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "85.1% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "70% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "Named for a local chieftain who ruled a large part of the region prior to the 13th century, even though his territory was northwest of modern-day Ghana; the former name, Gold Coast, came from the gold that Portuguese explorers discovered in the region in the late 15th century"
+        },
+        {
+          "label": "The capital's name",
+          "value": "The name derives from the Akan word nkran, meaning \"ant,\" and may refer to the nickname local forest dwellers gave to the Nigerian peoples who settled in the area in the 16th century"
+        },
+        {
+          "label": "National day",
+          "value": "Independence Day, 6 March (1957)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"God Bless Our Homeland Ghana\""
+        },
+        {
+          "label": "National symbol",
+          "value": "Black star, golden eagle"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 2,
+    "sites": [
+      {
+        "name": "Forts and Castles, Volta, Greater Accra, Central and Western Regions",
+        "kind": "cultural"
+      },
+      {
+        "name": "Asante Traditional Buildings",
+        "kind": "cultural"
+      }
+    ]
+  },
   "sources": [
     {
-      "title": "Ghana",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Ghana"
+      "title": "Ghana country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-13433790"
     },
     {
-      "title": "History of Ghana",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Ghana"
+      "title": "Ghana, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/gh.json"
     },
     {
-      "publisher": "Wikipedia",
-      "title": "Asante Empire",
-      "url": "https://en.wikipedia.org/wiki/Ashanti_Empire"
+      "title": "Culture of Ghana",
+      "publisher": "Countries and Their Cultures",
+      "url": "https://www.everyculture.com/Ge-It/Ghana.html"
     }
   ]
 }

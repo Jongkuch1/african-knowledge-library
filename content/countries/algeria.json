@@ -5,46 +5,238 @@
   "officialName": "People's Democratic Republic of Algeria",
   "region": "Northern Africa",
   "capital": "Algiers",
-  "areaKm2": 2381741,
-  "population": 47400000,
+  "areaKm2": 2381740,
+  "population": 47735685,
   "populationNote": "2025 estimate",
-  "languages": "Arabic, Amazigh",
+  "languages": "Arabic (official), French (lingua franca), Tamazight (official) (dialects include Kabyle (Taqbaylit), Shawiya (Tacawit), Mzab, Tuareg (Tamahaq))",
   "currency": "Algerian dinar",
   "independenceDate": "1962-07-05",
   "independenceFrom": "France",
-  "summary": "Amazigh societies shaped Algeria first, and the Numidian kingdom was one of the earliest large states in the region. Phoenician, Roman, Vandal and Byzantine powers followed on the coast. Islam and Arab settlement spread from the 7th century. France invaded in 1830, and independence came only after a long war.",
+  "summary": "Algeria is the largest country in Africa by area, and most of it is Sahara. Nearly everyone lives in the green, hilly north along the Mediterranean. Amazigh (Berber) kingdoms, Arab dynasties, the Ottomans and the French all ruled here before a long war ended in independence in 1962.",
+  "sections": [
+    {
+      "heading": "Before colonial rule",
+      "text": "The Amazigh are the earliest people known in the region. Phoenician and Carthaginian traders settled the coast, and in the 2nd century BC the Amazigh kingdom of Numidia rose inland. Rome, the Vandals and the Byzantines followed. After the Arab conquest, Amazigh Muslim dynasties such as the Zirids, the Almohads and the Zayyanids of Tlemcen ruled for centuries. Algiers joined the Ottoman Empire in 1519 and lived largely on its own terms after that."
+    },
+    {
+      "heading": "French rule and the war of independence",
+      "text": "France captured Algiers in 1830 and spent much of the century conquering the south, with many atrocities along the way. The National Liberation Front (FLN) was founded in 1954 and led an eight-year war. How many people died is still argued over. French historians put the figure at about 400,000 Algerians, while Algeria says it was more than a million."
+    },
+    {
+      "heading": "Since independence",
+      "text": "The FLN ran the country as a single party until protests in 1988 forced a change. When the Islamic Salvation Front looked set to win the election of 1991, the army stopped the vote, and the violence that followed killed more than 100,000 people. Abdelaziz Bouteflika was president from 1999 until mass protests pushed him out in April 2019. Abdelmadjid Tebboune was elected that December."
+    },
+    {
+      "heading": "Food, craft and writing",
+      "text": "Couscous is the national dish, served with lamb or chicken, vegetables and gravy. In Arabic it is called ta'am, which simply means food. Craftspeople make knotted wool carpets, baskets, pottery, silver jewellery and brassware. Kateb Yacine wrote plays in French, others write in Arabic or Tamazight, and Algerian films often come back to the war and to colonial rule."
+    }
+  ],
   "events": [
     {
-      "year": -202,
-      "title": "Numidia is united",
-      "text": "The Numidian kingdom takes shape in what is now northern Algeria."
+      "year": -146,
+      "title": "Rome destroys Carthage",
+      "text": "The Amazigh kingdoms of Numidia and Mauretania come to the front in the same century."
+    },
+    {
+      "year": 24,
+      "title": "Under Rome",
+      "text": "The Amazigh kingdoms are absorbed into the Roman Empire."
+    },
+    {
+      "year": 1235,
+      "title": "The Zayyanids of Tlemcen",
+      "text": "An Amazigh dynasty rules from Tlemcen in the north-west until the 1550s."
+    },
+    {
+      "year": 1519,
+      "title": "Algiers joins the Ottoman Empire",
+      "text": "Leaders of the city ask the sultan for protection after a Spanish attack, and Hayreddin Barbarossa becomes governor."
     },
     {
       "year": 1830,
-      "title": "French rule begins",
-      "text": "France invades and starts more than 130 years of colonial rule. Abdelkader leads an emirate against it from 1832."
+      "title": "France takes Algiers",
+      "text": "The conquest of the rest of the country goes on for decades. France annexes Algeria in 1848."
     },
     {
       "year": 1954,
       "title": "War of independence",
-      "text": "The war starts on 1 November 1954. Fighting ends with the ceasefire of 19 March 1962."
+      "text": "The FLN is founded and takes up arms against French rule."
     },
     {
       "year": 1962,
       "title": "Independence",
-      "text": "Algeria becomes independent on 5 July 1962."
-    }
-  ],
-  "sources": [
-    {
-      "title": "Algeria",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Algeria"
+      "text": "Algeria becomes independent after eight years of war."
     },
     {
-      "title": "History of Algeria",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Algeria"
+      "year": 1988,
+      "title": "Protests end one-party rule",
+      "text": "Unrest leads the government to allow other parties."
+    },
+    {
+      "year": 1992,
+      "title": "Civil conflict",
+      "text": "The army has halted an election that Islamists were about to win. More than 100,000 people die in the years that follow."
+    },
+    {
+      "year": 2019,
+      "title": "Bouteflika steps down",
+      "text": "Mass protests against a fifth term force the president to resign."
+    }
+  ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Tahat, 2,908 m"
+        },
+        {
+          "label": "Land",
+          "value": "Mostly high plateau and desert; Atlas Mountains in the far north and Hoggar Mountains in the south; narrow, discontinuous coastal plain"
+        },
+        {
+          "label": "Climate",
+          "value": "Arid to semiarid; mild, wet winters with hot, dry summers along coast; drier with cold winters and hot summers on high plateau; sirocco is a hot, dust/sand-laden wind especially common in summer"
+        },
+        {
+          "label": "Coast",
+          "value": "998 km"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Petroleum, natural gas, iron ore, phosphates, uranium, lead, zinc"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Arab-Amazigh 99%, European less than 1%"
+        },
+        {
+          "label": "Religions",
+          "value": "Muslim (official; predominantly Sunni) 99%, other (includes Christian, Jewish, Ahmadi Muslim, Shia Muslim, Ibadi Muslim) <1% (2012)"
+        },
+        {
+          "label": "Median age",
+          "value": "29.3 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "77.9 years (2024)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "75.3% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Algiers (capital) 2.902 million, Oran 936,000 (2022)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Potatoes, watermelons, wheat, milk, onions, tomatoes, vegetables, oranges, dates, barley (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Petroleum, natural gas, light industries, mining, electrical, petrochemical, food processing"
+        },
+        {
+          "label": "Main exports",
+          "value": "Natural gas, crude petroleum, refined petroleum, fertilizers, iron bars (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "100% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "77% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "The country name derives from the capital city of Algiers"
+        },
+        {
+          "label": "The capital's name",
+          "value": "Name derives from the Arabic al-jazair, meaning \"the islands,\" and refers to the four islands formerly off the coast of the capital but joined to the mainland since 1525"
+        },
+        {
+          "label": "National day",
+          "value": "Independence Day, 5 July (1962); Revolution Day, 1 November (1954)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"Kassaman\" (We Pledge)"
+        },
+        {
+          "label": "National symbol",
+          "value": "Five-pointed star between the extended horns of a crescent moon; fennec fox"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 7,
+    "sites": [
+      {
+        "name": "Beni Hammad Fort",
+        "kind": "cultural"
+      },
+      {
+        "name": "Djémila",
+        "kind": "cultural"
+      },
+      {
+        "name": "Casbah of Algiers",
+        "kind": "cultural"
+      },
+      {
+        "name": "M'zab Valley",
+        "kind": "cultural"
+      },
+      {
+        "name": "Tassili n'Ajjer",
+        "kind": "mixed"
+      },
+      {
+        "name": "Timgad",
+        "kind": "cultural"
+      },
+      {
+        "name": "Tipasa",
+        "kind": "cultural"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Algeria country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-14118852"
+    },
+    {
+      "title": "Algeria, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/ag.json"
+    },
+    {
+      "title": "Culture of Algeria",
+      "publisher": "Countries and Their Cultures",
+      "url": "https://www.everyculture.com/A-Bo/Algeria.html"
     }
   ]
 }

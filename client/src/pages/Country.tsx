@@ -1,3 +1,4 @@
+import { Fragment } from 'react';
 import { Link, useParams } from 'react-router';
 import type { Country as CountryData, Kind } from '../../../shared/types.ts';
 import { useApi } from '../api.ts';
@@ -37,6 +38,7 @@ export default function Country() {
             </div>
             <AfricaMap highlight={c} />
           </div>
+          {c.sections.map((s) => <section key={s.heading} className="reading"><h2>{s.heading}</h2><p>{s.text}</p></section>)}
           <section>
             <h2>Key dates</h2>
             <ol className="dates">
@@ -45,6 +47,24 @@ export default function Country() {
               ))}
             </ol>
           </section>
+          {c.facts.length > 0 && (
+            <section>
+              <h2>{c.name} in detail</h2>
+              {c.facts.map((g) => (
+                <div key={g.title} className="fact-group">
+                  <h3>{g.title}</h3>
+                  <dl className="facts">{g.items.map((f) => <Fragment key={f.label}><dt>{f.label}</dt><dd>{f.value}</dd></Fragment>)}</dl>
+                </div>
+              ))}
+              <p className="small">Figures are from the last edition of The World Factbook, with the year each one is for.</p>
+            </section>
+          )}
+          {c.heritage.sites.length > 0 && (
+            <section>
+              <h2>World Heritage sites</h2>
+              <ul className="sites">{c.heritage.sites.map((s) => <li key={s.name}>{s.name} <span className="small">{s.kind}</span></li>)}</ul>
+            </section>
+          )}
           {SECTIONS.map(([kind, title]) => {
             const entries = c.entries.filter((e) => e.kind === kind);
             return entries.length > 0 && <section key={kind}><h2>{title}</h2><EntryList entries={entries} heading="h3" /></section>;

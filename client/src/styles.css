@@ -115,6 +115,10 @@ legend { font-weight: 700; padding: 0; }
 .facts dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
 .sources ol { padding-left: 1.4rem; margin-top: 0.75rem; }
 .sources li { overflow-wrap: anywhere; padding-block: 0.15rem; }
+.fact-group { max-width: 58rem; margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+.fact-group .facts { margin-top: 0.75rem; grid-template-columns: 13rem 1fr; }
+.sites { margin: 1rem 0 0; padding-left: 1.2rem; max-width: 58rem; columns: 24rem 2; column-gap: 3rem; }
+.sites li { margin-bottom: 0.4rem; break-inside: avoid; }
 .report { margin-top: 2.5rem; max-width: 36rem; }
 .report summary { cursor: pointer; color: var(--indigo); }
 .report form { margin-top: 1rem; }
@@ -224,7 +228,7 @@ legend { font-weight: 700; padding: 0; }
   .countries, .country-top { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; }
   .map-box { position: static; }
   .country-top .map { max-width: 16rem; }
-  .facts { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .facts, .fact-group .facts { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .facts dd { margin-bottom: 0.6rem; }
 }
 @media (prefers-reduced-motion: reduce) {

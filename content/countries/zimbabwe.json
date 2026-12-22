@@ -6,45 +6,258 @@
   "region": "Southern Africa",
   "capital": "Harare",
   "areaKm2": 390757,
-  "population": 15178957,
-  "populationNote": "2022 census",
-  "languages": "16 official languages including Shona, Ndebele and English",
+  "population": 17472752,
+  "populationNote": "2025 estimate",
+  "languages": "Shona (official, most widely spoken) 80.9%, Ndebele (official, second most widely spoken) 11.5%, English (official, traditionally used for official business) 0.3%, 13 minority languages (official; includes Chewa, Chibarwe, Kalanga, Koisan, Nambya, Ndau, Shangani, sign language, Sotho, Tonga, Tswana, Venda, and Xhosa) 7%, other 0.3% (2022)",
   "currency": "Zimbabwe Gold",
   "independenceDate": "1980-04-18",
   "independenceFrom": "United Kingdom",
-  "summary": "The country is named after Great Zimbabwe, a stone city that Shona ancestors started building in the 11th century. The Mutapa, Rozvi and Ndebele states came after it. Cecil Rhodes' company occupied the land in 1890. A white minority government declared independence on its own in 1965, and a long war followed.",
+  "summary": "Zimbabwe takes its name from Great Zimbabwe, a stone city that was the centre of a gold-trading kingdom. White settlers ran the country as Rhodesia until 1980. Shona and Ndebele are the most spoken of its 16 official languages.",
+  "sections": [
+    {
+      "heading": "Before colonial rule",
+      "text": "San hunters left paintings on rocks all over the country. Farming people came in the first centuries AD, and Shona-speaking societies grew from about the 9th century. The kingdom of Zimbabwe flourished from about 1220 to 1450. The Mutapa state in the north and the Rozvi in the south-west followed, and the Rozvi drove the Portuguese off the plateau. In the 1830s the Ndebele under Mzilikazi settled around Bulawayo."
+    },
+    {
+      "heading": "Conquest and settler rule",
+      "text": "Agents of Cecil Rhodes got the Ndebele king Lobengula to sign a paper on mining in 1888. He later said he had been tricked. Rhodes's company sent settlers in 1890 and defeated the Ndebele in 1893. Shona and Ndebele people rose together in 1896 and 1897. The spirit medium Nehanda was hanged for her part in it. A law of 1930 kept the best land for white people. In 1965 Ian Smith's government declared independence alone to keep white rule."
+    },
+    {
+      "heading": "Since independence",
+      "text": "After a long guerrilla war Zimbabwe became independent on 18 April 1980 under Robert Mugabe. In the 1980s soldiers killed thousands of people in Matabeleland, mostly Ndebele civilians, in what is called Gukurahundi. From 2000 white-owned farms were seized, often with violence, and the economy fell apart. By 2008 prices were doubling within days. The army pushed Mugabe out in November 2017, and Emmerson Mnangagwa took over. A change to the constitution in 2026 gave him two more years."
+    },
+    {
+      "heading": "Writing, music and stone",
+      "text": "Tsitsi Dangarembga, Dambudzo Marechera and Yvonne Vera are among the best known novelists. The mbira, an instrument of metal keys plucked with thumbs and finger, is played at ceremonies to call on the ancestors, and Thomas Mapfumo put its patterns on electric guitars. Sculptors work in serpentine and other local stone. Sadza, a thick maize porridge, comes with greens or meat."
+    }
+  ],
   "events": [
     {
-      "year": 1100,
+      "year": 1220,
       "title": "Great Zimbabwe",
-      "text": "Large-scale building in stone gets under way in the 11th century and continues until the 15th."
+      "text": "A kingdom builds in stone and trades gold with the coast."
+    },
+    {
+      "year": 1450,
+      "title": "Mutapa",
+      "text": "Power moves north to a new state."
+    },
+    {
+      "year": 1838,
+      "title": "The Ndebele settle",
+      "text": "Mzilikazi's people make a kingdom in the south-west."
+    },
+    {
+      "year": 1888,
+      "title": "Rudd Concession",
+      "text": "Lobengula signs a mining paper that is used to take the country."
+    },
+    {
+      "year": 1890,
+      "title": "Settlers arrive",
+      "text": "Rhodes's company raises its flag at what is now Harare."
     },
     {
       "year": 1896,
       "title": "First Chimurenga",
-      "text": "Ndebele and Shona communities rise against company rule."
+      "text": "Ndebele and Shona people rise against company rule."
+    },
+    {
+      "year": 1930,
+      "title": "Land Apportionment Act",
+      "text": "The law divides land by race and favours white settlers."
     },
     {
       "year": 1965,
-      "title": "Unilateral declaration",
-      "text": "Ian Smith's government declares independence to avoid majority rule."
+      "title": "Rhodesia breaks away",
+      "text": "Ian Smith declares independence without Britain's consent."
     },
     {
       "year": 1980,
       "title": "Independence",
-      "text": "Zimbabwe's independence is recognised on 18 April 1980."
-    }
-  ],
-  "sources": [
-    {
-      "title": "Zimbabwe",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Zimbabwe"
+      "text": "Zimbabwe is born on 18 April."
     },
     {
-      "title": "History of Zimbabwe",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Zimbabwe"
+      "year": 1983,
+      "title": "Gukurahundi",
+      "text": "Soldiers begin killing civilians in Matabeleland."
+    },
+    {
+      "year": 2000,
+      "title": "Farms are seized",
+      "text": "Land is taken from white farmers, many of them by force."
+    },
+    {
+      "year": 2008,
+      "title": "Prices out of control",
+      "text": "The currency becomes almost worthless."
+    },
+    {
+      "year": 2017,
+      "title": "Mugabe falls",
+      "text": "He resigns after 37 years in power."
+    },
+    {
+      "year": 2026,
+      "title": "Constitution changed",
+      "text": "Parliament adds two years to the president's term and ends the direct election of presidents."
+    }
+  ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Inyangani, 2,592 m"
+        },
+        {
+          "label": "Land",
+          "value": "Mostly high plateau with higher central plateau (high veld); mountains in east"
+        },
+        {
+          "label": "Climate",
+          "value": "Tropical; moderated by altitude; rainy season (November to March)"
+        },
+        {
+          "label": "Coast",
+          "value": "None. The country is landlocked"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Coal, chromium ore, asbestos, gold, nickel, copper, iron ore, vanadium, lithium, tin, platinum group metals"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "African 99.6% (predominantly Shona; Ndebele is the second largest ethnic group), other (includes Caucasian, Asiatic, mixed race) 0.4% (2022)"
+        },
+        {
+          "label": "Religions",
+          "value": "Apostolic Sect 40.3%, Pentecostal 17%, Protestant 13.8%, other Christian 7.8%, Roman Catholic 6.4%, African traditionalist 5%, other 1.5% (includes Muslim, Jewish, Hindu), none 8.3% (2022)"
+        },
+        {
+          "label": "Median age",
+          "value": "21.3 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "67.2 years (2024)"
+        },
+        {
+          "label": "People who can read",
+          "value": "93.2% (2019)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "32.5% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Harare (capital) 1.578 million (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Sugarcane, beef, maize, cabbages, potatoes, tomatoes, milk, onions, bananas, wheat (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Mining (coal, gold, platinum, copper, nickel, tin, diamonds, clay, numerous metallic and nonmetallic ores), steel, wood products, cement, chemicals, fertilizer, clothing and footwear, foodstuffs, beverages"
+        },
+        {
+          "label": "Main exports",
+          "value": "Gold, tobacco, nickel, minerals, diamonds (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "50.1% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "38% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "Takes its name from the Kingdom of Zimbabwe (13th-15th century) and its capital of Great Zimbabwe, which was built of stone; the name Zimbabwe comes from the Bantu phrase zimba we bahwe, meaning \"houses of stones;\" the former name, Rhodesia, was derived from the name of British colonial administrator Cecil Rhodes"
+        },
+        {
+          "label": "The capital's name",
+          "value": "Named after a village of Harare at the site of the present capital; the village name derived from a Shona chieftain, NE-Harawa, whose name meant \"he who does not sleep\""
+        },
+        {
+          "label": "National day",
+          "value": "Independence Day, 18 April (1980)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"Kalibusiswe Ilizwe leZimbabwe\" [Ndebele] \"Simudzai Mureza WeZimbabwe\" [Shona] (Blessed Be the Land of Zimbabwe)"
+        },
+        {
+          "label": "National symbol",
+          "value": "Zimbabwe bird symbol, African fish eagle, flame lily"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 5,
+    "sites": [
+      {
+        "name": "Mana Pools National Park, Sapi, and Chewore Safari Areas",
+        "kind": "natural"
+      },
+      {
+        "name": "Great Zimbabwe National Monument",
+        "kind": "cultural"
+      },
+      {
+        "name": "Khami Ruins National Monument",
+        "kind": "cultural"
+      },
+      {
+        "name": "Mosi-oa-Tunya/Victoria Falls",
+        "kind": "natural"
+      },
+      {
+        "name": "Matobo Hills",
+        "kind": "cultural"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Zimbabwe country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-14113249"
+    },
+    {
+      "title": "Zimbabwe, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/zi.json"
+    },
+    {
+      "title": "Culture of Zimbabwe",
+      "publisher": "Countries and Their Cultures",
+      "url": "https://web.archive.org/web/20221130162139/https:/www.everyculture.com/To-Z/Zimbabwe.html"
+    },
+    {
+      "title": "Afrique : grandes recompositions politiques de 2026",
+      "publisher": "African Press Agency",
+      "url": "https://fr.apanews.net/ouest/afrique-les-grandes-recompositions-politiques-de-2026/"
     }
   ]
 }

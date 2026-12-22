@@ -5,41 +5,238 @@
   "officialName": "Republic of Zambia",
   "region": "Southern Africa",
   "capital": "Lusaka",
-  "areaKm2": 752617,
-  "population": 20216029,
-  "populationNote": "2023 estimate",
-  "languages": "English, with Bemba, Nyanja, Tonga, Lozi and others",
+  "areaKm2": 752618,
+  "population": 22021971,
+  "populationNote": "2025 estimate",
+  "languages": "Bemba 33.4%, Nyanja 14.7%, Tonga 11.4%, Lozi 5.5%, Chewa 4.5%, Nsenga 2.9%, Tumbuka 2.5%, Lunda (North Western) 1.9%, Kaonde 1.8%, Lala 1.8%, Lamba 1.8%, English (official) 1.7%, Luvale 1.5%, Mambwe 1.3%, Namwanga 1.2%, Lenje 1.1%, Bisa 1%, other 9.7%, unspecified 0.2% (2010)",
   "currency": "Zambian kwacha",
   "independenceDate": "1964-10-24",
   "independenceFrom": "United Kingdom",
-  "summary": "Khoisan peoples lived here first, before Bantu-speaking groups spread across the region. Later states included the Lozi, Bemba and Lunda kingdoms. Britain formed Northern Rhodesia in 1911, and copper mining changed the north of the country. Kenneth Kaunda led Zambia at independence.",
+  "summary": "Zambia is a high, wide country named after the Zambezi, with Victoria Falls on its southern border. It has more than 70 ethnic groups and has never had a civil war. Copper has paid for much of its modern life, for better and worse.",
+  "sections": [
+    {
+      "heading": "Before colonial rule",
+      "text": "People have lived here for a very long time. At Kalambo Falls archaeologists found wooden logs cut to fit together that are nearly 500,000 years old. Farmers who spoke Bantu languages came from about AD 300. Between the 16th and 19th centuries groups from the Luba and Lunda kingdoms in the Congo founded states such as those of the Bemba and of Mwata Kazembe. The Lozi built a kingdom on the flood plain of the upper Zambezi."
+    },
+    {
+      "heading": "Colonial rule and independence",
+      "text": "Cecil Rhodes's British South Africa Company got mineral rights from local rulers from 1890, and the area became Northern Rhodesia in 1911. Britain took over in 1924. Large copper mines opened soon after, and African miners struck over pay and taxes in 1935 and 1940. A federation with Southern Rhodesia and Nyasaland, set up in 1953, was hated by most Africans. Independence came on 24 October 1964."
+    },
+    {
+      "heading": "Since independence",
+      "text": "Kenneth Kaunda was president for 27 years, most of them under one party, and gave shelter to freedom movements from nearby countries. China helped build the railway to Dar es Salaam in the 1970s. Falling copper prices brought debt and shortages. Kaunda lost the 1991 election and accepted the result. The country failed to pay its foreign debt in 2020, and Hakainde Hichilema won the election the next year. He won again in August 2026."
+    },
+    {
+      "heading": "Food, ceremony and work",
+      "text": "Nshima, a stiff maize porridge, is eaten by hand with a relish of vegetables, beans, fish or meat. At the Kuomboka in the west, the Lozi king moves from the flood plain to higher ground on a great black and white barge. In the Makishi masquerade, masked dancers mark the end of a boys' initiation. Bemba, Nyanja, Tonga and Lozi are among the main languages, with English for schools and offices."
+    }
+  ],
   "events": [
     {
-      "year": 1911,
-      "title": "Northern Rhodesia",
-      "text": "Two British territories are joined."
+      "year": 300,
+      "title": "Farmers arrive",
+      "text": "Bantu-speaking people bring iron tools and crops."
+    },
+    {
+      "year": 1700,
+      "title": "Lunda and Luba states",
+      "text": "Groups from the Congo found kingdoms in the north."
+    },
+    {
+      "year": 1855,
+      "title": "Livingstone at the falls",
+      "text": "Local people already call them Mosi-oa-Tunya, the smoke that thunders."
+    },
+    {
+      "year": 1890,
+      "title": "Company rule begins",
+      "text": "The Lozi king Lewanika signs an agreement with Rhodes's company."
+    },
+    {
+      "year": 1924,
+      "title": "British government takes over",
+      "text": "Company rule ends."
+    },
+    {
+      "year": 1935,
+      "title": "Copperbelt strike",
+      "text": "African miners protest against a rise in tax."
+    },
+    {
+      "year": 1953,
+      "title": "The federation",
+      "text": "Northern Rhodesia is joined with two neighbours. It ends in 1963."
     },
     {
       "year": 1964,
       "title": "Independence",
-      "text": "Zambia becomes independent on 24 October 1964."
+      "text": "Zambia becomes independent on 24 October."
+    },
+    {
+      "year": 1972,
+      "title": "One party",
+      "text": "Kaunda bans the opposition."
+    },
+    {
+      "year": 1975,
+      "title": "Railway to the sea",
+      "text": "The line to Dar es Salaam opens for traffic."
     },
     {
       "year": 1991,
-      "title": "Multi-party elections",
-      "text": "Kenneth Kaunda loses the election and steps down."
-    }
-  ],
-  "sources": [
-    {
-      "title": "Zambia",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Zambia"
+      "title": "Power changes hands",
+      "text": "Frederick Chiluba wins the first free election in years."
     },
     {
-      "title": "History of Zambia",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Zambia"
+      "year": 2021,
+      "title": "Hakainde Hichilema elected",
+      "text": "The opposition leader wins on his sixth try."
+    },
+    {
+      "year": 2026,
+      "title": "Hichilema elected again",
+      "text": "He wins the August election in the first round."
+    }
+  ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Mafinga Central, 2,330 m"
+        },
+        {
+          "label": "Land",
+          "value": "Mostly high plateau with some hills and mountains"
+        },
+        {
+          "label": "Climate",
+          "value": "Tropical; modified by altitude; rainy season (October to April)"
+        },
+        {
+          "label": "Coast",
+          "value": "None. The country is landlocked"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Copper, cobalt, zinc, lead, coal, emeralds, gold, silver, uranium, hydropower"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Bemba 21%, Tonga 13.6%, Chewa 7.4%, Lozi 5.7%, Nsenga 5.3%, Tumbuka 4.4%, Ngoni 4%, Lala 3.1%, Kaonde 2.9%, Namwanga 2.8%, Lunda (north Western) 2.6%, Mambwe 2.5%, Luvale 2.2%, Lamba 2.1%, Ushi 1.9%, Lenje 1.6%, Bisa 1.6%, Mbunda 1.2%, other 13.8%, unspecified 0.4% (2010)"
+        },
+        {
+          "label": "Religions",
+          "value": "Protestant 75.3%, Roman Catholic 20.2%, other 2.7% (includes Muslim, Buddhist, Hindu, and Baha'i), none 1.8% (2010)"
+        },
+        {
+          "label": "Median age",
+          "value": "19 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "66.9 years (2024)"
+        },
+        {
+          "label": "People who can read",
+          "value": "71.1% (2018)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "46.3% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Lusaka (capital) 3.181 million, Kitwe 763,000 (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Sugarcane, cassava, maize, soybeans, milk, vegetables, wheat, groundnuts, sweet potatoes, beef (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Copper mining and processing, emerald mining, construction, foodstuffs, beverages, chemicals, textiles, fertilizer, horticulture"
+        },
+        {
+          "label": "Main exports",
+          "value": "Raw copper, refined copper, gold, precious stones, electricity (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "47.8% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "33% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "Name is derived from the Zambezi River, which flows through the western part of the country and forms the southern border with Zimbabwe"
+        },
+        {
+          "label": "The capital's name",
+          "value": "Named after a village with a headman (chief) called Lusaakas"
+        },
+        {
+          "label": "National day",
+          "value": "Independence Day, 24 October (1964)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"Lumbanyeni Zambia\" (Stand and Sing of Zambia, Proud and Free)"
+        },
+        {
+          "label": "National symbol",
+          "value": "African fish eagle"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 1,
+    "sites": [
+      {
+        "name": "Mosi-oa-Tunya/Victoria Falls",
+        "kind": "natural"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Zambia country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-14112449"
+    },
+    {
+      "title": "Zambia, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/za.json"
+    },
+    {
+      "title": "Culture of Zambia",
+      "publisher": "Countries and Their Cultures",
+      "url": "https://www.everyculture.com/To-Z/Zambia.html"
+    },
+    {
+      "title": "Zambia's Hichilema re-elected president as main rival in hiding over alleged threats",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/articles/c5y6j4jl03xo"
     }
   ]
 }

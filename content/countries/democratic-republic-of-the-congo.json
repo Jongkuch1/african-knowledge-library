@@ -5,46 +5,249 @@
   "officialName": "Democratic Republic of the Congo",
   "region": "Central Africa",
   "capital": "Kinshasa",
-  "areaKm2": 2345409,
-  "population": 116452000,
-  "populationNote": "2026 estimate",
-  "languages": "French, Kikongo, Lingala, Swahili, Tshiluba",
+  "areaKm2": 2344858,
+  "population": 119038825,
+  "populationNote": "2025 estimate",
+  "languages": "French (official), Lingala (a trade language), Kingwana (a dialect of Kiswahili or Swahili), Kikongo, Tshiluba",
   "currency": "Congolese franc",
   "independenceDate": "1960-06-30",
   "independenceFrom": "Belgium",
-  "summary": "Central African foragers lived here around 90,000 years ago. The Kongo, Luba and Lunda states later governed large areas. King Leopold II of Belgium held the territory as his own property from 1885, and the forced labour of that time killed huge numbers of people. More than 200 languages are spoken in the country today.",
+  "summary": "The Democratic Republic of the Congo is the second largest country in Africa and holds most of the Congo Basin rainforest. More than 200 ethnic groups live here. Its past includes the kingdoms of Kongo, Luba and Lunda, the horrors of King Leopold's rule, and wars that still go on in the east.",
+  "sections": [
+    {
+      "heading": "Before colonial rule",
+      "text": "Bantu-speaking and other peoples moved into the basin over many centuries. The Kingdom of Kongo ruled around the river mouth from the 14th century, while Luba and Lunda grew strong in the south and east from the 16th and 17th. European ships bought captives on the coast through Kongo middlemen."
+    },
+    {
+      "heading": "Leopold's Congo and Belgian rule",
+      "text": "In 1885 Belgium's King Leopold II won recognition of the Congo as his private property. His forces made people collect rubber under terrible violence, and millions died from killing, overwork and disease. Outrage abroad forced him to hand the territory to the Belgian state in 1908. Independence came on 30 June 1960."
+    },
+    {
+      "heading": "Since independence",
+      "text": "Within weeks the army mutinied and Katanga tried to break away. The first prime minister, Patrice Lumumba, was murdered in January 1961. Mobutu Sese Seko took over in 1965 and named the country Zaire in 1971. A rebellion backed by Rwanda and Uganda ended his rule in 1997. The war of 1998 to 2003 drew in several neighbours, and estimates of the dead run from under one million to more than five. Félix Tshisekedi became president in 2019. M23 rebels captured Goma in early 2025. Congo and Rwanda signed an agreement in Washington that December, but the fighting has not stopped."
+    },
+    {
+      "heading": "Languages, music and food",
+      "text": "It isn't unusual for someone here to speak four languages or more. French is official, with Swahili, Lingala, Kikongo and Tshiluba used across regions. Most popular music is sung in Lingala, and Congolese rumba is on UNESCO's heritage list together with that of Congo-Brazzaville. Cassava, eaten as a stiff paste or as leaves cooked in palm oil, is on most tables."
+    }
+  ],
   "events": [
+    {
+      "year": 1300,
+      "title": "Kingdom of Kongo",
+      "text": "Kongo rules the lands around the river mouth."
+    },
+    {
+      "year": 1500,
+      "title": "Luba and Lunda",
+      "text": "Two large kingdoms grow in the south from the 16th century on."
+    },
     {
       "year": 1885,
       "title": "Congo Free State",
-      "text": "Leopold II of Belgium takes the territory as his private possession."
+      "text": "King Leopold II rules the Congo as his own property, and millions die under forced labour."
     },
     {
       "year": 1908,
       "title": "Belgian Congo",
-      "text": "The Belgian state takes over from Leopold."
+      "text": "Belgium takes the territory over from its king."
     },
     {
       "year": 1960,
       "title": "Independence",
-      "text": "The country becomes independent on 30 June 1960, with Patrice Lumumba as prime minister."
+      "text": "The Congo becomes independent on 30 June, with Patrice Lumumba as prime minister."
     },
     {
-      "year": 1971,
-      "title": "Zaire",
-      "text": "The country is called Zaire from 27 October 1971 until 1997."
+      "year": 1961,
+      "title": "Lumumba is murdered",
+      "text": "He is killed in Katanga after being removed from office."
+    },
+    {
+      "year": 1965,
+      "title": "Mobutu takes power",
+      "text": "He rules until 1997 and renames the country Zaire in 1971."
+    },
+    {
+      "year": 1997,
+      "title": "Mobutu falls",
+      "text": "Laurent Kabila takes Kinshasa, and the country takes its present name."
+    },
+    {
+      "year": 1998,
+      "title": "The second war",
+      "text": "Several neighbouring armies fight on Congolese soil until 2003."
+    },
+    {
+      "year": 2006,
+      "title": "First free elections in four decades",
+      "text": "Joseph Kabila wins the presidency."
+    },
+    {
+      "year": 2025,
+      "title": "Goma captured",
+      "text": "M23 rebels take the largest city in the east."
+    },
+    {
+      "year": 2025,
+      "title": "Washington Accords",
+      "text": "Congo and Rwanda sign an agreement in December. Fighting goes on."
     }
   ],
-  "sources": [
+  "facts": [
     {
-      "title": "Democratic Republic of the Congo",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo"
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Pic Marguerite on Mont Ngaliema (Mount Stanley), 5,110 m"
+        },
+        {
+          "label": "Land",
+          "value": "Vast central basin is a low-lying plateau; mountains in east"
+        },
+        {
+          "label": "Climate",
+          "value": "Tropical; hot and humid in equatorial river basin; cooler and drier in southern highlands; cooler and wetter in eastern highlands; north of Equator, wet season (April to October), dry season (December to February); south of Equator, wet season (November to March), dry season (April to October)"
+        },
+        {
+          "label": "Coast",
+          "value": "37 km"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Cobalt, copper, niobium, tantalum, petroleum, industrial and gem diamonds, gold, silver, zinc, manganese, tin, uranium, coal, hydropower, timber"
+        }
+      ]
     },
     {
-      "title": "History of Democratic Republic of the Congo",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Democratic_Republic_of_the_Congo"
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "More than 200 African ethnic groups of which the majority are Bantu; the four largest groups, Mongo, Luba, Kongo (all Bantu), and the Mangbetu-Azande (Hamitic), make up about 45% of the population"
+        },
+        {
+          "label": "Religions",
+          "value": "Christian 93/1% (Roman Catholic 29.9%, Protestant 26.7%, other Christian 36.5%), Kimbanguist 2.8%, Muslim 1.3%, other (includes syncretic sects and indigenous beliefs) 1.2%, none 1.3%, unspecified 0.2% (2014)"
+        },
+        {
+          "label": "Median age",
+          "value": "16.9 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "62.6 years (2024)"
+        },
+        {
+          "label": "People who can read",
+          "value": "73.6% (2018)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "47.4% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Kinshasa (capital) 16.316 million, Mbuji-Mayi 2.892 million, Lubumbashi 2.812 million, Kananga 1.664 million, Kisangani 1.423 million, Bukavu 1.249 million (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Cassava, plantains, sugarcane, maize, oil palm fruit, rice, root vegetables, bananas, sweet potatoes, groundnuts (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Mining (copper, cobalt, gold, diamonds, coltan, zinc, tin, tungsten), mineral processing, consumer products (textiles, plastics, footwear, cigarettes), metal products, processed foods and beverages, timber, cement, commercial ship repair"
+        },
+        {
+          "label": "Main exports",
+          "value": "Refined copper, cobalt, copper ore, raw copper, crude petroleum (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "21.5% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "31% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "Named for the Congo River, most of which lies within the Drc; the river name derives from Kongo, a Bantu kingdom in the area"
+        },
+        {
+          "label": "The capital's name",
+          "value": "Founded as a trading post in 1881 and named Leopoldville in honour of King Leopold II of the Belgians; in 1966, Leopoldville was renamed Kinshasa, a Bantu name of unknown meaning"
+        },
+        {
+          "label": "National day",
+          "value": "Independence Day, 30 June (1960)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"Debout Congolaise\" (Arise, Congolese)"
+        },
+        {
+          "label": "National symbol",
+          "value": "Leopard"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 5,
+    "sites": [
+      {
+        "name": "Garamba National Park",
+        "kind": "natural"
+      },
+      {
+        "name": "Kahuzi-Biega National Park",
+        "kind": "natural"
+      },
+      {
+        "name": "Okapi Wildlife Reserve",
+        "kind": "natural"
+      },
+      {
+        "name": "Salonga National Park",
+        "kind": "natural"
+      },
+      {
+        "name": "Virunga National Park",
+        "kind": "natural"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Democratic Republic of the Congo country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-13283212"
+    },
+    {
+      "title": "Democratic Republic of the Congo, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/cg.json"
+    },
+    {
+      "title": "Culture of Democratic Republic of the Congo",
+      "publisher": "Countries and Their Cultures",
+      "url": "https://www.everyculture.com/Bo-Co/Democratic-Republic-of-the-Congo.html"
+    },
+    {
+      "title": "Talking While Fighting: An Expanding Rebel Coalition",
+      "publisher": "Africa Center for Strategic Studies",
+      "url": "https://africacenter.org/spotlight/expanding-rebel-coalition-congo/"
     }
   ]
 }

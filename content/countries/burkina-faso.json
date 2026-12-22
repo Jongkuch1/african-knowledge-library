@@ -5,46 +5,235 @@
   "officialName": "Burkina Faso",
   "region": "Western Africa",
   "capital": "Ouagadougou",
-  "areaKm2": 274223,
-  "population": 22489126,
-  "populationNote": "2023 estimate",
-  "languages": "Mooré, Dyula, Fula, Bissa",
+  "areaKm2": 274200,
+  "population": 23490300,
+  "populationNote": "2025 estimate",
+  "languages": "Mossi 52.9%, Fula 7.8%, Gourmantche 6.8%, Dyula 5.7%, Bissa 3.3%, Gurunsi 3.2%, French (official) 2.2%, Bwamu 2%, Dagara 2%, San 1.7%, Marka 1.6%, Bobo 1.5%, Senufo 1.5%, Lobi 1.2%, other 6.6% (2019)",
   "currency": "West African CFA franc",
   "independenceDate": "1960-08-05",
   "independenceFrom": "France",
-  "summary": "The Mossi settled here between the 11th and 13th centuries and built kingdoms such as Ouagadougou, Tenkodogo and Yatenga. France colonised the area in 1896. The country was called Upper Volta until 1984, when Thomas Sankara's government gave it its present name.",
+  "summary": "Burkina Faso lies in the dry heart of West Africa, with no coast. The Mossi kingdoms ruled much of it for centuries. It got its present name in 1984, and since 2016 it has faced attacks by armed jihadist groups that have driven more than two million people from their homes.",
+  "sections": [
+    {
+      "heading": "Before colonial rule",
+      "text": "Farming settlements go back to at least 3600 BC, and people here were smelting iron by about 800 BC. The old furnaces are now a World Heritage site. Mossi and Gurma horsemen founded kingdoms from around the 11th century onward. Ouagadougou and Yatenga were the strongest, and the Mossi stayed independent until the French arrived."
+    },
+    {
+      "heading": "French rule and independence",
+      "text": "France took Ouagadougou in 1896, and a treaty with Britain in 1898 fixed the borders. As Upper Volta, the colony became independent on 5 August 1960."
+    },
+    {
+      "heading": "Since independence",
+      "text": "Coups marked the first decades. Thomas Sankara came to power in 1983 and gave the country its new name the next year. He was killed in 1987 and Blaise Compaoré ruled for 27 years, until protests in 2014 drove him out. Roch Marc Christian Kaboré was elected in 2015. The army took over twice in 2022, and Captain Ibrahim Traoré has led since September of that year. In 2026 it dissolved all political parties."
+    },
+    {
+      "heading": "Food, craft and the stage",
+      "text": "Tô, a stiff paste of millet or maize, comes with a sauce of baobab or sorrel leaves, often with shea butter or groundnut. Griots keep family and royal histories by heart. Carvers make masks, and metalworkers cast bronze by the lost-wax method. Bobo-Dioulasso holds a National Culture Week, and Koudougou has a well-known theatre festival."
+    }
+  ],
   "events": [
     {
+      "year": -800,
+      "title": "Iron smelting",
+      "text": "People in the area are making iron by about this time."
+    },
+    {
+      "year": 1000,
+      "title": "Mossi kingdoms",
+      "text": "From around the 11th century the Mossi begin to dominate the upper Volta basin."
+    },
+    {
       "year": 1896,
-      "title": "French colonisation",
-      "text": "The Mossi heartland is taken into French West Africa."
+      "title": "French conquest",
+      "text": "France takes the Mossi lands as a protectorate."
+    },
+    {
+      "year": 1898,
+      "title": "Borders agreed",
+      "text": "France and Britain settle the frontier with today's Ghana."
     },
     {
       "year": 1960,
       "title": "Independence",
-      "text": "Upper Volta becomes independent on 5 August 1960, with Maurice Yaméogo as president."
+      "text": "Upper Volta becomes independent on 5 August."
     },
     {
       "year": 1984,
-      "title": "Upper Volta becomes Burkina Faso",
-      "text": "The government of Thomas Sankara changes the country's name."
+      "title": "Burkina Faso",
+      "text": "Upper Volta changes its name."
+    },
+    {
+      "year": 1987,
+      "title": "Compaoré takes power",
+      "text": "He deposes the president and stays for 27 years."
+    },
+    {
+      "year": 2014,
+      "title": "Protests end his rule",
+      "text": "Compaoré resigns after trying to lift the limit on terms."
     },
     {
       "year": 2022,
       "title": "Two coups in one year",
-      "text": "The army takes power in January and again in September 2022."
-    }
-  ],
-  "sources": [
-    {
-      "title": "Burkina Faso",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Burkina_Faso"
+      "text": "The army seizes power in January and again in September."
     },
     {
-      "title": "History of Burkina Faso",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Burkina_Faso"
+      "year": 2026,
+      "title": "Political parties dissolved",
+      "text": "The military government ends all parties and passes a Charter of the Revolution."
+    }
+  ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Tena Kourou, 749 m"
+        },
+        {
+          "label": "Land",
+          "value": "Mostly flat to dissected, undulating plains; hills in the west and southeast; occupies an extensive plateau with savanna that is grassy in the north and gradually gives way to sparse forests in the south"
+        },
+        {
+          "label": "Climate",
+          "value": "Three climate zones including a hot tropical savanna with a short rainy season in the southern half, a tropical hot semi-arid steppe climate typical of the Sahel region in the northern half, and small area of hot desert in the very north of the country bordering the Sahara Desert"
+        },
+        {
+          "label": "Coast",
+          "value": "None. The country is landlocked"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Gold, manganese, zinc, limestone, marble, phosphates, pumice, salt"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Mossi 53.7%, Fulani (Peuhl) 6.8%, Gurunsi 5.9%, Bissa 5.4%, Gurma 5.2%, Bobo 3.4%, Senufo 2.2%, Bissa 1.5%, Lobi 1.5%, Tuareg/Bella 0.1%, other 12.8%, foreign 0.7% (2021)"
+        },
+        {
+          "label": "Religions",
+          "value": "Muslim 63.8%, Roman Catholic 20.1%, Animiste 9%, Protestant 6.2%, other 0.2%, none 0.7% (2019)"
+        },
+        {
+          "label": "Median age",
+          "value": "19 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "64.2 years (2024)"
+        },
+        {
+          "label": "People who can read",
+          "value": "41.4% (2023)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "32.5% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Ouagadougou (capital) 3.204 million, Bobo-Dioulasso 1.129 million (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Maize, sorghum, fruits, vegetables, millet, cowpeas, cotton, groundnuts, sugarcane, rice (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Cotton lint, beverages, agricultural processing, soap, cigarettes, textiles, gold"
+        },
+        {
+          "label": "Main exports",
+          "value": "Gold, cotton, oil seeds, coconuts/brazil nuts/cashews, cement (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "19.5% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "17% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "Name translates as \"Land of the Worthy Men,\" from the Dyula words burkina, or \"worthy,\" and faso, which means \"land\" or literally \"father village,\" from fa, or \"father,\" and so, or \"village\""
+        },
+        {
+          "label": "The capital's name",
+          "value": "Ouagadougou is a Francophone spelling of the native name \"Wogodogo,\" which may come from the personal name \"Waga\" or \"Woga\" and the Dyula word \"dugu,\" meaning \"village\""
+        },
+        {
+          "label": "National day",
+          "value": "Republic Day, 11 December (1958)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"Le Ditanye\" (Anthem of Victory)"
+        },
+        {
+          "label": "National symbol",
+          "value": "White stallion"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 4,
+    "sites": [
+      {
+        "name": "Ruins of Loropéni",
+        "kind": "cultural"
+      },
+      {
+        "name": "Ancient Ferrous Metallurgy Sites of Burkina Faso",
+        "kind": "cultural"
+      },
+      {
+        "name": "W-Arly-Pendjari Complex",
+        "kind": "natural"
+      },
+      {
+        "name": "Royal Court of Tiébélé",
+        "kind": "cultural"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Burkina Faso country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-13072774"
+    },
+    {
+      "title": "Burkina Faso, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/uv.json"
+    },
+    {
+      "title": "Culture of Burkina Faso",
+      "publisher": "Countries and Their Cultures",
+      "url": "https://www.everyculture.com/Bo-Co/Burkina-Faso.html"
+    },
+    {
+      "title": "Afrique : grandes recompositions politiques de 2026",
+      "publisher": "African Press Agency",
+      "url": "https://fr.apanews.net/ouest/afrique-les-grandes-recompositions-politiques-de-2026/"
     }
   ]
 }

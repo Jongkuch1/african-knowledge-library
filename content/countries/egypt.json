@@ -5,46 +5,276 @@
   "officialName": "Arab Republic of Egypt",
   "region": "Northern Africa",
   "capital": "Cairo",
-  "areaKm2": 1010408,
-  "population": 120101175,
-  "populationNote": "2026 estimate",
-  "languages": "Arabic",
+  "areaKm2": 1001450,
+  "population": 112870457,
+  "populationNote": "2025 estimate",
+  "languages": "Arabic (official); English and French widely understood",
   "currency": "Egyptian pound",
   "independenceDate": "1922-02-28",
   "independenceFrom": "United Kingdom",
-  "summary": "Egypt can trace its history along the Nile back to between the 6th and 4th millennia BCE. Ancient Egypt had some of the earliest writing, large-scale farming and central government. After nearly three thousand years of pharaohs it came under foreign rulers. It was an early centre of Christianity, and Islam spread from the 7th century.",
-  "events": [
+  "summary": "Egypt grew along the Nile, whose yearly flood made farming possible in the middle of a desert. A single kingdom had formed by about 3150 BC. Today it is the largest Arab country by population, and nearly everyone still lives beside the river or in its delta.",
+  "sections": [
     {
-      "year": -3100,
-      "title": "Upper and Lower Egypt are united",
-      "text": "The first dynasty begins around this date."
+      "heading": "Ancient Egypt",
+      "text": "Upper and Lower Egypt were joined under one king by about 3150 BC. The Old Kingdom built the pyramids, among them the step pyramid of Djoser and the great ones at Giza. In the New Kingdom, from about 1550 to 1070 BC, rulers such as Hatshepsut, Thutmose III and Ramesses II held power from Nubia to the Levant. Persia conquered the country in 525 BC and Alexander the Great in 332 BC. The Ptolemies ruled until Cleopatra's defeat by Rome."
     },
     {
-      "year": 641,
+      "heading": "Christian, Muslim and Ottoman Egypt",
+      "text": "Egypt was a largely Christian land for several centuries, and its Coptic Church is one of the oldest. Arab armies conquered it between 639 and 642, bringing Islam and the Arabic language. The Mamluks, who began as slave soldiers, took over in 1250 and stopped the Mongols ten years later. The Ottomans came in 1517. Muhammad Ali started a new ruling family in 1805."
+    },
+    {
+      "heading": "Canal, British rule and republic",
+      "text": "The Suez Canal opened in 1869 and left the country deep in debt. Britain took control in 1882. A national uprising in 1919 led to partial independence in 1922. Army officers overthrew the king in 1952, and Gamal Abdel Nasser took the canal into Egyptian hands in 1956. Britain, France and Israel attacked, then had to withdraw. The Aswan High Dam was finished about 1970."
+    },
+    {
+      "heading": "Egypt today",
+      "text": "Huge protests in January 2011 ended the thirty-year rule of Hosni Mubarak. Mohamed Morsi of the Muslim Brotherhood won the election of 2012, and the army removed him a year later. Abdel Fattah el-Sisi, a former defence minister, has been president since 2014. Reporters Without Borders ranks the country among those that jail the most journalists."
+    },
+    {
+      "heading": "Food, film and writing",
+      "text": "Bread is on the table at every meal, and in villages women still bake it in mud ovens. At Eid al-Adha families that can afford it sacrifice a ram and share the meat with the poor. Egyptian films and television are watched across the Arab world. Naguib Mahfouz, who set many of his novels in the lanes of old Cairo, won the Nobel Prize in Literature in 1988."
+    }
+  ],
+  "events": [
+    {
+      "year": -3150,
+      "title": "One kingdom",
+      "text": "Egypt is united under its first dynasty."
+    },
+    {
+      "year": -2600,
+      "title": "Pyramids",
+      "text": "Old Kingdom rulers build at Saqqara and Giza."
+    },
+    {
+      "year": -1550,
+      "title": "New Kingdom",
+      "text": "Egypt becomes a great power, with rule reaching into Nubia and the Levant."
+    },
+    {
+      "year": -332,
+      "title": "Alexander the Great",
+      "text": "Egypt passes from Persian to Greek rule. The Ptolemies follow."
+    },
+    {
+      "year": -30,
+      "title": "Roman Egypt",
+      "text": "Cleopatra's kingdom falls to Rome."
+    },
+    {
+      "year": 639,
       "title": "Arab conquest",
-      "text": "Egypt passes from Byzantine to Arab rule around this time."
+      "text": "Muslim armies enter Egypt and complete the conquest by 642."
+    },
+    {
+      "year": 1250,
+      "title": "The Mamluks",
+      "text": "A military class takes power in Cairo."
+    },
+    {
+      "year": 1517,
+      "title": "Ottoman rule",
+      "text": "Egypt becomes part of the Ottoman Empire."
+    },
+    {
+      "year": 1805,
+      "title": "Muhammad Ali",
+      "text": "He founds a dynasty that lasts until 1952."
+    },
+    {
+      "year": 1869,
+      "title": "Suez Canal opens",
+      "text": "Ships can now pass between the Mediterranean and the Red Sea."
+    },
+    {
+      "year": 1882,
+      "title": "British control",
+      "text": "British troops defeat the Egyptian army."
     },
     {
       "year": 1922,
-      "title": "Independence declared",
-      "text": "Britain recognises Egypt as independent on 28 February 1922 but keeps troops there."
+      "title": "Independence",
+      "text": "Britain gives up its protectorate but keeps much influence."
     },
     {
       "year": 1952,
-      "title": "Revolution",
-      "text": "Army officers overthrow the king on 23 July 1952. The republic is declared in June 1953."
-    }
-  ],
-  "sources": [
-    {
-      "title": "Egypt",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Egypt"
+      "title": "The Free Officers",
+      "text": "Army officers end the monarchy."
     },
     {
-      "title": "History of Egypt",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Egypt"
+      "year": 1956,
+      "title": "Suez crisis",
+      "text": "Nasser nationalises the canal and holds on to it after an invasion."
+    },
+    {
+      "year": 2011,
+      "title": "Mubarak falls",
+      "text": "Mass protests end thirty years of rule."
+    },
+    {
+      "year": 2013,
+      "title": "The army removes Morsi",
+      "text": "Egypt's elected president is forced out after protests."
+    }
+  ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Mount Catherine, 2,629 m"
+        },
+        {
+          "label": "Land",
+          "value": "Vast desert plateau interrupted by Nile valley and delta"
+        },
+        {
+          "label": "Climate",
+          "value": "Desert; hot, dry summers with moderate winters"
+        },
+        {
+          "label": "Coast",
+          "value": "2,450 km"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Petroleum, natural gas, iron ore, phosphates, manganese, limestone, gypsum, talc, asbestos, lead, rare earth elements, zinc"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Egyptian 99.7%, other 0.3% (2006)"
+        },
+        {
+          "label": "Religions",
+          "value": "Muslim (predominantly Sunni) 90%, Christian (majority Coptic Orthodox, other Christians include Armenian Apostolic, Catholic, Maronite, Orthodox, and Anglican) 10%"
+        },
+        {
+          "label": "Median age",
+          "value": "24.6 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "75 years (2024)"
+        },
+        {
+          "label": "People who can read",
+          "value": "79.5% (2022)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "43.1% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Cairo (capital) 22.183 million, Alexandria 5.588 million, Bur Sa'id 778,000 (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Sugarcane, sugar beets, wheat, maize, potatoes, tomatoes, rice, milk, onions, oranges (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Textiles, food processing, tourism, chemicals, pharmaceuticals, hydrocarbons, construction, cement, metals, light manufactures"
+        },
+        {
+          "label": "Main exports",
+          "value": "Refined petroleum, natural gas, fertilizers, garments, crude petroleum (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "100% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "73% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "The English name Egypt derives from the ancient Greek name for the country, \"Aguptos,\" and the ancient Roman name, \"Aegyptus,\" with the Greek form coming from the words aia gupos, or \"land of the vulture;\" the Arabic name for the country, Misr, can be traced to the Assyrian word misir, meaning \"fort\""
+        },
+        {
+          "label": "The capital's name",
+          "value": "The ancient Egyptian name of the original city was Khere-ohe or Kheri-aha; the modern city's name may also derive from the Arabic al-qahir, meaning \"the victorious;\" this is an Arabic name for the planet Mars, which was in the ascendant on the day in 969 A.D. when construction on the new part of the city began"
+        },
+        {
+          "label": "National day",
+          "value": "Revolution Day, 23 July (1952)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"Bilady, Bilady, Bilady\" (My Homeland, My Homeland, My Homeland)"
+        },
+        {
+          "label": "National symbol",
+          "value": "Golden eagle, white lotus"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 7,
+    "sites": [
+      {
+        "name": "Memphis and its Necropolis",
+        "kind": "cultural"
+      },
+      {
+        "name": "Ancient Thebes with its Necropolis",
+        "kind": "cultural"
+      },
+      {
+        "name": "Nubian Monuments",
+        "kind": "cultural"
+      },
+      {
+        "name": "Saint Catherine Area",
+        "kind": "cultural"
+      },
+      {
+        "name": "Abu Mena",
+        "kind": "cultural"
+      },
+      {
+        "name": "Historic Cairo",
+        "kind": "cultural"
+      },
+      {
+        "name": "Wadi Al-Hitan (Whale Valley)",
+        "kind": "natural"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Egypt country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-13313370"
+    },
+    {
+      "title": "Egypt, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/eg.json"
+    },
+    {
+      "title": "Culture of Egypt",
+      "publisher": "Countries and Their Cultures",
+      "url": "https://www.everyculture.com/Cr-Ga/Egypt.html"
     }
   ]
 }

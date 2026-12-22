@@ -6,45 +6,246 @@
   "region": "Eastern Africa",
   "capital": "Nairobi",
   "areaKm2": 580367,
-  "population": 54227015,
-  "populationNote": "2026 estimate",
-  "languages": "Swahili, English",
+  "population": 55751717,
+  "populationNote": "2025 estimate",
+  "languages": "English (official), Kiswahili (official), numerous indigenous languages",
   "currency": "Kenyan shilling",
   "independenceDate": "1963-12-12",
   "independenceFrom": "United Kingdom",
-  "summary": "Fossils from Koobi Fora near Lake Turkana show that early humans lived here. Cushitic, Nilotic and Bantu-speaking peoples later made their homes in the region, and Swahili towns grew on the coast through Indian Ocean trade. Britain declared a protectorate in 1895. The Mau Mau uprising of the 1950s pushed the country toward independence.",
+  "summary": "Kenya runs from the Indian Ocean coast to the highlands around Mount Kenya and the dry north. Its Rift Valley has given up some of the oldest human tools and bones. Swahili towns traded with Arabia, India and China long before the British came.",
+  "sections": [
+    {
+      "heading": "Before colonial rule",
+      "text": "Stone tools found near Lake Turkana are about 3.3 million years old. Ports such as Mombasa have traded across the Indian Ocean for close to two thousand years. By about the 9th century their mix of African, Arab and Persian families had become known as Swahili, with a language of its own. The Portuguese came in the 1490s and were pushed out by Oman and local allies at the end of the 1600s."
+    },
+    {
+      "heading": "British rule and independence",
+      "text": "Britain declared a protectorate in 1895 and made Kenya a colony in 1920, giving much of the best land to white settlers. The Land and Freedom Army, usually called Mau Mau, began to fight in 1952. Thousands were killed or locked up. In 2013 Britain paid compensation to survivors who had been abused. Independence came on 12 December 1963."
+    },
+    {
+      "heading": "Since independence",
+      "text": "Jomo Kenyatta was president until he died in 1978. Daniel arap Moi followed and ran a one-party state until 1991. A disputed vote in 2007 led to violence that killed more than 1,100 people, and a new constitution in 2010 moved power to 47 counties. William Ruto was elected president in 2022."
+    },
+    {
+      "heading": "Food, craft and writing",
+      "text": "Maize flour cooked stiff as ugali, or mixed with beans and greens, is the everyday food. Goat is roasted for celebrations as nyama choma. Carving in wood and soapstone is well known, and the Mijikenda still care for their sacred kaya forests on the coast. Ngũgĩ wa Thiong'o wrote novels first in English and then in Gikuyu, and argued that African writers should use African languages."
+    }
+  ],
   "events": [
+    {
+      "year": -3300000,
+      "title": "The oldest known stone tools",
+      "text": "Early human relatives make tools near Lake Turkana."
+    },
+    {
+      "year": 800,
+      "title": "Swahili towns",
+      "text": "A coastal culture with its own language takes shape by about the 9th century."
+    },
+    {
+      "year": 1498,
+      "title": "The Portuguese arrive",
+      "text": "Vasco da Gama's ships reach Mombasa and Malindi."
+    },
     {
       "year": 1895,
       "title": "British protectorate",
-      "text": "Britain declares the East Africa Protectorate."
+      "text": "Britain takes control of the territory."
+    },
+    {
+      "year": 1920,
+      "title": "Kenya Colony",
+      "text": "The land becomes a crown colony and is named after its highest mountain."
     },
     {
       "year": 1952,
       "title": "Mau Mau uprising",
-      "text": "The colonial government declares an emergency as fighting over land and freedom spreads."
+      "text": "Britain declares an emergency that lasts until 1960."
     },
     {
       "year": 1963,
       "title": "Independence",
-      "text": "Kenya becomes independent on 12 December 1963 and a republic one year later."
+      "text": "Kenya becomes independent on 12 December."
+    },
+    {
+      "year": 1978,
+      "title": "Moi becomes president",
+      "text": "He rules for 24 years."
+    },
+    {
+      "year": 1998,
+      "title": "Embassy bombing",
+      "text": "Al-Qaeda kills 224 people in Nairobi and Dar es Salaam."
+    },
+    {
+      "year": 2007,
+      "title": "Election violence",
+      "text": "More than 1,100 people die in the weeks after the vote."
     },
     {
       "year": 2010,
       "title": "New constitution",
-      "text": "Kenyans approve a constitution that creates 47 county governments."
+      "text": "Voters approve limits on the president and new county governments."
     }
   ],
-  "sources": [
+  "facts": [
     {
-      "title": "Kenya",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Kenya"
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Mount Kenya, 5,199 m"
+        },
+        {
+          "label": "Land",
+          "value": "Low plains rise to central highlands bisected by Great Rift Valley; fertile plateau in west"
+        },
+        {
+          "label": "Climate",
+          "value": "Varies from tropical along coast to arid in interior"
+        },
+        {
+          "label": "Coast",
+          "value": "536 km"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Limestone, soda ash, salt, gemstones, fluorspar, zinc, diatomite, gypsum, wildlife, hydropower"
+        }
+      ]
     },
     {
-      "title": "History of Kenya",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Kenya"
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Kikuyu 17.1%, Luhya 14.3%, Kalenjin 13.4%, Luo 10.7%, Kamba 9.8%, Somali 5.8%, Kisii 5.7%, Mijikenda 5.2%, Meru 4.2%, Maasai 2.5%, Turkana 2.1%, non-Kenyan 1%, other 8.2% (2019)"
+        },
+        {
+          "label": "Religions",
+          "value": "Christian 85.5% (Protestant 33.4%, Catholic 20.6%, Evangelical 20.4%, African Instituted Churches 7%, other Christian 4.1%), Muslim 10.9%, other 1.8%, none 1.6%, don't know/no answer 0.2% (2019)"
+        },
+        {
+          "label": "Median age",
+          "value": "21.5 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "70.4 years (2024)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "29.5% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Nairobi (capital) 5.325 million, Mombasa 1.440 million (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Sugarcane, milk, maize, bananas, tea, potatoes, cassava, cabbages, camel milk, mangoes/guavas (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Agriculture, transportation, services, manufacturing, construction, telecommunications, tourism, retail"
+        },
+        {
+          "label": "Main exports",
+          "value": "Tea, cut flowers, garments, gold, tropical fruits (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "76% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "35% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "Named for Mount Kenya; the mountain's name may derive from the Kikuyu word kere nyaga, or \"white mountain\""
+        },
+        {
+          "label": "The capital's name",
+          "value": "The name derives from the Maasai expression meaning \"cool waters,\" which was used to refer to a local water hole, Enkare Nairobi"
+        },
+        {
+          "label": "National day",
+          "value": "Jamhuri Day (Independence Day), 12 December (1963)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"Ee Mungu Nguvu Yetu\" (O God of All Creation)"
+        },
+        {
+          "label": "National symbol",
+          "value": "Lion"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 8,
+    "sites": [
+      {
+        "name": "Lake Turkana National Parks",
+        "kind": "natural"
+      },
+      {
+        "name": "Mount Kenya National Park/Natural Forest",
+        "kind": "natural"
+      },
+      {
+        "name": "Lamu Old Town",
+        "kind": "cultural"
+      },
+      {
+        "name": "Sacred Mijikenda Kaya Forests",
+        "kind": "cultural"
+      },
+      {
+        "name": "Fort Jesus, Mombasa",
+        "kind": "cultural"
+      },
+      {
+        "name": "Kenya Lake System in the Great Rift Valley",
+        "kind": "natural"
+      },
+      {
+        "name": "Thimlich Ohinga Archaeological Site",
+        "kind": "cultural"
+      },
+      {
+        "name": "The Historic Town and Archaeological Site of Gedi",
+        "kind": "cultural"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Kenya country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-13681341"
+    },
+    {
+      "title": "Kenya, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/ke.json"
+    },
+    {
+      "title": "Culture of Kenya",
+      "publisher": "Countries and Their Cultures",
+      "url": "https://www.everyculture.com/Ja-Ma/Kenya.html"
     }
   ]
 }

@@ -6,40 +6,207 @@
   "region": "Southern Africa",
   "capital": "Gaborone",
   "areaKm2": 581730,
-  "population": 2359609,
-  "populationNote": "2022 census",
-  "languages": "English, Setswana (national)",
+  "population": 2521534,
+  "populationNote": "2025 estimate",
+  "languages": "Setswana 77.3%, Sekalanga 7.4%, Shekgalagadi 3.4%, English (official) 2.8%, Zezuru/Shona 2%, Sesarwa 1.7%, Sembukushu 1.6%, Ndebele 1%, other 2.8% (2011)",
   "currency": "Pula",
   "independenceDate": "1966-09-30",
   "independenceFrom": "United Kingdom",
-  "summary": "Most Batswana descend from Bantu-speaking peoples who moved into southern Africa in several waves before AD 600. About 70% of the country lies in the Kalahari. Britain declared the Bechuanaland protectorate in 1885. Since independence Botswana has held regular elections without a break.",
+  "summary": "Botswana has held elections without a break since independence in 1966. Diamonds, found a year later, helped turn it into a middle-income country. Much of the land is the Kalahari, and the Okavango river ends here in an inland delta.",
+  "sections": [
+    {
+      "heading": "Before colonial rule",
+      "text": "San people have lived here for thousands of years. Bantu-speaking herders and farmers arrived more than two thousand years ago, and Tswana chiefdoms moved in from the south and east during the 17th and 18th centuries. In the early 1800s wars and migrations across southern Africa broke up many communities. In 1852 Tswana forces stopped Afrikaner settlers from pushing north."
+    },
+    {
+      "heading": "Protectorate and independence",
+      "text": "Britain declared the Bechuanaland protectorate in 1885. Seretse Khama, heir to the Ngwato chieftaincy, was sent into exile by the British in 1950. He came back, founded the party that won the first elections, and became president when the country turned independent on 30 September 1966 under the name Botswana, land of the Tswana."
+    },
+    {
+      "heading": "Since independence",
+      "text": "Diamonds were found at Orapa in 1967, and the money went into roads, schools and clinics. HIV hit the country very hard, and it answered with one of Africa's strongest treatment programmes. San communities have fought in court and in public over being moved off their land in the Kalahari. In 2024 voters removed the Botswana Democratic Party after 58 years in government."
+    },
+    {
+      "heading": "Food, craft and writing",
+      "text": "Porridge made from sorghum or maize is eaten through the day, thin in the morning and thick as bogobe at noon with meat or greens. At weddings and funerals the men cook meat in iron pots until it falls into shreds. Weavers make fine baskets. Praise poetry was a high art in the Tswana chiefdoms, and Bessie Head, who came from South Africa, wrote her best-known novels in Serowe."
+    }
+  ],
   "events": [
+    {
+      "year": 1852,
+      "title": "Tswana forces stop the Boers",
+      "text": "Afrikaner settlers fail to push their land north."
+    },
     {
       "year": 1885,
       "title": "Bechuanaland protectorate",
-      "text": "Britain declares a protectorate over the area."
+      "text": "Britain claims the territory."
+    },
+    {
+      "year": 1950,
+      "title": "Seretse Khama exiled",
+      "text": "The British remove him as chief of the Ngwato."
+    },
+    {
+      "year": 1965,
+      "title": "Prime minister",
+      "text": "Khama's party wins the first general election."
     },
     {
       "year": 1966,
       "title": "Independence",
-      "text": "Bechuanaland becomes the Republic of Botswana on 30 September 1966."
+      "text": "Botswana becomes a republic on 30 September with Seretse Khama as president."
+    },
+    {
+      "year": 1967,
+      "title": "Diamonds at Orapa",
+      "text": "The find changes the economy for good."
+    },
+    {
+      "year": 2008,
+      "title": "Ian Khama becomes president",
+      "text": "The son of the first president serves two terms."
     },
     {
       "year": 2024,
-      "title": "First change of ruling party",
-      "text": "The Umbrella for Democratic Change wins the general election and ends the Botswana Democratic Party's long hold on government."
+      "title": "The ruling party loses",
+      "text": "Voters turn out the Botswana Democratic Party for the first time since independence."
     }
   ],
-  "sources": [
+  "facts": [
     {
-      "title": "Botswana",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Botswana"
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Manyelanong Hill, 1,495 m"
+        },
+        {
+          "label": "Land",
+          "value": "Predominantly flat to gently rolling tableland; Kalahari Desert in southwest"
+        },
+        {
+          "label": "Climate",
+          "value": "Semiarid; warm winters and hot summers"
+        },
+        {
+          "label": "Coast",
+          "value": "None. The country is landlocked"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Diamonds, copper, nickel, salt, soda ash, potash, coal, iron ore, silver"
+        }
+      ]
     },
     {
-      "title": "History of Botswana",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Botswana"
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Tswana (or Setswana) 79%, Kalanga 11%, Basarwa 3%, other, including Kgalagadi and people of European ancestry 7%"
+        },
+        {
+          "label": "Religions",
+          "value": "Christian 79.1%, Badimo 4.1%, other 1.4% (includes Baha'i, Hindu, Muslim, Rastafarian), none 15.2%, unspecified 0.3% (2011)"
+        },
+        {
+          "label": "Median age",
+          "value": "25.8 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "66.4 years (2024)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "72.9% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Gaborone (capital) 269,000 (2018)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Root vegetables, beef, vegetables, sorghum, maize, game meat, milk, watermelons, goat milk, sunflower seeds (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Diamonds, copper, nickel, salt, soda ash, potash, coal, iron ore, silver; beef processing; textiles"
+        },
+        {
+          "label": "Main exports",
+          "value": "Diamonds, copper ore, insulated wire, carbonates, cattle (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "75.9% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "81% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "The name Botswana means \"Land of the Tswana,\" referring to the country's largest ethnic group"
+        },
+        {
+          "label": "The capital's name",
+          "value": "Named after Gaborone (ca. 1825-1931), a chief of the Tlokwa people, whose name means \"it is not unbecoming\""
+        },
+        {
+          "label": "National day",
+          "value": "Independence Day (Botswana Day), 30 September (1966)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"Fatshe leno la rona\" (Our Land)"
+        },
+        {
+          "label": "National symbol",
+          "value": "Zebra"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 2,
+    "sites": [
+      {
+        "name": "Tsodilo Hills",
+        "kind": "cultural"
+      },
+      {
+        "name": "Okavango Delta",
+        "kind": "natural"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Botswana country profile",
+      "publisher": "BBC News",
+      "url": "https://web.archive.org/web/20210415065501/http:/www.bbc.co.uk/news/world-africa-13040376"
+    },
+    {
+      "title": "Botswana, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/bc.json"
+    },
+    {
+      "title": "Culture of Botswana",
+      "publisher": "Countries and Their Cultures",
+      "url": "https://www.everyculture.com/Bo-Co/Botswana.html"
     }
   ]
 }

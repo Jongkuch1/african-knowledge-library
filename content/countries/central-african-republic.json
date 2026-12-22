@@ -6,40 +6,231 @@
   "region": "Central Africa",
   "capital": "Bangui",
   "areaKm2": 622984,
-  "population": 5513282,
-  "populationNote": "2026 estimate",
-  "languages": "Sango, French",
+  "population": 5750570,
+  "populationNote": "2025 estimate",
+  "languages": "French (official), Sangho (lingua franca and national language), many local languages",
   "currency": "Central African CFA franc",
   "independenceDate": "1960-08-13",
   "independenceFrom": "France",
-  "summary": "People have lived in this region since at least 8000 BCE, and about 80 ethnic groups live here today. Most share one language, Sango. France started annexing the area in the late 19th century and set up the colony of Ubangi-Shari in 1903.",
+  "summary": "The Central African Republic lies at the meeting point of rainforest and savanna, far from any sea. It has seen a series of coups since independence in 1960, and since 2013 armed groups have controlled large parts of the country.",
+  "sections": [
+    {
+      "heading": "Before colonial rule",
+      "text": "Many different peoples and languages meet in this part of the continent. From the early 1700s slave raiders and ivory traders working the Atlantic, Saharan and Indian Ocean routes reached deep into the area. The raids set communities against each other and left bitterness that hasn't gone away."
+    },
+    {
+      "heading": "Colonial rule and independence",
+      "text": "France set up the colony of Ubangi-Shari and leased the land to private companies, which forced people to collect rubber and ivory. Large protests against them broke out in the 1920s. Barthélemy Boganda, elected to the French parliament in 1946, led the movement for self-rule but died in 1959. Independence came on 13 August 1960 with David Dacko as president."
+    },
+    {
+      "heading": "Since independence",
+      "text": "Jean-Bédel Bokassa took power in a coup at the turn of 1966 and made himself emperor ten years later. He was overthrown in 1979 after schoolchildren were massacred. In 2013 the Seleka rebels, most of them Muslim, took the capital, and mainly Christian militias called anti-Balaka fought back. Civilians suffered from both. UN peacekeepers arrived in 2014, and Faustin-Archange Touadéra was elected president in 2016."
+    },
+    {
+      "heading": "Food and daily life",
+      "text": "The everyday meal is a dough of dried cassava, called gozo, or of sorghum, eaten with a sauce of vegetables, chicken, meat or fish. Beer was brewed from sorghum before the bottled kind took over. People from different groups speak to each other in Sango, which is an official language beside French."
+    }
+  ],
   "events": [
     {
       "year": 1903,
-      "title": "Ubangi-Shari",
-      "text": "France sets up the separate colony of Ubangi-Shari."
+      "title": "Colony of Ubangi-Shari",
+      "text": "France formally sets up the territory, which joins French Equatorial Africa in 1910."
+    },
+    {
+      "year": 1946,
+      "title": "Boganda is elected",
+      "text": "Barthélemy Boganda is the first Central African in the French parliament."
     },
     {
       "year": 1960,
       "title": "Independence",
-      "text": "The country becomes independent in August 1960."
+      "text": "The country becomes independent on 13 August under David Dacko."
+    },
+    {
+      "year": 1966,
+      "title": "Bokassa's coup",
+      "text": "The army chief removes Dacko."
     },
     {
       "year": 1976,
       "title": "An empire is declared",
-      "text": "Jean-Bédel Bokassa turns the republic into the Central African Empire. The republic is restored on 21 September 1979."
-    }
-  ],
-  "sources": [
-    {
-      "title": "Central African Republic",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Central_African_Republic"
+      "text": "Bokassa names himself emperor and renames the country."
     },
     {
-      "title": "History of Central African Republic",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Central_African_Republic"
+      "year": 1979,
+      "title": "Bokassa falls",
+      "text": "A French-backed coup follows the killing of schoolchildren."
+    },
+    {
+      "year": 1993,
+      "title": "Civilian rule returns",
+      "text": "Ange-Félix Patassé wins the presidential election."
+    },
+    {
+      "year": 2013,
+      "title": "Seleka rebels take Bangui",
+      "text": "President François Bozizé flees, and fighting spreads along religious lines."
+    },
+    {
+      "year": 2014,
+      "title": "UN peacekeepers arrive",
+      "text": "The Security Council authorises 12,000 troops."
+    },
+    {
+      "year": 2019,
+      "title": "Peace agreement",
+      "text": "The government signs a deal with armed groups, though large areas stay outside its control."
+    },
+    {
+      "year": 2025,
+      "title": "Touadéra's third term",
+      "text": "He wins the December election after a new constitution removed term limits."
+    }
+  ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Mont Ngaoui, 1,410 m"
+        },
+        {
+          "label": "Land",
+          "value": "Vast, flat to rolling plateau; scattered hills in northeast and southwest"
+        },
+        {
+          "label": "Climate",
+          "value": "Tropical; hot, dry winters; mild to hot, wet summers"
+        },
+        {
+          "label": "Coast",
+          "value": "None. The country is landlocked"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Diamonds, uranium, timber, gold, oil, hydropower"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Baya 28.8%, Banda 22.9%, Mandjia 9.9%, Sara 7.9%, M'Baka-Bantu 7.9%, Arab-Fulani (Peuhl) 6%, Mbum 6%, Ngbanki 5.5%, Zande-Nzakara 3%, other Central African Republic ethnic groups 2%, non-Central African Republic ethnic groups .1% (2003)"
+        },
+        {
+          "label": "Religions",
+          "value": "Roman Catholic 34.6%, Protestant 15.7%, other Christian 22.9%, Muslim 13.8%, ethnic religionist 12%, Baha'i 0.2%, agnostic/atheist 0.7% (2020)"
+        },
+        {
+          "label": "Median age",
+          "value": "20.6 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "56.4 years (2024)"
+        },
+        {
+          "label": "People who can read",
+          "value": "42.4% (2019)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "43.6% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Bangui (capital) 958,000 (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Cassava, groundnuts, yams, coffee, maize, sesame seeds, taro, sugarcane, beef, milk (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Gold and diamond mining, logging, brewing, sugar refining"
+        },
+        {
+          "label": "Main exports",
+          "value": "Gold, wood, diamonds, vehicle parts/accessories, cotton (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "15.7% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "8% (2019)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "Self-descriptive name specifying the country's location on the continent; \"Africa\" is derived from the Roman designation of the area corresponding to present-day Tunisia, \"Africa terra,\" which meant \"Land of the Afri\" (the people resident in that area), but which eventually came to mean the entire continent"
+        },
+        {
+          "label": "The capital's name",
+          "value": "Established as a French military post in 1889; the name means \"rapids\" in the local Bobangui language, because of the city's location above the first great rapid on the Ubangi River"
+        },
+        {
+          "label": "National day",
+          "value": "Republic Day, 1 December (1958)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"La Renaissance\" (The Renaissance)"
+        },
+        {
+          "label": "National symbol",
+          "value": "Elephant"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 2,
+    "sites": [
+      {
+        "name": "Manovo-Gounda St. Floris National Park",
+        "kind": "natural"
+      },
+      {
+        "name": "Sangha Trinational Forest",
+        "kind": "natural"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Central African Republic country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-13150040"
+    },
+    {
+      "title": "Central African Republic, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/ct.json"
+    },
+    {
+      "title": "Culture of Central African Republic",
+      "publisher": "Countries and Their Cultures",
+      "url": "https://www.everyculture.com/Bo-Co/Central-African-Republic.html"
+    },
+    {
+      "title": "Report on Elections in Africa, July to December 2025",
+      "publisher": "African Union Peace and Security Council",
+      "url": "https://amaniafrica-et.org/wp-content/uploads/1327-Rev1-Report-to-the-PSC-on-Elections-in-Africa-EN.pdf"
     }
   ]
 }

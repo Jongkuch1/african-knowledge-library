@@ -6,45 +6,227 @@
   "region": "Central Africa",
   "capital": "Brazzaville",
   "areaKm2": 342000,
-  "population": 6142180,
-  "populationNote": "2023 census",
-  "languages": "French, Kituba, Lingala",
+  "population": 6097665,
+  "populationNote": "2024 estimate",
+  "languages": "French (official), French Lingala and Monokutuba (trade languages), many local languages and dialects (of which Kikongo is the most widespread)",
   "currency": "Central African CFA franc",
   "independenceDate": "1960-08-15",
   "independenceFrom": "France",
-  "summary": "Bantu-speaking communities were here at least 3,000 years ago and built trade links into the Congo basin. The Tio kingdom appeared in the 14th century and Loango in the 16th. France took control in the late 19th century, and Brazzaville became the capital of French Equatorial Africa.",
-  "events": [
+  "summary": "The Republic of the Congo, often called Congo-Brazzaville, faces its larger neighbour across the Congo river. Rainforest covers most of it, and oil pays most of its bills. It was the first state in Africa to call itself Marxist-Leninist.",
+  "sections": [
     {
-      "year": 1550,
-      "title": "Kingdom of Loango",
-      "text": "Loango becomes a strong coastal kingdom around this time."
+      "heading": "Before colonial rule",
+      "text": "Bantu-speaking peoples had settled the area by about 1500 BC. Kingdoms grew up near the coast and inland. Diogo Cão reached the mouth of the river in the 1480s, and from the 16th century to the 19th this shore was one of the centres of the Atlantic slave trade."
     },
     {
-      "year": 1882,
-      "title": "French Congo",
-      "text": "France sets up its colony north of the river."
+      "heading": "French rule and independence",
+      "text": "France claimed the north bank in 1880. Brazzaville became the capital of French Equatorial Africa, which took in today's Chad, Central African Republic, Gabon and Congo. Building the railway from Brazzaville to the sea, between 1921 and 1934, cost the lives of about 17,000 forced labourers. Independence came on 15 August 1960."
+    },
+    {
+      "heading": "Since independence",
+      "text": "The first president, Fulbert Youlou, was a former priest. Protests forced him out in 1963. The country took the name People's Republic at the end of the 1960s and followed Marxism until about 1990. Denis Sassou Nguesso ruled from 1979 to 1992 and came back through a civil war in 1997 that killed up to 25,000 people. A last peace deal in the Pool region was signed in 2017."
+    },
+    {
+      "heading": "Food and daily life",
+      "text": "Forest soil is poor, and less than 3 percent of the land is farmed. Cassava, bananas, taro, peanuts and rice are the staples. Meat has to be hunted or brought in, so people eat little of it, and some families never touch the animal that is their protector. Brazzaville shares the rumba with Kinshasa across the water."
+    }
+  ],
+  "events": [
+    {
+      "year": -1500,
+      "title": "Bantu-speaking settlers",
+      "text": "Farming peoples settle the region."
+    },
+    {
+      "year": 1484,
+      "title": "Diogo Cão at the river mouth",
+      "text": "The first Portuguese ships arrive."
+    },
+    {
+      "year": 1880,
+      "title": "French protectorate",
+      "text": "France claims the land north of the river."
+    },
+    {
+      "year": 1921,
+      "title": "The Congo-Ocean railway",
+      "text": "Work begins with forced labour. About 17,000 people die before it is finished in 1934."
     },
     {
       "year": 1960,
       "title": "Independence",
-      "text": "The country becomes independent on 15 August 1960."
+      "text": "The country becomes independent on 15 August."
+    },
+    {
+      "year": 1969,
+      "title": "People's Republic",
+      "text": "It becomes Africa's first Marxist-Leninist state."
+    },
+    {
+      "year": 1979,
+      "title": "Sassou Nguesso becomes president",
+      "text": "He stays until 1992."
+    },
+    {
+      "year": 1992,
+      "title": "Free elections",
+      "text": "A new constitution brings back many parties and the old name."
     },
     {
       "year": 1997,
-      "title": "Second civil war",
-      "text": "A war starts that lasts until 1999."
-    }
-  ],
-  "sources": [
-    {
-      "title": "Republic of the Congo",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Republic_of_the_Congo"
+      "title": "Civil war",
+      "text": "Sassou Nguesso returns to power with help from Angolan troops."
     },
     {
-      "title": "History of Republic of the Congo",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Republic_of_the_Congo"
+      "year": 2003,
+      "title": "Peace accord",
+      "text": "The government and southern rebels sign a deal."
+    },
+    {
+      "year": 2026,
+      "title": "Sassou Nguesso wins again",
+      "text": "The official result gives him 94.9 percent. Two opposition groups boycott the vote."
+    }
+  ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Mont Nabeba, 1,020 m"
+        },
+        {
+          "label": "Land",
+          "value": "Coastal plain, southern basin, central plateau, northern basin"
+        },
+        {
+          "label": "Climate",
+          "value": "Tropical; rainy season (March to June); dry season (June to October); persistent high temperatures and humidity; particularly enervating climate astride the Equator"
+        },
+        {
+          "label": "Coast",
+          "value": "169 km"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Petroleum, timber, potash, lead, zinc, uranium, copper, phosphates, gold, magnesium, natural gas, hydropower"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Kongo (Bakongo) 40.5%, Teke 16.9%, Mbochi 13.1%, foreigner 8.2%, Sangha 5.6%, Mbere/Mbeti/Kele 4.4%, Punu 4.3%, Pygmy 1.6%, Oubanguiens 1.6%, Duma 1.5%, Makaa 1.3%, other and unspecified 1% (2014-15)"
+        },
+        {
+          "label": "Religions",
+          "value": "Roman Catholic 33.1%, Awakening Churches/Christian Revival 22.3%, Protestant 19.9%, Salutiste 2.2%, Muslim 1.6%, Kimbanguist 1.5%, other 8.1%, none 11.3% (2007)"
+        },
+        {
+          "label": "Median age",
+          "value": "20.9 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "72.9 years (2024)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "69.2% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Brazzaville (capital) 2.638 million, Pointe-Noire 1.336 million (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Cassava, sugarcane, oil palm fruit, bananas, plantains, root vegetables, game meat, vegetables, mangoes/guavas, fruits (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Petroleum extraction, cement, lumber, brewing, sugar, palm oil, soap, flour, cigarettes"
+        },
+        {
+          "label": "Main exports",
+          "value": "Crude petroleum, refined copper, gold, wood, refined petroleum (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "50.6% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "38% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "Named for the Congo River, which makes up much of the country's eastern border; the river name derives from Kongo, a Bantu kingdom in the area"
+        },
+        {
+          "label": "The capital's name",
+          "value": "Named after the Italian-born French explorer and humanitarian, Pierre Savorgnan de Brazza (1852-1905), who founded the town in 1883"
+        },
+        {
+          "label": "National day",
+          "value": "Independence Day, 15 August (1960)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"La Congolaise\" (The Congolese)"
+        },
+        {
+          "label": "National symbol",
+          "value": "Lion, elephant"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 2,
+    "sites": [
+      {
+        "name": "Sangha Trinational Forest",
+        "kind": "natural"
+      },
+      {
+        "name": "Forest Massif of Odzala-Kokoua",
+        "kind": "natural"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Republic of the Congo country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-14121191"
+    },
+    {
+      "title": "Republic of the Congo, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/cf.json"
+    },
+    {
+      "title": "Culture of Republic of the Congo",
+      "publisher": "Countries and Their Cultures",
+      "url": "https://www.everyculture.com/Bo-Co/Republic-of-Congo.html"
+    },
+    {
+      "title": "Elections in Africa, January to June 2026",
+      "publisher": "Amani Africa",
+      "url": "https://amaniafrica-et.org/consideration-of-the-half-year-report-of-the-chairperson-of-the-au-commission-on-elections-in-africa-for-the-period-january-june-2026/"
     }
   ]
 }

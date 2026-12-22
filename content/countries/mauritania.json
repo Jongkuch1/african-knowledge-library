@@ -5,46 +5,227 @@
   "officialName": "Islamic Republic of Mauritania",
   "region": "Northern Africa",
   "capital": "Nouakchott",
-  "areaKm2": 1030000,
-  "population": 5461319,
-  "populationNote": "2026 estimate",
-  "languages": "Arabic, with Pulaar, Soninke and Wolof as national languages",
+  "areaKm2": 1030700,
+  "population": 5202109,
+  "populationNote": "2025 estimate",
+  "languages": "Arabic (official and national), Pular, Soninke, Wolof (all national languages), French",
   "currency": "Ouguiya",
   "independenceDate": "1960-11-28",
   "independenceFrom": "France",
-  "summary": "About 90% of Mauritania is Sahara. The capital of the Ghana Empire is thought to have been at Koumbi Saleh, in the south-east of the country. Amazigh and later Arab groups settled here, and Chinguetti became a town of learning and a stop for pilgrims. France colonised the area in the early 20th century.",
+  "summary": "Mauritania joins the Arab north of Africa to the lands along the Senegal river. Most of it is Sahara. The Almoravid movement, which went on to rule Morocco and much of Spain, started here in the 11th century.",
+  "sections": [
+    {
+      "heading": "Before colonial rule",
+      "text": "Amazigh and Bafour people were among the first to settle, and some of the earliest farmers of the region lived here. The capital of the Ghana Empire stood in what is now the south-east. The Almoravids grew out of a religious community of desert Amazigh in the 11th century. The caravan towns of Chinguetti, Ouadane, Tichitt and Oualata became places of study, and families there still keep old manuscripts. In the 17th century Arab Hassan clans won a long war for control."
+    },
+    {
+      "heading": "French rule and independence",
+      "text": "French forces took the south in the 1850s and 1860s. Mauritania was made a protectorate in the early 1900s and joined French West Africa. The northern emirate of Adrar held out for longer. Independence came on 28 November 1960 under Moktar Ould Daddah."
+    },
+    {
+      "heading": "Since independence",
+      "text": "The country took part of Western Sahara in 1976 and gave it up in 1979 after a costly war. Soldiers ruled for much of the time between 1978 and 2007. In 1989 a crisis with Senegal drove about 250,000 people from their homes. Mohamed Ould Ghazouani's election in 2019 was the first handover from one elected president to another. Slavery was abolished only in 1981 and made a crime in 2007, and campaigners say it hasn't fully ended."
+    },
+    {
+      "heading": "Food and stories",
+      "text": "People eat with the right hand from one large bowl, then drink sour milk mixed with water, or juice from hibiscus or baobab. Three small glasses of green tea follow a meal. Poetry in Arabic is loved, and families pass on epics, riddles and stories. In Oualata, women paint patterns on the walls of their houses."
+    }
+  ],
   "events": [
     {
-      "year": 830,
-      "title": "Ghana in written records",
-      "text": "Al-Khwarizmi makes the first known written mention of the Ghana Empire's rulers."
+      "year": 900,
+      "title": "Ghana Empire",
+      "text": "Its capital lies in today's south-east."
+    },
+    {
+      "year": 1076,
+      "title": "The Almoravids",
+      "text": "Desert Amazigh fighters weaken Ghana and spread their form of Islam."
+    },
+    {
+      "year": 1644,
+      "title": "War between clans",
+      "text": "Arab Hassan groups gain the upper hand after thirty years."
+    },
+    {
+      "year": 1904,
+      "title": "French rule",
+      "text": "Mauritania is placed under France."
     },
     {
       "year": 1960,
       "title": "Independence",
-      "text": "Mauritania becomes independent on 28 November 1960."
+      "text": "Mauritania becomes independent on 28 November."
+    },
+    {
+      "year": 1976,
+      "title": "Into Western Sahara",
+      "text": "Mauritania takes the south of the territory and leaves in 1979."
+    },
+    {
+      "year": 1978,
+      "title": "Military coup",
+      "text": "The army removes the first president."
     },
     {
       "year": 1981,
       "title": "Slavery abolished",
-      "text": "Mauritania is the last country in the world to abolish slavery by law. It becomes a crime in 2007."
+      "text": "Mauritania is the last country in the world to outlaw it."
+    },
+    {
+      "year": 1989,
+      "title": "Crisis with Senegal",
+      "text": "Hundreds die, and many thousands are expelled on both sides."
+    },
+    {
+      "year": 2007,
+      "title": "A free election",
+      "text": "Slavery also becomes a crime in the same year."
+    },
+    {
+      "year": 2019,
+      "title": "A peaceful handover",
+      "text": "One elected president follows another for the first time."
     }
   ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Kediet Ijill, 915 m"
+        },
+        {
+          "label": "Land",
+          "value": "Mostly barren, flat plains of the Sahara; some central hills"
+        },
+        {
+          "label": "Climate",
+          "value": "Desert; constantly hot, dry, dusty"
+        },
+        {
+          "label": "Coast",
+          "value": "754 km"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Iron ore, gypsum, copper, phosphate, diamonds, gold, oil, fish"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Black Moors (Haratines, Arabic-speaking descendants of African origin who are or were enslaved by White Moors) 40%, White Moors (of Arab-Amazigh descent, known as Beydane) 30%, Sub-Saharan Mauritanians (non-Arabic speaking, largely resident in or originating from the Senegal River Valley, including Halpulaar, Fulani, Soninke, Wolof, and Bambara ethnic groups) 30%"
+        },
+        {
+          "label": "Religions",
+          "value": "Muslim (official) 100%"
+        },
+        {
+          "label": "Median age",
+          "value": "18.6 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "65.9 years (2024)"
+        },
+        {
+          "label": "People who can read",
+          "value": "59.5% (2020)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "57.7% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Nouakchott (capital) 1.492 million (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Rice, milk, goat milk, sorghum, sheep milk, lamb/mutton, beef, camel meat, camel milk, dates (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Fish processing, oil production, mining (iron ore, gold, copper)"
+        },
+        {
+          "label": "Main exports",
+          "value": "Gold, iron ore, fish, processed crustaceans, copper ore (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "49% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "37% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "Named for the ancient kingdom of Mauretania (3rd century B.C. to 1st century A.D.); its name derives from the Mauri (Moors) of northwest Africa"
+        },
+        {
+          "label": "The capital's name",
+          "value": "The meaning of the name is unclear; it may derive from the Berber nawakshut, meaning \"place of the winds;\" other variants could translate as \"the place where water appears in a new well,\" \"the land where shells abound,\" \"a place with pasture,\" \"a windy place,\" or \"without ears\" (the last referring to a local chieftain who could have been the place's namesake)"
+        },
+        {
+          "label": "National day",
+          "value": "Independence Day, 28 November (1960)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"National Anthem of Mauritania\""
+        },
+        {
+          "label": "National symbol",
+          "value": "Five-pointed star between the horns of a horizontal crescent moon"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 2,
+    "sites": [
+      {
+        "name": "Ancient Ksour (Fortified Villages) of Ouadane, Chinguetti, Tichitt, and Oualata",
+        "kind": "cultural"
+      },
+      {
+        "name": "Banc d'Arguin National Park",
+        "kind": "natural"
+      }
+    ]
+  },
   "sources": [
     {
-      "title": "Mauritania",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Mauritania"
+      "title": "Mauritania country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-13881985"
     },
     {
-      "title": "History of Mauritania",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Mauritania"
+      "title": "Mauritania, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/mr.json"
     },
     {
-      "publisher": "Wikipedia",
-      "title": "Ghana Empire",
-      "url": "https://en.wikipedia.org/wiki/Ghana_Empire"
+      "title": "Culture of Mauritania",
+      "publisher": "Countries and Their Cultures",
+      "url": "https://www.everyculture.com/Ma-Ni/Mauritania.html"
     }
   ]
 }

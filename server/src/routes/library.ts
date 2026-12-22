@@ -26,7 +26,7 @@ router.get('/countries', async (_req, res) => {
 router.get('/countries/:slug', async (req, res) => {
   const [row] = await query<Omit<Country, 'events' | 'entries' | 'books' | 'sources' | 'items'>>(
     `SELECT iso, slug, name, official_name AS "officialName", region, capital, area_km2 AS "areaKm2", population, population_note AS "populationNote",
-       languages, currency, independence_date AS "independenceDate", independence_from AS "independenceFrom", summary
+       languages, currency, independence_date AS "independenceDate", independence_from AS "independenceFrom", summary, sections, facts, heritage
      FROM countries WHERE slug = $1`,
     [param(req, 'slug')],
   );

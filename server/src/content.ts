@@ -1,9 +1,9 @@
 import { readFile, readdir } from 'node:fs/promises';
 import { z } from 'zod';
-import { ACCESS, KINDS, REGIONS } from '../../shared/types.ts';
+import { ACCESS, KINDS, REGIONS, isOpenWiki } from '../../shared/types.ts';
 
 const root = new URL('../../content/', import.meta.url);
-const url = z.url({ protocol: /^https?$/ });
+const url = z.url({ protocol: /^https?$/ }).refine((v) => !isOpenWiki(v), 'Open wikis are not accepted as sources');
 const source = z.strictObject({ title: z.string().min(1), publisher: z.string().min(1), url: url.nullable() });
 const iso = z.string().regex(/^[A-Z]{2}$/);
 const slug = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/);
@@ -13,6 +13,13 @@ export const countrySchema = z.strictObject({
   areaKm2: z.int().positive(), population: z.int().positive().nullable(), populationNote: z.string().min(1),
   languages: z.string().min(1), currency: z.string().min(1), independenceDate: z.iso.date().nullable(),
   independenceFrom: z.string().min(1), summary: z.string().min(80),
+  sections: z.array(z.strictObject({ heading: z.string().min(1), text: z.string().min(80) })).min(3),
+  facts: z.array(z.strictObject({
+    title: z.string().min(1), items: z.array(z.strictObject({ label: z.string().min(1), value: z.string().min(1) })).min(1),
+  })),
+  heritage: z.strictObject({
+    total: z.int().min(0), sites: z.array(z.strictObject({ name: z.string().min(1), kind: z.enum(['cultural', 'natural', 'mixed']) })),
+  }),
   events: z.array(z.strictObject({ year: z.int(), title: z.string().min(1), text: z.string().min(1) })).min(2),
   sources: z.array(source).min(1),
 });

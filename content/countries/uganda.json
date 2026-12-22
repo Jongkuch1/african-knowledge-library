@@ -6,45 +6,250 @@
   "region": "Eastern Africa",
   "capital": "Kampala",
   "areaKm2": 241038,
-  "population": 45905417,
-  "populationNote": "2024 census",
-  "languages": "English, Swahili",
+  "population": 50863850,
+  "populationNote": "2025 estimate",
+  "languages": "English (official), Ganda or Luganda (most widely used of the Niger-Congo languages and the language used most often in the capital), other Niger-Congo languages, Nilo-Saharan languages, Swahili (official), Arabic",
   "currency": "Ugandan shilling",
   "independenceDate": "1962-10-09",
   "independenceFrom": "United Kingdom",
-  "summary": "Bantu and Nilotic groups arrived around 3,000 years ago. Kitara came first among the large kingdoms, then Bunyoro and Buganda, and the country's name comes from Buganda. Arab traders reached the area in the 1830s. Britain declared a protectorate in 1894.",
+  "summary": "Uganda has as many as 65 ethnic groups, whose languages come from three of Africa's four big language families. Kingdoms such as Buganda and Bunyoro are much older than the country. It holds the source of the White Nile, and more refugees than almost any other African country.",
+  "sections": [
+    {
+      "heading": "Before colonial rule",
+      "text": "Rich soil and steady rain in the south let large kingdoms grow from about 1200. Bunyoro was the strongest at first, and Buganda, with its king called the kabaka, overtook it by the 1800s. In the north and east, peoples such as the Acholi, Langi and Iteso lived in smaller chiefdoms or without chiefs. Traders from the coast reached Buganda in the 1840s with cloth and guns."
+    },
+    {
+      "heading": "Colonial rule and independence",
+      "text": "Missionaries came in the 1870s, and Buganda was torn by wars between Muslims, Protestants and Catholics. Britain declared a protectorate in 1894. An agreement in 1900 gave Buganda's chiefs land and some self-rule in return for loyalty. Cotton and later coffee were grown by African farmers on their own plots. Independence came on 9 October 1962."
+    },
+    {
+      "heading": "Since independence",
+      "text": "Milton Obote threw out the president, who was also the kabaka, in 1966 and abolished the kingdoms the next year. Idi Amin took power in 1971, expelled the Asian community in 1972 and had huge numbers of people killed. Tanzanian troops and Ugandan exiles removed him in 1979. After another war Yoweri Museveni took Kampala in January 1986 and has been president ever since. The Lord's Resistance Army terrorised the north for about 20 years. He won a seventh elected term in January 2026."
+    },
+    {
+      "heading": "Food, craft and music",
+      "text": "Matooke, steamed green banana, is the main dish in the south, and millet and sorghum are eaten in the north and east. A rolled chapati with egg, the rolex, is the favourite street food. Bark cloth, beaten from the inner bark of the mutuba fig tree, is worn at Baganda royal and burial ceremonies and is on UNESCO's heritage list. The Kasubi Tombs in Kampala are the burial place of four kabakas."
+    }
+  ],
   "events": [
+    {
+      "year": 1300,
+      "title": "Buganda begins",
+      "text": "Tradition names Kintu as the first king."
+    },
+    {
+      "year": 1844,
+      "title": "Traders from the coast",
+      "text": "Swahili and Arab merchants reach the kabaka's court."
+    },
+    {
+      "year": 1877,
+      "title": "Missionaries arrive",
+      "text": "British Protestants come first, and French Catholics follow in 1879."
+    },
+    {
+      "year": 1886,
+      "title": "Uganda Martyrs",
+      "text": "Kabaka Mwanga II has young Christian converts put to death."
+    },
     {
       "year": 1894,
       "title": "British protectorate",
-      "text": "Britain declares the Uganda Protectorate."
+      "text": "Britain takes charge of Buganda and then the lands around it."
+    },
+    {
+      "year": 1922,
+      "title": "Makerere",
+      "text": "A technical school opens that grows into a leading university."
     },
     {
       "year": 1962,
       "title": "Independence",
-      "text": "Uganda becomes independent on 9 October 1962, with Milton Obote as prime minister."
+      "text": "Uganda becomes independent on 9 October."
+    },
+    {
+      "year": 1966,
+      "title": "Buganda crisis",
+      "text": "Obote's troops attack the kabaka's palace."
     },
     {
       "year": 1971,
-      "title": "Idi Amin takes power",
-      "text": "His rule lasts until 1979 and costs very many lives."
+      "title": "Idi Amin's coup",
+      "text": "Eight years of terror begin."
+    },
+    {
+      "year": 1972,
+      "title": "Asians expelled",
+      "text": "Tens of thousands of people get 90 days to leave."
+    },
+    {
+      "year": 1979,
+      "title": "Amin is overthrown",
+      "text": "Tanzanian troops take Kampala in April."
     },
     {
       "year": 1986,
       "title": "Museveni takes power",
-      "text": "The National Resistance Army captures Kampala in January 1986."
-    }
-  ],
-  "sources": [
-    {
-      "title": "Uganda",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Uganda"
+      "text": "His rebel army enters the capital."
     },
     {
-      "title": "History of Uganda",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Uganda"
+      "year": 1993,
+      "title": "Kingdoms restored",
+      "text": "Buganda and others return without political power."
+    },
+    {
+      "year": 2005,
+      "title": "Many parties allowed",
+      "text": "A vote brings back party politics. Parliament also ends the limit on terms."
+    },
+    {
+      "year": 2026,
+      "title": "Museveni's seventh term",
+      "text": "He is declared the winner in January with 71.65 percent. The internet is shut down during the vote."
+    }
+  ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Margherita Peak on Mount Stanley, 5,110 m"
+        },
+        {
+          "label": "Land",
+          "value": "Mostly plateau with rim of mountains"
+        },
+        {
+          "label": "Climate",
+          "value": "Tropical; generally rainy with two dry seasons (December to February, June to August); semiarid in northeast"
+        },
+        {
+          "label": "Coast",
+          "value": "None. The country is landlocked"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Copper, cobalt, hydropower, limestone, salt, arable land, gold"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Baganda 16.5%, Banyankole 9.6%, Basoga 8.8%, Bakiga 7.1%, Iteso 7%, Langi 6.3%, Bagisu 4.9%, Acholi 4.4%, Lugbara 3.3%, other 32.1% (2014)"
+        },
+        {
+          "label": "Religions",
+          "value": "Protestant 45.1% (Anglican 32.0%, Pentecostal/Born Again/Evangelical 11.1%, Seventh Day Adventist 1.7%, Baptist .3%), Roman Catholic 39.3%, Muslim 13.7%, other 1.6%, none 0.2% (2014)"
+        },
+        {
+          "label": "Median age",
+          "value": "16.4 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "69.7 years (2024)"
+        },
+        {
+          "label": "People who can read",
+          "value": "69.1% (2016)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "26.8% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Kampala (capital) 3.846 million (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Plantains, sugarcane, milk, maize, cassava, sweet potatoes, vegetables, beans, potatoes, tea (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Sugar processing, brewing, tobacco, cotton textiles; cement, steel production"
+        },
+        {
+          "label": "Main exports",
+          "value": "Gold, coffee, fish, refined petroleum, tobacco (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "47.1% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "15% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "The name is derived from the Swahili word u, meaning \"land\" or \"country,\" and the Ganda people; the origin of the Ganda name is unclear"
+        },
+        {
+          "label": "The capital's name",
+          "value": "The name is said to come from an African antelope, the impala"
+        },
+        {
+          "label": "National day",
+          "value": "Independence Day, 9 October (1962)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"O Uganda, Land of Beauty!\""
+        },
+        {
+          "label": "National symbol",
+          "value": "Grey crowned crane"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 3,
+    "sites": [
+      {
+        "name": "Bwindi Impenetrable National Park",
+        "kind": "natural"
+      },
+      {
+        "name": "Rwenzori Mountains National Park",
+        "kind": "natural"
+      },
+      {
+        "name": "Tombs of Buganda Kings at Kasubi",
+        "kind": "cultural"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Uganda country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-14107906"
+    },
+    {
+      "title": "Uganda, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/ug.json"
+    },
+    {
+      "title": "Elections in Africa, January to June 2026",
+      "publisher": "Amani Africa",
+      "url": "https://amaniafrica-et.org/consideration-of-the-half-year-report-of-the-chairperson-of-the-au-commission-on-elections-in-africa-for-the-period-january-june-2026/"
     }
   ]
 }

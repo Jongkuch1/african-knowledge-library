@@ -6,45 +6,208 @@
   "region": "Western Africa",
   "capital": "Monrovia",
   "areaKm2": 111369,
-  "population": 5437249,
-  "populationNote": "2024 estimate",
-  "languages": "English",
+  "population": 5563541,
+  "populationNote": "2025 estimate",
+  "languages": "English 20% (official) and 27 indigenous languages, including Liberian English variants",
   "currency": "Liberian dollar",
   "independenceDate": "1847-07-26",
   "independenceFrom": "American Colonization Society",
-  "summary": "Indigenous peoples had lived here for centuries when the American Colonization Society started sending freed and free-born Black Americans in 1822. The settlers declared independence in 1847, which makes Liberia Africa's oldest continuously independent republic. They ruled over the indigenous majority for more than a century.",
+  "summary": "Liberia is Africa's oldest republic. Freed Black settlers from the United States declared it independent in 1847, though most of its people belong to groups who were there long before them. Two civil wars between 1989 and 2003 killed about 250,000 people.",
+  "sections": [
+    {
+      "heading": "Before the settlers",
+      "text": "Liberia has 28 ethnic groups, among them the Kpelle, Bassa, Grebo, Vai and Kru. Many moved towards the coast as the Mali and Songhai empires broke up. Portuguese, Dutch and British traders had posts on the shore from the 15th century. The Vai later invented their own writing system."
+    },
+    {
+      "heading": "A settler republic",
+      "text": "The American Colonization Society was set up in 1816 to send free Black people to Africa, and settlers began arriving in 1822. They declared independence on 26 July 1847 with a constitution modelled on the American one. Settler families kept power to themselves. Most indigenous Liberians couldn't vote for president until 1951. Firestone opened its huge rubber plantation in 1926."
+    },
+    {
+      "heading": "War and recovery",
+      "text": "Samuel Doe, an indigenous soldier, took power in 1980 and had President Tolbert killed. Charles Taylor's rebellion in 1989 began 14 years of fighting that used many child soldiers. Taylor left in 2003 and was later jailed for 50 years for his part in Sierra Leone's war. Ellen Johnson Sirleaf, elected in 2005, was the first woman elected head of state in Africa. Football star George Weah won in 2017 and lost to Joseph Boakai in 2023."
+    },
+    {
+      "heading": "Languages and peoples",
+      "text": "English is official, and most people speak a Liberian form of it beside their own language. The descendants of the settlers are about 5 percent of the population. Rice is the staple, and cassava leaf, palm oil and pepper soup are eaten all over the country."
+    }
+  ],
   "events": [
     {
       "year": 1822,
-      "title": "Settlement starts",
-      "text": "The first American Colonization Society settlers arrive near today's Monrovia."
+      "title": "Settlers arrive",
+      "text": "The American Colonization Society begins sending free Black Americans."
     },
     {
       "year": 1847,
       "title": "Independence",
-      "text": "Liberia declares independence on 26 July 1847."
+      "text": "Liberia becomes a republic on 26 July."
+    },
+    {
+      "year": 1926,
+      "title": "Firestone plantation",
+      "text": "Rubber becomes the main business."
+    },
+    {
+      "year": 1951,
+      "title": "The vote widens",
+      "text": "Women and indigenous property owners vote for president for the first time."
+    },
+    {
+      "year": 1980,
+      "title": "Doe's coup",
+      "text": "President William Tolbert is killed, and settler rule ends."
+    },
+    {
+      "year": 1989,
+      "title": "Civil war",
+      "text": "Charles Taylor's rebels cross the border."
+    },
+    {
+      "year": 1997,
+      "title": "Taylor elected",
+      "text": "A pause in the fighting lets a vote take place. War returns in 1999."
     },
     {
       "year": 2003,
-      "title": "End of civil war",
-      "text": "A peace agreement ends the second of two civil wars that began in 1989."
+      "title": "Peace",
+      "text": "Taylor goes into exile and a peace deal is signed."
     },
     {
-      "year": 2006,
-      "title": "Ellen Johnson Sirleaf",
-      "text": "She takes office as the first woman elected head of state in Africa."
+      "year": 2005,
+      "title": "Ellen Johnson Sirleaf elected",
+      "text": "She is the first woman elected to lead an African state."
+    },
+    {
+      "year": 2014,
+      "title": "Ebola",
+      "text": "The epidemic kills thousands of Liberians."
+    },
+    {
+      "year": 2017,
+      "title": "Peaceful handover",
+      "text": "George Weah wins the election and takes over the next month."
     }
   ],
-  "sources": [
+  "facts": [
     {
-      "title": "Liberia",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Liberia"
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Mount Wuteve, 1,447 m"
+        },
+        {
+          "label": "Land",
+          "value": "Mostly flat to rolling coastal plains rising to rolling plateau and low mountains in northeast"
+        },
+        {
+          "label": "Climate",
+          "value": "Tropical; hot, humid; dry winters with hot days and cool to cold nights; wet, cloudy summers with frequent heavy showers"
+        },
+        {
+          "label": "Coast",
+          "value": "579 km"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Iron ore, timber, diamonds, gold, hydropower"
+        }
+      ]
     },
     {
-      "title": "History of Liberia",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Liberia"
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Kpelle 20.2%, Bassa 13.6%, Grebo 9.9%, Gio 7.9%, Mano 7.2%, Kru 5.5%, Lorma 4.8%, Krahn 4.5%, Kissi, 4.3%, Mandingo 4.2%, Vai 3.8%, Gola 3.8%, Gbandi 2.9%, Mende 1.7%, Sapo 1%, Belle 0.7%, Dey 0.3%, other Liberian ethnic group 0.4%, other African 3%, non-African 0.2% (2022)"
+        },
+        {
+          "label": "Religions",
+          "value": "Christian 84.9%, Muslim 12%, Traditional 0.5%, other 0.1%, none 2.6% (2022)"
+        },
+        {
+          "label": "Median age",
+          "value": "20.1 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "61.6 years (2024)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "53.6% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Monrovia (capital) 1.678 million (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Cassava, sugarcane, rice, oil palm fruit, bananas, rubber, vegetables, plantains, taro, maize (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Mining (iron ore and gold), rubber processing, palm oil processing, diamonds"
+        },
+        {
+          "label": "Main exports",
+          "value": "Gold, ships, iron ore, rubber, refined petroleum (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "31.8% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "24% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "Name derives from the Latin word liber, meaning \"free;\" so named because the nation was created as a homeland for liberated African-American slaves"
+        },
+        {
+          "label": "The capital's name",
+          "value": "Named after James Monroe (1758-1831), the fifth president of the United States and supporter of Liberia's colonization by freed slaves"
+        },
+        {
+          "label": "National day",
+          "value": "Independence Day, 26 July (1847)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"All Hail, Liberia, Hail!\""
+        },
+        {
+          "label": "National symbol",
+          "value": "White star"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 0,
+    "sites": []
+  },
+  "sources": [
+    {
+      "title": "Liberia country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-13729504"
+    },
+    {
+      "title": "Liberia, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/li.json"
     }
   ]
 }

@@ -5,51 +5,247 @@
   "officialName": "Republic of the Sudan",
   "region": "Eastern Africa",
   "capital": "Khartoum",
-  "areaKm2": 1886068,
-  "population": 51767437,
-  "populationNote": "2025 estimate",
-  "languages": "Arabic, English",
+  "areaKm2": 1861484,
+  "population": 50467278,
+  "populationNote": "2024 estimate",
+  "languages": "Arabic (official), English (official), Nubian, Ta Bedawie, Fur",
   "currency": "Sudanese pound",
   "independenceDate": "1956-01-01",
   "independenceFrom": "United Kingdom and Egypt",
-  "summary": "The kingdoms of Kerma and Kush grew on the Nile in northern Sudan, and Sudan has more ancient pyramids than Egypt. The Christian kingdoms of Nobatia, Makuria and Alodia came next. Egypt invaded in 1820, and the Mahdi's followers took Khartoum in 1885. South Sudan separated in 2011.",
+  "summary": "Sudan is where the Blue and White Niles meet. The kingdoms of Kerma and Kush were here before Rome, and there are more pyramids in Sudan than in Egypt. Since April 2023 a war between two military forces has caused one of the worst humanitarian crises in the world.",
+  "sections": [
+    {
+      "heading": "Ancient and medieval Nubia",
+      "text": "Kerma was one of Africa's first large states, from about 2500 to 1500 BC. Egypt then ruled the area until Kush broke away around 1070 BC. Kings of Kush ruled Egypt itself for a time. Later the capital moved to Meroë, known for its pyramids, ironwork and ruling queens. After Kush ended in about AD 350, the Christian kingdoms of Nobatia, Makuria and Alodia followed, and the last lived on until about 1500."
+    },
+    {
+      "heading": "Muslim sultanates and foreign rule",
+      "text": "Arab groups had moved in from the 14th century, and Islam became the main religion. The Funj sultanate ruled from Sennar, and Darfur had a sultan of its own. Egypt's army invaded in 1820. Muhammad Ahmad, called the Mahdi, drove the Egyptians and British out in 1885. Britain came back in 1898, and from 1899 Britain and Egypt governed the country together. Independence came on 1 January 1956."
+    },
+    {
+      "heading": "Since independence",
+      "text": "Two long wars were fought between governments in Khartoum and the south, which left to become South Sudan in 2011. In 2003 another war started in Darfur, where militias armed by the government killed and drove out huge numbers of people. Omar al-Bashir ruled for 30 years, until protests in 2019, many of them led by women, brought him down. The army took full power in 2021. In April 2023 it went to war with the Rapid Support Forces. In December 2026 the UN said that an agreement to pause the fighting was still distant."
+    },
+    {
+      "heading": "Food, language and customs",
+      "text": "Ful, stewed broad beans with oil and spices, is the usual breakfast. Kisra, a thin sorghum bread, comes with a stew called mullah. Coffee is served from a clay pot called a jebena, often with ginger. Arabic is spoken almost everywhere, along with Beja, Nubian, Fur and many other languages. Tayeb Salih's novel Season of Migration to the North is one of the best known in Arabic."
+    }
+  ],
   "events": [
     {
       "year": -2500,
       "title": "Kerma",
-      "text": "One of the first cities in inner Africa grows near the Third Cataract."
+      "text": "A strong kingdom grows south of Egypt."
+    },
+    {
+      "year": -1070,
+      "title": "Kush",
+      "text": "The kingdom breaks away from Egypt and lasts more than a thousand years."
+    },
+    {
+      "year": -747,
+      "title": "Kush rules Egypt",
+      "text": "King Piye and those who follow him are Egypt's 25th dynasty."
+    },
+    {
+      "year": 350,
+      "title": "The end of Meroë",
+      "text": "Kush falls, and Nubian kingdoms take its place."
+    },
+    {
+      "year": 1504,
+      "title": "Funj sultanate",
+      "text": "Muslim rulers govern from Sennar."
+    },
+    {
+      "year": 1820,
+      "title": "Egyptian invasion",
+      "text": "Muhammad Ali's army conquers the Nile valley."
     },
     {
       "year": 1885,
-      "title": "Mahdist State",
-      "text": "The Mahdi's army captures Khartoum."
+      "title": "The Mahdi takes Khartoum",
+      "text": "His followers set up their own state."
+    },
+    {
+      "year": 1899,
+      "title": "British and Egyptian rule",
+      "text": "The two countries agree to govern Sudan together, with Britain in charge."
     },
     {
       "year": 1956,
       "title": "Independence",
-      "text": "Sudan becomes independent on 1 January 1956."
+      "text": "Sudan becomes independent on 1 January."
+    },
+    {
+      "year": 1989,
+      "title": "Bashir's coup",
+      "text": "Omar al-Bashir takes power."
+    },
+    {
+      "year": 2003,
+      "title": "War in Darfur",
+      "text": "Rebels rise in the west, and the government answers with great violence."
+    },
+    {
+      "year": 2011,
+      "title": "The south leaves",
+      "text": "South Sudan becomes a separate country."
     },
     {
       "year": 2019,
-      "title": "Bashir removed",
-      "text": "After months of protest the army removes President Omar al-Bashir."
+      "title": "Bashir is overthrown",
+      "text": "Months of protest end his rule in April."
     },
     {
       "year": 2023,
       "title": "War",
-      "text": "Fighting starts on 15 April 2023 between the army and the Rapid Support Forces."
-    }
-  ],
-  "sources": [
-    {
-      "title": "Sudan",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Sudan"
+      "text": "The army and the Rapid Support Forces start fighting in Khartoum on 15 April."
     },
     {
-      "title": "History of Sudan",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Sudan"
+      "year": 2025,
+      "title": "El Fasher falls",
+      "text": "The Rapid Support Forces capture the city after a long siege. The UN says the killings there bear the hallmarks of genocide."
+    }
+  ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Jabal Marrah, 3,042 m"
+        },
+        {
+          "label": "Land",
+          "value": "Generally flat, featureless plain; desert dominates the north"
+        },
+        {
+          "label": "Climate",
+          "value": "Hot and dry; arid desert; rainy season varies by region (April to November)"
+        },
+        {
+          "label": "Coast",
+          "value": "853 km"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Petroleum; small reserves of iron ore, copper, chromium ore, zinc, tungsten, mica, silver, gold; hydropower"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Sudanese Arab (approximately 70%), Fur, Beja, Nuba, Ingessana, Uduk, Fallata, Masalit, Dajo, Gimir, Tunjur, Berti; there are over 500 ethnic groups"
+        },
+        {
+          "label": "Religions",
+          "value": "Sunni Muslim, small Christian minority"
+        },
+        {
+          "label": "Median age",
+          "value": "19.5 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "67.8 years (2024)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "36.3% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Khartoum (capital) 6.344 million, Nyala 1.057 million (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Sugarcane, sorghum, milk, onions, groundnuts, sesame seeds, goat milk, bananas, mangoes/guavas, millet (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Oil, cotton ginning, textiles, cement, edible oils, sugar, soap distilling, shoes, petroleum refining, pharmaceuticals, armaments, automobile/light truck assembly, milling"
+        },
+        {
+          "label": "Main exports",
+          "value": "Crude petroleum, gold, oil seeds, sheep and goats, ground nuts (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "63.2% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "26% (2020)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "The name derives from the Arabic balad-as-sudan, meaning \"Land of the Black [peoples]\""
+        },
+        {
+          "label": "The capital's name",
+          "value": "The name derives from the Arabic words ras (head or end) and al-khurtum (elephant's trunk), referring to the narrow strip of land between the Blue and White Niles where the city is located"
+        },
+        {
+          "label": "National day",
+          "value": "Independence Day, 1 January (1956)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"Nahnu Djundulla Djundulwatan\" (We Are the Army of God and of Our Land)"
+        },
+        {
+          "label": "National symbol",
+          "value": "Secretary bird"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 3,
+    "sites": [
+      {
+        "name": "Gebel Barkal and the Sites of the Napatan Region",
+        "kind": "cultural"
+      },
+      {
+        "name": "Archaeological Sites of the Island of Meroe",
+        "kind": "cultural"
+      },
+      {
+        "name": "Sanganeb Marine National Park and Dungonab Bay - Mukkawar Island Marine National Park",
+        "kind": "natural"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Sudan country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-14094995"
+    },
+    {
+      "title": "Sudan, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/su.json"
+    },
+    {
+      "title": "Sudan: Hallmarks of Genocide in El-Fasher",
+      "publisher": "UN Human Rights Office",
+      "url": "https://www.ohchr.org/en/documents/thematic-reports/ahrc6177-sudan-hallmarks-genocide-el-fasher-report-independent"
     }
   ]
 }

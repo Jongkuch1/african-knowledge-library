@@ -6,45 +6,230 @@
   "region": "Southern Africa",
   "capital": "Lilongwe",
   "areaKm2": 118484,
-  "population": 23012886,
-  "populationNote": "2026 estimate",
-  "languages": "English, Chichewa and Chitumbuka widely used",
+  "population": 21763309,
+  "populationNote": "2024 estimate",
+  "languages": "English (official), Chewa (dominant), Lambya, Lomwe, Ngoni, Nkhonde, Nyakyusa, Nyanja, Sena, Tonga, Tumbuka, Yao",
   "currency": "Malawian kwacha",
   "independenceDate": "1964-07-06",
   "independenceFrom": "United Kingdom",
-  "summary": "The Akafula lived here before Bantu-speaking groups arrived and formed kingdoms such as Maravi and Nkhamanga, which did well from the 16th century. Maravi is where the name Malawi comes from. Britain took control in the 1890s, and the country was then called Nyasaland.",
+  "summary": "Malawi lies along the western and southern shores of one of Africa's largest lakes, which has more kinds of fish than any other lake on earth. Most families live by farming small plots. It has a history of peaceful protest and of courts that stand up to power.",
+  "sections": [
+    {
+      "heading": "Before colonial rule",
+      "text": "The Maravi, ancestors of the Chewa, had settled here by about 1400 and gave the country its name. Their confederacy was at its strongest around 1700, when it reached into today's Zambia and Mozambique. The slave trade wore it down. In the 1800s Ngoni groups arrived from the south, and Yao traders brought Islam from the coast."
+    },
+    {
+      "heading": "British rule and independence",
+      "text": "David Livingstone's travels in the 1850s and 1860s brought Scottish missions. Britain declared a protectorate in 1891 and later named it Nyasaland. In 1915 the pastor John Chilembwe led a rising against forced labour and the drafting of Africans into a European war. It was put down within days, and he was shot. Independence came on 6 July 1964."
+    },
+    {
+      "heading": "Since independence",
+      "text": "Hastings Kamuzu Banda ruled a strict one-party state and was named president for life. Voters chose Bakili Muluzi over him in 1994. Joyce Banda became the first woman president in 2012, after Bingu wa Mutharika died in office. In 2020 judges threw out the result of the 2019 election because of tampering, and Lazarus Chakwera won the new vote. Peter Mutharika, who had been president before him, beat Chakwera in September 2025."
+    },
+    {
+      "heading": "Food, music and dance",
+      "text": "Nsima, a stiff maize porridge, is eaten with beans, greens or fish from the lake, above all chambo and tiny usipa. Chewa is the most widely spoken language. The Gule Wamkulu, a masked dance of the Chewa, is on UNESCO's heritage list, and so is the craft of making and playing the sansi, a small thumb piano."
+    }
+  ],
   "events": [
+    {
+      "year": 1480,
+      "title": "Maravi confederacy",
+      "text": "Several small states join together."
+    },
+    {
+      "year": 1859,
+      "title": "Livingstone reaches the lake",
+      "text": "Missionaries and traders follow him."
+    },
     {
       "year": 1891,
       "title": "British protectorate",
-      "text": "Britain declares a protectorate over the area."
+      "text": "Britain takes control, and settlers get land for coffee and later tea."
     },
     {
       "year": 1915,
-      "title": "Chilembwe uprising",
-      "text": "The pastor John Chilembwe leads a revolt against colonial rule."
+      "title": "Chilembwe's rising",
+      "text": "John Chilembwe leads a revolt against colonial rule and is killed."
+    },
+    {
+      "year": 1953,
+      "title": "Federation",
+      "text": "Britain joins Nyasaland to the Rhodesias against the wishes of most Africans."
     },
     {
       "year": 1964,
       "title": "Independence",
-      "text": "Nyasaland becomes Malawi on 6 July 1964. It is a republic from 1966."
+      "text": "Malawi becomes independent on 6 July."
     },
     {
       "year": 1994,
-      "title": "Multi-party elections",
-      "text": "Hastings Banda loses power after thirty years."
-    }
-  ],
-  "sources": [
-    {
-      "title": "Malawi",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Malawi"
+      "title": "First free election",
+      "text": "Bakili Muluzi defeats Hastings Banda."
     },
     {
-      "title": "History of Malawi",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Malawi"
+      "year": 2012,
+      "title": "Joyce Banda becomes president",
+      "text": "She takes over when Bingu wa Mutharika dies."
+    },
+    {
+      "year": 2020,
+      "title": "Election held again",
+      "text": "Courts cancel the 2019 result, and the opposition wins."
+    },
+    {
+      "year": 2025,
+      "title": "Mutharika returns",
+      "text": "Peter Mutharika wins the September election with 56.76 percent."
+    }
+  ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Sapitwa (Mount Mlanje), 3,002 m"
+        },
+        {
+          "label": "Land",
+          "value": "Narrow elongated plateau with rolling plains, rounded hills, some mountains"
+        },
+        {
+          "label": "Climate",
+          "value": "Sub-tropical; rainy season (November to May); dry season (May to November)"
+        },
+        {
+          "label": "Coast",
+          "value": "None. The country is landlocked"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Limestone, arable land, hydropower, unexploited deposits of uranium, coal, and bauxite"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Chewa 34.3%, Lomwe 18.8%, Yao 13.2%, Ngoni 10.4%, Tumbuka 9.2%, Sena 3.8%, Mang'anja 3.2%, Tonga 1.8%, Nyanja 1.8%, Nkhonde 1%, other 2.2%, foreign 0.3% (2018)"
+        },
+        {
+          "label": "Religions",
+          "value": "Protestant 33.5% (includes Church of Central Africa Presbyterian 14.2%, Seventh Day Adventist/Baptist 9.4%, Pentecostal 7.6%, Anglican 2.3%), Roman Catholic 17.2%, other Christian 26.6%, Muslim 13.8%, traditionalist 1.1%, other 5.6%, none 2.1% (2018)"
+        },
+        {
+          "label": "Median age",
+          "value": "19.4 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "73 years (2024)"
+        },
+        {
+          "label": "People who can read",
+          "value": "70.2% (2020)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "18.3% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Lilongwe (capital) 1.276 million, Blantyre-Limbe 1.031 million (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Sweet potatoes, cassava, maize, sugarcane, mangoes/guavas, potatoes, tomatoes, pigeon peas, pumpkins/squash, plantains (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Tobacco, tea, sugar, sawmill products, cement, consumer goods"
+        },
+        {
+          "label": "Main exports",
+          "value": "Tobacco, tea, dried legumes, soybean meal, raw sugar (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "14% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "18% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "Named for the Maravi people who inhabited the area since the 14th century; the word maravi means \"flames\""
+        },
+        {
+          "label": "The capital's name",
+          "value": "Named after the Lilongwe River that flows through the city; the origin of the river's name is unclear"
+        },
+        {
+          "label": "National day",
+          "value": "Independence Day, 6 July (1964)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"Mulungu dalitsa Malawi\" (O God, Bless Our Land of Malawi)"
+        },
+        {
+          "label": "National symbol",
+          "value": "Lion"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 3,
+    "sites": [
+      {
+        "name": "Lake Malawi National Park",
+        "kind": "natural"
+      },
+      {
+        "name": "Chongoni Rock-Art Area",
+        "kind": "cultural"
+      },
+      {
+        "name": "Mount Mulanje Cultural Landscape",
+        "kind": "cultural"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Malawi country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-13864367"
+    },
+    {
+      "title": "Malawi, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/mi.json"
+    },
+    {
+      "title": "Culture of Malawi",
+      "publisher": "Countries and Their Cultures",
+      "url": "https://www.everyculture.com/Ja-Ma/Malawi.html"
+    },
+    {
+      "title": "Report on Elections in Africa, July to December 2025",
+      "publisher": "African Union Peace and Security Council",
+      "url": "https://amaniafrica-et.org/wp-content/uploads/1327-Rev1-Report-to-the-PSC-on-Elections-in-Africa-EN.pdf"
     }
   ]
 }

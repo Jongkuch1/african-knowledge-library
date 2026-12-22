@@ -6,45 +6,286 @@
   "region": "Eastern Africa",
   "capital": "Addis Ababa",
   "areaKm2": 1104300,
-  "population": 138902185,
+  "population": 121372632,
   "populationNote": "2025 estimate",
-  "languages": "Amharic, Oromo, Somali, Tigrinya, Afar",
+  "languages": "Oromo (official regional working language) 33.8%, Amharic (official national language) 29.3%, Somali (official regional working language) 6.2%, Tigrigna (Tigrinya) (official regional working language) 5.9%, Sidamo 4%, Wolaytta 2.2%, Gurage 2%, Afar (official regional working language) 1.7%, Hadiyya 1.7%, Gamo 1.5%, Gedeo 1.3%, Opuuo 1.2%, Kafa 1.1%, other 8.1%, English (2007)",
   "currency": "Birr",
   "independenceDate": null,
   "independenceFrom": "Never colonised, apart from the Italian occupation of 1936 to 1941",
-  "summary": "Ethiopia has one of the longest state traditions in Africa, going back through the Ethiopian Empire and Aksum to the older kingdom of Dʿmt. It defeated an Italian invasion at Adwa in 1896 and was never made a colony, though Italy occupied it from 1936 to 1941. It uses its own script and its own calendar.",
+  "summary": "Ethiopia has the second largest population in Africa and more than 80 ethnic groups. It beat an Italian army at Adwa in 1896 and was never made a colony, apart from five years of occupation. Some of the oldest human ancestors ever found come from its Rift Valley.",
+  "sections": [
+    {
+      "heading": "Ancient and medieval Ethiopia",
+      "text": "Lucy, a human ancestor more than three million years old, was found in the Afar region in 1974. From the 1st century the kingdom of Aksum traded across the Red Sea and minted its own coins, and it took up Christianity in the 4th century. Later kings had churches carved out of solid rock at Lalibela. A dynasty that claimed descent from Solomon and the Queen of Sheba took the throne in 1270."
+    },
+    {
+      "heading": "Empire",
+      "text": "Tewodros II began to pull the divided kingdoms together in 1855. Under Menelik II, Ethiopian forces crushed an invading Italian army at Adwa in 1896, a win that was celebrated by Black people around the world. Italy came back in 1935 and occupied the country until 1941. Haile Selassie returned to his throne, and Addis Ababa became the home of the Organisation of African Unity in 1963."
+    },
+    {
+      "heading": "Since the monarchy",
+      "text": "Soldiers known as the Derg removed the emperor in 1974, after the government had failed to deal with a famine. Thousands were killed in the Red Terror, and another famine struck in 1984. Rebels won in 1991 and built a federation based on ethnic regions. Abiy Ahmed became prime minister in 2018 and made peace with Eritrea. War in Tigray from 2020 to 2022 cost a huge number of lives."
+    },
+    {
+      "heading": "Food, coffee and writing",
+      "text": "Injera, a spongy bread of teff flour, is torn by hand and used to pick up stews called wat. Making coffee is a ceremony. Green beans are roasted beside burning frankincense, ground by hand and brewed in a black clay pot called a jebena. Ge'ez, the old church language, gave Amharic and Tigrinya their script, and painted manuscripts go back to at least the 12th century."
+    }
+  ],
   "events": [
     {
+      "year": -3200000,
+      "title": "Lucy",
+      "text": "A human ancestor lives in what is now the Afar region. Her bones are found in 1974."
+    },
+    {
+      "year": 100,
+      "title": "Kingdom of Aksum",
+      "text": "A trading state with its own coins grows in the north."
+    },
+    {
+      "year": 350,
+      "title": "Christianity",
+      "text": "Aksum makes it the state religion."
+    },
+    {
       "year": 1270,
-      "title": "Solomonic dynasty",
-      "text": "Yekuno Amlak founds the dynasty that rules, with breaks, until 1974."
+      "title": "The Solomonic dynasty",
+      "text": "Yekuno Amlak takes the throne. His line lasts, with breaks, until 1974."
+    },
+    {
+      "year": 1855,
+      "title": "Tewodros II",
+      "text": "He starts to unite the country."
     },
     {
       "year": 1896,
       "title": "Battle of Adwa",
-      "text": "Ethiopian forces under Menelik II and Taytu Betul defeat the Italian army on 1 March 1896."
+      "text": "Ethiopia defeats Italy on 1 March and keeps its independence."
     },
     {
-      "year": 1936,
-      "title": "Italian occupation",
-      "text": "Italy annexes Ethiopia in May 1936. Haile Selassie returns to Addis Ababa in 1941."
+      "year": 1935,
+      "title": "Italian invasion",
+      "text": "Italy occupies the country until 1941."
+    },
+    {
+      "year": 1963,
+      "title": "Organisation of African Unity",
+      "text": "African leaders found it in Addis Ababa."
     },
     {
       "year": 1974,
-      "title": "End of the empire",
-      "text": "A military council, the Derg, removes the emperor on 12 September 1974."
-    }
-  ],
-  "sources": [
-    {
-      "title": "Ethiopia",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+      "title": "The emperor is overthrown",
+      "text": "A military council called the Derg takes over."
     },
     {
-      "title": "History of Ethiopia",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Ethiopia"
+      "year": 1984,
+      "title": "Famine",
+      "text": "Drought and war lead to mass hunger."
+    },
+    {
+      "year": 1991,
+      "title": "The Derg falls",
+      "text": "Rebel forces enter Addis Ababa."
+    },
+    {
+      "year": 2018,
+      "title": "Peace with Eritrea",
+      "text": "Prime Minister Abiy Ahmed ends a twenty-year standoff."
+    },
+    {
+      "year": 2020,
+      "title": "War in Tigray",
+      "text": "Fighting lasts until a peace deal in November 2022."
+    },
+    {
+      "year": 2026,
+      "title": "General election",
+      "text": "The Prosperity Party wins about 90 percent of the seats. There is no voting in Tigray and parts of Amhara."
+    }
+  ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Ras Dejen, 4,550 m"
+        },
+        {
+          "label": "Land",
+          "value": "High plateau with central mountain range divided by Great Rift Valley"
+        },
+        {
+          "label": "Climate",
+          "value": "Tropical monsoon with wide topographic-induced variation"
+        },
+        {
+          "label": "Coast",
+          "value": "None. The country is landlocked"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Small reserves of gold, platinum, copper, potash, natural gas, hydropower"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Oromo 35.8%, Amhara 24.1%, Somali 7.2%, Tigray 5.7%, Sidama 4.1%, Guragie 2.6%, Welaita 2.3%, Afar 2.2%, Silte 1.3%, Kefficho 1.2%, other 13.5% (2022)"
+        },
+        {
+          "label": "Religions",
+          "value": "Ethiopian Orthodox 43.8%, Muslim 31.3%, Protestant 22.8%, Catholic 0.7%, traditional 0.6%, other 0.8% (2016)"
+        },
+        {
+          "label": "Median age",
+          "value": "20.6 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "67.7 years (2024)"
+        },
+        {
+          "label": "People who can read",
+          "value": "60.5% (2022)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "23.2% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Addis Ababa (capital) 5.461 million (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Maize, cereals, wheat, milk, sorghum, barley, taro, beans, sweet potatoes, potatoes (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Food processing, beverages, textiles, leather, garments, chemicals, metals processing, cement"
+        },
+        {
+          "label": "Main exports",
+          "value": "Coffee, garments, dried legumes, cut flowers, oil seeds (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "55% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "17% (2021)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "The country name derives from the ancient Greek word used to describe the inhabitants, aithiops, meaning \"burnt appearance\""
+        },
+        {
+          "label": "The capital's name",
+          "value": "The name in Amharic means \"new flower;\" Empress Taitu gave the name to the new capital city in 1887"
+        },
+        {
+          "label": "National day",
+          "value": "Derg Downfall Day (defeat of Mengistu regime), 28 May (1991)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"Whedefit Gesgeshi Woud Enat Ethiopia\" (March Forward, Dear Mother Ethiopia)"
+        },
+        {
+          "label": "National symbol",
+          "value": "Abyssinian lion (traditional), yellow pentagram with five rays of light on a blue field (promoted by government)"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 12,
+    "sites": [
+      {
+        "name": "Rock-Hewn Churches, Lalibela",
+        "kind": "cultural"
+      },
+      {
+        "name": "Simien National Park",
+        "kind": "natural"
+      },
+      {
+        "name": "Fasil Ghebbi, Gondar Region",
+        "kind": "cultural"
+      },
+      {
+        "name": "Aksum",
+        "kind": "cultural"
+      },
+      {
+        "name": "Lower Valley of the Awash",
+        "kind": "cultural"
+      },
+      {
+        "name": "Lower Valley of the Omo",
+        "kind": "cultural"
+      },
+      {
+        "name": "Tiya",
+        "kind": "cultural"
+      },
+      {
+        "name": "Harar Jugol, the Fortified Historic Town",
+        "kind": "cultural"
+      },
+      {
+        "name": "Konso Cultural Landscape",
+        "kind": "cultural"
+      },
+      {
+        "name": "Gedeo Cultural Landscape",
+        "kind": "cultural"
+      },
+      {
+        "name": "Bale Mountains National Park",
+        "kind": "natural"
+      },
+      {
+        "name": "Melka Kunture and Balchit: Archaeological and Palaeontological Sites in the Highland Area of Ethiopia",
+        "kind": "cultural"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Ethiopia country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-13349398"
+    },
+    {
+      "title": "Ethiopia, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/et.json"
+    },
+    {
+      "title": "Culture of Ethiopia",
+      "publisher": "Countries and Their Cultures",
+      "url": "https://www.everyculture.com/Cr-Ga/Ethiopia.html"
+    },
+    {
+      "title": "Elections in Africa, January to June 2026",
+      "publisher": "Amani Africa",
+      "url": "https://amaniafrica-et.org/consideration-of-the-half-year-report-of-the-chairperson-of-the-au-commission-on-elections-in-africa-for-the-period-january-june-2026/"
     }
   ]
 }

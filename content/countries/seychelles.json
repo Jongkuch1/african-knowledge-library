@@ -5,41 +5,223 @@
   "officialName": "Republic of Seychelles",
   "region": "Eastern Africa",
   "capital": "Victoria",
-  "areaKm2": 457,
-  "population": 121355,
+  "areaKm2": 455,
+  "population": 98187,
   "populationNote": "2024 estimate",
-  "languages": "Seychellois Creole, English, French",
+  "languages": "Seychellois Creole (official) 89.1%, English (official) 5.1%, French (official) 0.7%, other 3.8%, unspecified 1.4% (2010)",
   "currency": "Seychellois rupee",
   "independenceDate": "1976-06-29",
   "independenceFrom": "United Kingdom",
-  "summary": "Seychelles has 115 islands and the smallest population of any African country. Arab sailors knew the islands, but nobody settled them until the French claimed them in the 18th century and brought enslaved Africans. Britain used them as a place of exile. Yaa Asantewaa and Asantehene Prempeh I were both sent there.",
+  "summary": "Seychelles is a scatter of 115 islands in the Indian Ocean with fewer people than any other African country. Nobody lived there until 1770. Tourism and tuna have given it one of the highest incomes on the continent, and about half of its land is protected.",
+  "sections": [
+    {
+      "heading": "Settlement and slavery",
+      "text": "Arab sailors probably knew the islands, and Portuguese ships passed in the early 1500s. France claimed them in 1756. The first settlers came in 1770 with a small group of enslaved and free workers, and planted spices, cotton and later coconuts. Britain took control during its wars with France, and a treaty made it final in 1814."
+    },
+    {
+      "heading": "British rule and independence",
+      "text": "The islands were run from Mauritius until 1903. When slavery ended in the 1830s, British ships also landed Africans freed from slave traders. The British used Seychelles as a place of exile, and the Asante king Prempeh I spent more than twenty years there. Independence came on 29 June 1976."
+    },
+    {
+      "heading": "Since independence",
+      "text": "France-Albert René took power in a coup a year later and ran a one-party state until the early 1990s. Mercenaries flew in to overthrow him in 1981 and failed. In 2020 Wavel Ramkalawan became the first opposition candidate to win the presidency. In 2018 the country began to protect large areas of sea in return for relief on its debt. Patrick Herminie of United Seychelles took over from him in October 2025."
+    },
+    {
+      "heading": "Food, language and wildlife",
+      "text": "Curry and rice, with fish or coconut milk, may be eaten two or three times a day. Creole, English and French are all official, and Creole is what people speak at home. Moutya, a dance that enslaved Africans did at night by the fire, is on UNESCO's heritage list. Aldabra atoll has the world's largest number of giant tortoises, and the coco de mer palm grows the biggest seed of any plant."
+    }
+  ],
   "events": [
     {
       "year": 1756,
-      "title": "French claim",
-      "text": "France takes formal possession of the islands."
+      "title": "France claims the islands",
+      "text": "They are named after a French minister."
+    },
+    {
+      "year": 1770,
+      "title": "First settlers",
+      "text": "A small group arrives on Ste Anne island."
     },
     {
       "year": 1814,
       "title": "British rule",
-      "text": "The Treaty of Paris gives Seychelles to Britain."
+      "text": "A treaty gives the islands to Britain."
+    },
+    {
+      "year": 1835,
+      "title": "Slavery ends",
+      "text": "Freed people leave many of the plantations."
+    },
+    {
+      "year": 1903,
+      "title": "A separate colony",
+      "text": "Seychelles is no longer run from Mauritius."
     },
     {
       "year": 1976,
       "title": "Independence",
-      "text": "Seychelles becomes independent on 29 June 1976."
-    }
-  ],
-  "sources": [
-    {
-      "title": "Seychelles",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Seychelles"
+      "text": "Seychelles becomes independent on 29 June."
     },
     {
-      "title": "History of Seychelles",
-      "publisher": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/History_of_Seychelles"
+      "year": 1977,
+      "title": "Coup",
+      "text": "France-Albert René removes President James Mancham."
+    },
+    {
+      "year": 1981,
+      "title": "Failed mercenary attack",
+      "text": "A group posing as tourists is caught at the airport."
+    },
+    {
+      "year": 1993,
+      "title": "Many parties again",
+      "text": "A new constitution and free elections follow one-party rule."
+    },
+    {
+      "year": 2020,
+      "title": "Opposition wins",
+      "text": "Wavel Ramkalawan is elected president."
+    },
+    {
+      "year": 2025,
+      "title": "Patrick Herminie elected",
+      "text": "He takes office as president in October."
+    }
+  ],
+  "facts": [
+    {
+      "title": "Land",
+      "items": [
+        {
+          "label": "Highest point",
+          "value": "Morne Seychellois, 905 m"
+        },
+        {
+          "label": "Land",
+          "value": "Mahe Group is volcanic with a narrow coastal strip and rocky, hilly interior; others are relatively flat coral atolls, or elevated reefs; sits atop the submarine Mascarene Plateau"
+        },
+        {
+          "label": "Climate",
+          "value": "Tropical marine; humid; cooler season during southeast monsoon (late May to September); warmer season during northwest monsoon (March to May)"
+        },
+        {
+          "label": "Coast",
+          "value": "491 km"
+        },
+        {
+          "label": "Natural resources",
+          "value": "Fish, coconuts (copra), cinnamon trees"
+        }
+      ]
+    },
+    {
+      "title": "People",
+      "items": [
+        {
+          "label": "Peoples",
+          "value": "Predominantly Creole (mainly of East African and Malagasy heritage); also French, Indian, Chinese, and Arab populations"
+        },
+        {
+          "label": "Religions",
+          "value": "Roman Catholic 76.2%, Protestant 10.5% (Anglican 6.1%, Pentecostal Assembly 1.5%, Seventh Day Adventist 1.2%, other Protestant 1.7%), other Christian 2.4%, Hindu 2.4%, Muslim 1.6%, other non-Christian 1.1%, unspecified 4.8%, none 0.9% (2010)"
+        },
+        {
+          "label": "Median age",
+          "value": "39.2 years (2025)"
+        },
+        {
+          "label": "Life expectancy",
+          "value": "76.6 years (2024)"
+        },
+        {
+          "label": "Living in towns",
+          "value": "58.8% (2023)"
+        },
+        {
+          "label": "Biggest cities",
+          "value": "Victoria (capital) 28,000 (2018)"
+        }
+      ]
+    },
+    {
+      "title": "Work and money",
+      "items": [
+        {
+          "label": "Grown and raised",
+          "value": "Coconuts, vegetables, bananas, eggs, chicken, pork, fruits, tomatoes, tropical fruits, cassava (2023)"
+        },
+        {
+          "label": "Industries",
+          "value": "Fishing, tourism, beverages"
+        },
+        {
+          "label": "Main exports",
+          "value": "Fish, scrap iron, animal meal, broadcasting equipment, ships (2023)"
+        },
+        {
+          "label": "Homes with electricity",
+          "value": "100% (2022)"
+        },
+        {
+          "label": "People online",
+          "value": "87% (2023)"
+        }
+      ]
+    },
+    {
+      "title": "Names and symbols",
+      "items": [
+        {
+          "label": "Where the name comes from",
+          "value": "Named by French Captain Corneille Nicholas Morphey after Jean Moreau de Séchelles, the finance minister of France, in 1756; the British changed the spelling of the name in 1815 when they acquired the islands"
+        },
+        {
+          "label": "The capital's name",
+          "value": "The British named the town Port Victoria in 1841 after Queen Victoria; the name was later shortened"
+        },
+        {
+          "label": "National day",
+          "value": "Constitution Day, 18 June (1993); Independence Day (National Day), 29 June (1976)"
+        },
+        {
+          "label": "National anthem",
+          "value": "\"Koste Seselwa\" (Seychellois Unite)"
+        },
+        {
+          "label": "National symbol",
+          "value": "Coco de mer (sea coconut)"
+        }
+      ]
+    }
+  ],
+  "heritage": {
+    "total": 2,
+    "sites": [
+      {
+        "name": "Aldabra Atoll",
+        "kind": "natural"
+      },
+      {
+        "name": "Vallée de Mai Nature Reserve",
+        "kind": "natural"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "Seychelles country profile",
+      "publisher": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-14093816"
+    },
+    {
+      "title": "Seychelles, The World Factbook (archived copy)",
+      "publisher": "Central Intelligence Agency",
+      "url": "https://github.com/factbook/factbook.json/blob/master/africa/se.json"
+    },
+    {
+      "title": "Culture of Seychelles",
+      "publisher": "Countries and Their Cultures",
+      "url": "https://web.archive.org/web/20120422160631/www.everyculture.com/Sa-Th/Seychelles.html"
     }
   ]
 }
